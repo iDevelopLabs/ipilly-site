@@ -9,7 +9,7 @@
  ["Historik og efterlevelse", "En historikkalender og efterlevelse for de seneste 7 og 30 dage. Ret en glemt dosis bagefter."],
  ["Påmindelser om genopfyldning", "Hold øje med, hvor meget der er tilbage, og få en påmindelse, før en medicin slipper op."],
  ["Personer og kæledyr", "Hold medicin og påmindelser adskilt for hver person eller hvert kæledyr på samme enhed."],
- ["Widgets på startskærmen", "Se dagens doser på startskærmen, og markér dem som taget. Du kan skjule medicinnavnene i widgetten."],
+ ["Widgets på startskærmen", "Se dagens næste doser på startskærmen. På iPhone er widgets kun til visning, også på låseskærmen. På Android kan du også markere den næste forfaldne dosis som taget. Du kan skjule medicinnavnene."],
  ["Krypteret sikkerhedskopi", "Skift til en ny telefon med en adgangskodebeskyttet sikkerhedskopi. Sikkerhedskopier er gratis og uploades aldrig af iPilly."],
  ["13 sprog, let at læse", "Store, tydelige knapper og tekst, lyst eller mørkt udseende og 13 sprog at vælge imellem."]
 ]},
@@ -35,7 +35,7 @@
  ["Valgfri konto", ["Du kan bruge alle grundlæggende påmindelser uden at logge ind. En konto (e-mail og adgangskode, Google eller Apple) bruges kun til at beholde iPilly Plus på tværs af enheder. Medicin og logs bliver på din enhed.", "For at slette din konto skal du åbne iPilly og gå til {settings} > {account} > {deleteAccount}. Det sletter kontoen. Appen spørger derefter, om dataene på denne enhed skal beholdes eller slettes."]],
  ["Køb", ["iPilly Plus sælges via App Store eller Google Play. Der er ingen gratis prøveperiode. Administrér eller opsig et abonnement i indstillingerne for dit Apple-id eller din Google Play-konto. Refusioner håndteres af Apple eller Google. Du kan også gendanne køb i iPilly under {settings}."]],
  ["Skift til en ny telefon", ["Åbn {settings} > {backupHeading} > {backupExport} i iPilly, vælg en adgangskode, og gem filen et sted, du kan nå fra din nye telefon.", "Installer iPilly på den nye telefon, og vælg {backupRestore}. Det tilbydes også på velkomstskærmen. Adgangskoden kan ikke gendannes: Hvis du glemmer adgangskoden til sikkerhedskopien, kan ingen gendanne den."]],
- ["Widgets", ["Tilføj iPilly-widgetten fra startskærmens widgetmenu for at se dagens doser og markere dem som taget. Slå {settings} > {widgetHeading} > {widgetShowNames} fra for at vise dosisnumre i stedet for medicinnavne. Widgets på låseskærmen skjuler altid medicinnavne."]],
+ ["Widgets", ["Tilføj iPilly-widgetten fra startskærmens widgetmenu for at se dagens doser. På iPhone er widgets kun til visning, også på låseskærmen. På Android kan du markere den næste forfaldne dosis som taget fra widgetten. Slå {settings} > {widgetHeading} > {widgetShowNames} fra for at vise dosisnumre i stedet for medicinnavne. Widgets på låseskærmen skjuler altid medicinnavne."]],
  ["Hvis påmindelser kommer for sent eller slet ikke", ["Påmindelser oprettes på din enhed. De kan blive forsinket af notifikationstilladelse, Forstyr ikke, batterisparetilstand eller tvungen lukning af appen. Åbn {settings} i iPilly, tjek {reliability}, og tillad derefter notifikationer (og præcise alarmer på Android, hvis telefonen spørger). Hvis du åbner appen med få dages mellemrum, forbliver kommende påmindelser planlagt. Vi kan ikke garantere, at hver notifikation kommer frem til tiden."]],
  ["Rapportér en fejl", ["Du kan sende en rapport direkte fra appen: {settings} > {bugReport}. Medtag ikke helbredsoplysninger."]]
 ]},

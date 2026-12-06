@@ -9,7 +9,7 @@
  ["Historikk og etterlevelse", "En historikkalender og etterlevelse for de siste 7 og 30 dagene. Rett en glemt dose i etterkant."],
  ["Påminnelser om påfyll", "Følg med på hvor mye som er igjen, og få en påminnelse før en medisin går tom."],
  ["Personer og kjæledyr", "Hold medisiner og påminnelser adskilt for hver person eller hvert kjæledyr på samme enhet."],
- ["Moduler på startskjermen", "Se dagens doser på startskjermen og marker dem som tatt. Du kan skjule medisinnavnene i modulen."],
+ ["Moduler på startskjermen", "Se dagens neste doser på startskjermen. På iPhone er modulene bare til visning, også på låseskjermen. På Android kan du også markere neste forfalte dose som tatt. Du kan skjule medisinnavnene."],
  ["Kryptert sikkerhetskopi", "Bytt til ny telefon med en passordbeskyttet sikkerhetskopi. Sikkerhetskopier er gratis og blir aldri lastet opp av iPilly."],
  ["13 språk, lett å lese", "Store, tydelige knapper og tekst, lyst eller mørkt utseende og 13 språk å velge mellom."]
 ]},
@@ -35,7 +35,7 @@
  ["Valgfri konto", ["Du kan bruke alle grunnleggende påminnelser uten å logge inn. En konto (e-post og passord, Google eller Apple) brukes bare til å beholde iPilly Plus på tvers av enheter. Medisiner og logger blir på enheten din.", "For å slette kontoen åpner du iPilly og går til {settings} > {account} > {deleteAccount}. Dette sletter kontoen. Appen spør deretter om dataene på denne enheten skal beholdes eller slettes."]],
  ["Kjøp", ["iPilly Plus selges via App Store eller Google Play. Det finnes ingen gratis prøveperiode. Administrer eller si opp et abonnement i innstillingene for Apple-ID-en eller Google Play-kontoen din. Refusjoner håndteres av Apple eller Google. Du kan også gjenopprette kjøp i iPilly under {settings}."]],
  ["Bytte til ny telefon", ["Åpne {settings} > {backupHeading} > {backupExport} i iPilly, velg et passord og lagre filen et sted du kommer til fra den nye telefonen.", "Installer iPilly på den nye telefonen og velg {backupRestore}. Dette tilbys også på velkomstskjermen. Passordet kan ikke gjenopprettes: Hvis du glemmer passordet til sikkerhetskopien, kan ingen gjenopprette den."]],
- ["Moduler", ["Legg til iPilly-modulen fra modulmenyen på startskjermen for å se dagens doser og markere dem som tatt. Slå av {settings} > {widgetHeading} > {widgetShowNames} for å vise dosenumre i stedet for medisinnavn. Moduler på låseskjermen skjuler alltid medisinnavn."]],
+ ["Moduler", ["Legg til iPilly-modulen fra modulmenyen på startskjermen for å se dagens doser. På iPhone er modulene bare til visning, også på låseskjermen. På Android kan du markere neste forfalte dose som tatt fra modulen. Slå av {settings} > {widgetHeading} > {widgetShowNames} for å vise dosenumre i stedet for medisinnavn. Moduler på låseskjermen skjuler alltid medisinnavn."]],
  ["Hvis påminnelser kommer for sent eller ikke i det hele tatt", ["Påminnelser lages på enheten din. De kan bli forsinket av varseltillatelse, Ikke forstyrr, batterisparing eller tvungen avslutning av appen. Åpne {settings} i iPilly og sjekk {reliability}, og tillat deretter varsler (og nøyaktige alarmer på Android hvis telefonen spør). Å åpne appen med noen dagers mellomrom hjelper med å holde kommende påminnelser planlagt. Vi kan ikke garantere at hvert varsel kommer frem i tide."]],
  ["Rapporter en feil", ["Du kan sende en rapport direkte fra appen: {settings} > {bugReport}. Ikke ta med helseopplysninger."]]
 ]},

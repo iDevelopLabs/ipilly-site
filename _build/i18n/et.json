@@ -9,7 +9,7 @@
  ["Ajalugu ja ravisoostumus", "Ajaloo kalender ja ravisoostumus viimase 7 ja 30 päeva kohta. Vahele jäänud annust saab hiljem parandada."],
  ["Varude meeldetuletused", "Jälgi, kui palju ravimit on alles, ja saa meeldetuletus enne, kui see otsa saab."],
  ["Inimesed ja lemmikloomad", "Hoia iga inimese või lemmiklooma ravimid ja meeldetuletused samas seadmes eraldi."],
- ["Avaekraani vidinad", "Näe tänaseid annuseid avaekraanil ja märgi need võetuks. Ravimite nimed saab vidinas peita."],
+ ["Avaekraani vidinad", "Näe päeva järgmisi annuseid avaekraanil. iPhone’is on vidinad ainult vaatamiseks, ka lukustuskuval. Androidis saad märkida järgmise võtmisele kuuluva annuse võetuks. Ravimite nimed saab peita."],
  ["Krüpteeritud varukoopia", "Koli uude telefoni parooliga kaitstud varukoopiafaili abil. Varukoopiad on tasuta ja iPilly ei laadi neid kunagi üles."],
  ["13 keelt, kerge lugeda", "Suured selged nupud ja tekst, hele või tume välimus ning 13 keelt, mille vahel valida."]
 ]},
@@ -35,7 +35,7 @@
  ["Vabatahtlik konto", ["Kõiki põhilisi meeldetuletusi saab kasutada sisse logimata. Kontot (e-post ja parool, Google või Apple) kasutatakse ainult iPilly Plussi säilitamiseks eri seadmetes. Ravimid ja logid jäävad sinu seadmesse.", "Konto kustutamiseks ava iPilly ja vali {settings} > {account} > {deleteAccount}. See kustutab konto. Seejärel küsib rakendus, kas selle seadme andmed jätta alles või kustutada."]],
  ["Ostud", ["iPilly Plussi müüakse App Store'is ja Google Plays. Tasuta prooviperioodi pole. Tellimust saad hallata või tühistada oma Apple ID või Google Play konto seadetes. Raha tagastamisega tegelevad Apple või Google. Oste saab iPillys taastada ka jaotises {settings}."]],
  ["Uude telefoni kolimine", ["Ava iPillys {settings} > {backupHeading} > {backupExport}, vali parool ja salvesta fail kohta, millele pääsed ligi ka uuest telefonist.", "Paigalda iPilly uude telefoni ja vali {backupRestore}. Seda pakutakse ka tervituskuval. Parooli ei saa taastada: kui unustad varukoopia parooli, ei saa keegi varukoopiat taastada."]],
- ["Vidinad", ["Lisa iPilly vidin avaekraani vidinamenüüst, et näha tänaseid annuseid ja märkida need võetuks. Kui soovid ravimite nimede asemel näha annuste numbreid, lülita välja {settings} > {widgetHeading} > {widgetShowNames}. Lukustuskuva vidinad peidavad ravimite nimed alati."]],
+ ["Vidinad", ["Lisa iPilly vidin avaekraani vidinamenüüst, et näha tänaseid annuseid. iPhone’is on vidinad ainult vaatamiseks, ka lukustuskuval. Androidis saad märkida järgmise võtmisele kuuluva annuse võetuks vidinas. Kui soovid ravimite nimede asemel näha annuste numbreid, lülita välja {settings} > {widgetHeading} > {widgetShowNames}. Lukustuskuva vidinad peidavad ravimite nimed alati."]],
  ["Kui meeldetuletused hilinevad või ei tule üldse", ["Meeldetuletused luuakse sinu seadmes. Neid võivad viivitada teavituste luba, režiim Mitte segada, akusääst või rakenduse sundsulgemine. Ava iPillys {settings} ja kontrolli jaotist {reliability}, seejärel luba teavitused (ja Androidis täpsed äratused, kui telefon seda küsib). Kui avad rakenduse iga paari päeva tagant, püsivad tulevased meeldetuletused ajastatuna. Me ei saa garanteerida, et iga teavitus saabub õigel ajal."]],
  ["Teata veast", ["Saad saata teate otse rakendusest: {settings} > {bugReport}. Palun ära lisa terviseandmeid."]]
 ]},

@@ -9,7 +9,7 @@
  ["History and adherence", "A history calendar and adherence for the last 7 and 30 days. Correct a missed dose later."],
  ["Refill reminders", "Track how much is left and get a reminder before a medicine runs out."],
  ["People and pets", "Keep medicines and reminders separate for each person or pet on the same device."],
- ["Home-screen widgets", "See today's doses on your home screen and mark them taken. You can hide medicine names on the widget."],
+ ["Home-screen widgets", "See today's next doses on your home screen. On iPhone, widgets are view-only, including the Lock Screen. On Android, you can also mark the next due dose as taken. You can hide medicine names."],
  ["Encrypted backup", "Move to a new phone with a password-protected backup file. Backups are free and never uploaded by iPilly."],
  ["13 languages, easy to read", "Big, clear buttons and text, light or dark appearance, and your choice of 13 languages."]
 ]},
@@ -35,7 +35,7 @@
  ["Optional account", ["You can use all core reminders without signing in. An account (email and password, Google or Apple) is only used to keep iPilly Plus across devices. Medicines and logs stay on your device.", "To delete your account, open iPilly and go to {settings} > {account} > {deleteAccount}. This deletes the account. The app then asks whether to keep or erase the data on this device."]],
  ["Purchases", ["iPilly Plus is sold through the App Store or Google Play. There is no free trial. To manage or cancel a subscription, use your Apple ID or Google Play account settings. Refunds are handled by Apple or Google. You can also restore purchases in iPilly under {settings}."]],
  ["Moving to a new phone", ["In iPilly, open {settings} > {backupHeading} > {backupExport}, choose a password and save the file somewhere you can reach from your new phone.", "On the new phone, install iPilly and choose {backupRestore}. This is also offered on the welcome screen. There is no password recovery: if you forget the backup password, nobody can restore the backup."]],
- ["Widgets", ["Add the iPilly widget from your home screen's widget menu to see today's doses and mark them taken. To show dose numbers instead of medicine names, turn off {settings} > {widgetHeading} > {widgetShowNames}. Lock-screen widgets always hide medicine names."]],
+ ["Widgets", ["Add the iPilly widget from your home screen's widget menu to see today's doses. On iPhone, widgets are view-only, including Lock Screen widgets. On Android, you can mark the next due dose as taken from the widget. To show dose numbers instead of medicine names, turn off {settings} > {widgetHeading} > {widgetShowNames}. Lock-screen widgets always hide medicine names."]],
  ["If reminders arrive late or not at all", ["Reminders are created on your device. They can be delayed by notification permission, Do Not Disturb, battery saver, or force-stopping the app. In iPilly, open {settings} and check {reliability}, then allow notifications (and exact alarms on Android if your phone asks). Opening the app every few days helps keep upcoming reminders scheduled. We cannot guarantee that every notification arrives on time."]],
  ["Report a bug", ["You can send a report straight from the app: {settings} > {bugReport}. Please do not include health information."]]
 ]},
