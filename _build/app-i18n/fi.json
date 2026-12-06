@@ -1,0 +1,153 @@
+{
+ "languages": {
+  "en": "English",
+  "fi": "Suomi",
+  "sv": "Svenska",
+  "nb": "Norsk bokmål",
+  "da": "Dansk",
+  "et": "Eesti",
+  "de": "Deutsch",
+  "fr": "Français",
+  "es": "Español",
+  "it": "Italiano",
+  "nl": "Nederlands",
+  "pl": "Polski",
+  "pt": "Português"
+ },
+ "tabs": {
+  "settings": "Asetukset"
+ },
+ "account": {
+  "title": "Tili",
+  "deleteAccount": "Poista tili"
+ },
+ "settings": {
+  "backup": {
+   "heading": "Salattu varmuuskopio",
+   "export": "Varmuuskopioi tiedostoon",
+   "restore": "Palauta tiedostosta"
+  },
+  "widget": {
+   "heading": "Vimpain",
+   "showNames": "Näytä lääkkeiden nimet widgetissä"
+  },
+  "reliability": {
+   "heading": "Muistutusten toimivuus"
+  }
+ },
+ "bugReport": {
+  "title": "Ilmoita virheestä"
+ },
+ "paywall": {
+  "title": "iPilly Plus",
+  "monthly": "Kuukausitilaus",
+  "annual": "Vuositilaus",
+  "lifetime": "Pysyvä käyttöoikeus",
+  "bestValue": "Edullisin tilaus",
+  "fallbackMonthly": "2,99 €",
+  "fallbackAnnual": "19,99 €",
+  "fallbackLifetime": "59,99 €"
+ },
+ "legal": {
+  "translationNote": "Tämä on käännös. Jos versioissa on ristiriita, englanninkielinen versio ratkaisee.",
+  "privacyLink": "Tietosuojaseloste",
+  "termsLink": "Käyttöehdot",
+  "back": "Takaisin",
+  "openHint": "Lue nämä tiedot iPillyssä myös ilman verkkoyhteyttä.",
+  "privacy": {
+   "title": "Tietosuojaseloste",
+   "effectiveDate": "Voimassaolo alkaa: 6. joulukuuta 2026",
+   "intro": "iPilly on lääkehoidon muistutussovellus, jonka tarjoaa iDevelop Labs, Suomi (”me”, ”meitä”). Toimimme tässä kuvattujen rajallisten henkilötietojen rekisterinpitäjänä. Yhteystiedot: ideveloplabs@gmail.com.",
+   "short": {
+    "title": "Lyhyesti",
+    "body": "- iPilly toimii ensisijaisesti paikallisesti. Lääkkeesi, aikataulusi, annoshistoriasi, profiilisi ja muistiinpanosi tallennetaan vain laitteellesi.\n- Ei mainoksia. Ei analytiikkaa. Ei seurantaa. Emme myy tai jaa tietojasi mainontaa varten.\n- Tili on vapaaehtoinen. Tarvitset sen vain, jos haluat säilyttää iPilly Plus -käyttöoikeuden eri laitteilla."
+   },
+   "device": {
+    "title": "Laitteelle tallennettavat tiedot",
+    "body": "Lääkkeet, aikataulut, annoskirjaukset, täydennystiedot, läheisten profiilit, muistiinpanot ja sovelluksen asetukset tallennetaan sovelluksen paikalliseen tallennustilaan laitteellasi. Meillä ei ole pääsyä niihin. Laite ajastaa muistutukset paikallisina ilmoituksina; niitä ei lähetetä palvelimiemme kautta. CSV- ja PDF-viennit luodaan laitteellasi, ja ne jaetaan vain sinne, minne itse päätät ne lähettää. Jos poistat sovelluksen, nämä tiedot poistetaan laitteelta (lukuun ottamatta omia laitevarmuuskopioitasi, kuten iCloud- tai Google-varmuuskopiota)."
+   },
+   "account": {
+    "title": "Tili (vapaaehtoinen) — Clerk",
+    "body": "Jos luot tilin, käytämme tunnistautumispalveluna Clerk, Inc. -yhtiötä (USA). Clerk käsittelee sähköpostiosoitettasi, hajautettua salasanaa (jos käytät salasanaa), Googlen tai Applen kirjautumisen yhteydessä jakamaa nimeä ja sähköpostiosoitetta sekä turvallisen kirjautumisen teknisiä tietoja (kuten istuntotunnisteita, IP-osoitetta ja laitteen tai selaimen tietoja). Tarkoitus: tilin luominen ja suojaaminen sekä ostojesi yhdistäminen siihen. Oikeusperuste: sopimuksen täytäntöönpano (GDPR:n 6 artiklan 1 kohdan b alakohta). Terveystietojasi ei koskaan lähetetä Clerkille."
+   },
+   "purchases": {
+    "title": "Ostot — Apple, Google ja RevenueCat",
+    "body": "iPilly Plus myydään Apple App Storen tai Google Playn kautta. Ne käsittelevät maksut omien tietosuojakäytäntöjensä mukaisesti. Käytämme RevenueCat, Inc. -yhtiötä (USA) aktiivisen Plus-oston tarkistamiseen. RevenueCat saa anonyymin sovelluksen käyttäjätunnisteen (tai tilitunnisteesi, jos olet kirjautunut sisään), ostokuitit, tuotteen, hinnan, maan sekä laitteen ja käyttöjärjestelmän tiedot. Emme koskaan näe maksukorttitietojasi. Oikeusperuste: sopimuksen täytäntöönpano ja lakisääteiset velvoitteemme (kirjanpito)."
+   },
+   "notifications": {
+    "title": "Ilmoitukset",
+    "body": "iPilly pyytää lupaa näyttää ilmoituksia, jotta se voi muistuttaa lääkkeiden ottamisesta. Ilmoitukset luodaan paikallisesti laitteellasi. Emme käytä push-ilmoituspalvelimia."
+   },
+   "bugReports": {
+    "title": "Virheilmoitukset (vapaaehtoinen)",
+    "body": "Jos käytät toimintoa Asetukset > Ilmoita virheestä, sovellus lähettää meille kirjoittamasi tekstin (otsikon ja kuvauksen), vastausosoitteen, jos päätät antaa sen, sekä sovelluksen ja laitteen teknisiä tietoja (sovelluksen versio ja koontiversio, alusta, käyttöjärjestelmän versio ja sovelluksen kieli). Ilmoitukseen ei sisälly lääke-, aikataulu-, annos- tai profiilitietoja. Ilmoitus kulkee Replit, Inc. -yhtiön (USA) ylläpitämän pienen välityspalvelimemme kautta, joka välittää sen sähköpostina Gmail-postilaatikkoomme (Google LLC, USA) eikä tallenna sitä. IP-osoitettasi käytetään vain hetkellisesti väärinkäytösten rajoittamiseen, eikä sitä tallenneta ilmoituksen yhteyteen. Käytämme virheilmoituksia vain sinulle vastaamiseen ja virheiden korjaamiseen. Oikeusperuste: oikeutettu etumme korjata sovellusta ja vastata pyyntöösi (GDPR:n 6 artiklan 1 kohdan f alakohta). Älä kirjoita ilmoitukseen terveystietoja."
+   },
+   "transfers": {
+    "title": "Tiedonsiirrot ulkomaille",
+    "body": "Clerk, RevenueCat, Replit ja Google (Gmail, jota käytetään virheilmoituksiin) sijaitsevat Yhdysvalloissa. Tiedonsiirrot perustuvat EU:n ja Yhdysvaltojen tietosuojakehykseen (EU–US Data Privacy Framework) ja/tai Euroopan komission vakiosopimuslausekkeisiin."
+   },
+   "retention": {
+    "title": "Säilytysaika",
+    "body": "Tilin tietoja säilytetään, kunnes poistat tilisi. Ostotietoja säilytetään kirjanpidon ja lakisääteisten velvoitteiden edellyttämän ajan. Paikalliset tiedot pysyvät laitteellasi, kunnes poistat ne tai sovelluksen. Virheilmoituksiin liittyvät sähköpostit poistetaan, kun asia on ratkaistu, ja viimeistään 24 kuukauden kuluttua niiden vastaanottamisesta."
+   },
+   "rights": {
+    "title": "Oikeutesi",
+    "body": "GDPR:n nojalla sinulla on oikeus tarkastaa, oikaista, poistaa ja siirtää henkilötietojasi, vastustaa niiden käsittelyä tai rajoittaa sitä sekä tehdä valitus valvontaviranomaiselle (Suomessa tietosuojavaltuutetulle, tietosuoja.fi). Voit poistaa tilisi milloin tahansa sovelluksessa: Asetukset > Tili > Poista tili. Tämä poistaa Clerk-tilisi; sen jälkeen sovellus tarjoaa mahdollisuuden poistaa myös kaikki tämän laitteen tiedot. Muissa pyynnöissä voit lähettää sähköpostia osoitteeseen ideveloplabs@gmail.com."
+   },
+   "children": {
+    "title": "Lapset",
+    "body": "iPilly on tarkoitettu aikuisille (18+). Huoltaja voi ylläpitää lapsen muistutuksia omalla laitteellaan olevassa profiilissa; tiedot pysyvät laitteella."
+   },
+   "medical": {
+    "title": "Lääketieteellinen vastuuvapaus",
+    "body": "iPilly on muistutustyökalu, ei lääkinnällinen laite, eikä se anna lääketieteellisiä neuvoja."
+   },
+   "changes": {
+    "title": "Muutokset",
+    "body": "Voimme päivittää tätä selostetta. Ajantasainen versio on aina saatavilla sovelluksessa ja osoitteessa https://ipilly.com/privacy. Ilmoitamme merkittävistä muutoksista sovelluksessa."
+   }
+  },
+  "terms": {
+   "title": "Käyttöehdot",
+   "effectiveDate": "Voimassaolo alkaa: 6. joulukuuta 2026",
+   "intro": "Nämä ehdot koskevat iPilly-sovellusta, jonka tarjoaa iDevelop Labs, Suomi. Yhteystiedot: ideveloplabs@gmail.com. Käyttämällä iPillyä hyväksyt nämä ehdot.",
+   "s1": {
+    "title": "1. Ei lääketieteellisiä neuvoja",
+    "body": "iPilly auttaa muistamaan lääkkeiden ottamisen. Se ei ole lääkinnällinen laite eikä tarjoa lääketieteellisiä neuvoja, diagnooseja tai hoitoa. Noudata aina lääkärin tai apteekkihenkilökunnan ohjeita sekä lääkkeen pakkausselostetta. Älä luota kriittisten lääkkeiden kohdalla pelkästään iPillyyn."
+   },
+   "s2": {
+    "title": "2. Muistutukset voivat jäädä tulematta",
+    "body": "Muistutukset riippuvat laitteestasi, sen asetuksista (ilmoitukset, Älä häiritse -tila, akun optimointi ja tarkat hälytykset) sekä käyttöjärjestelmästä. Emme voi taata, että jokainen ilmoitus saapuu ajallaan. Vastaat itse lääkkeidesi oikeasta ottamisesta."
+   },
+   "s3": {
+    "title": "3. Tietosi",
+    "body": "Lääketietosi tallennetaan laitteellesi. Vastaat laitteestasi, sen varmuuskopioista ja jakamistasi vienneistä. Lisätietoja on tietosuojaselosteessa."
+   },
+   "s4": {
+    "title": "4. Tili",
+    "body": "Tili on vapaaehtoinen. Jos luot tilin, pidä kirjautumistietosi turvassa. Voit poistaa tilisi milloin tahansa kohdassa Asetukset > Tili."
+   },
+   "s5": {
+    "title": "5. iPilly Plus",
+    "body": "Perusmuistutukset ovat maksuttomia. iPilly Plus avaa lisäominaisuuksia, ja se on saatavilla kuukausi- tai vuosittain uusiutuvana tilauksena tai kertaluonteisena elinikäisenä ostona. Maksutonta kokeilujaksoa ei ole. Maksu veloitetaan Apple ID -tililtäsi tai Google Play -tililtäsi. Tilaukset uusiutuvat automaattisesti, ellei niitä peruuteta vähintään 24 tuntia ennen kuluvan jakson päättymistä. Voit hallita tai peruuttaa tilauksen App Store- tai Google Play -tilisi asetuksissa. Apple tai Google käsittelee hyvitykset omien käytäntöjensä mukaisesti. EU:n kuluttajilla on lain mukaiset oikeudet, joita nämä ehdot eivät rajoita."
+   },
+   "s6": {
+    "title": "6. Hyväksyttävä käyttö",
+    "body": "Älä käytä sovellusta väärin, yritä murtaa sen tietoturvaa tai selvittää sen lähdekoodia muuten kuin lain sallimissa rajoissa."
+   },
+   "s7": {
+    "title": "7. Vastuunrajoitus",
+    "body": "iPilly tarjotaan ”sellaisena kuin se on”. Lain sallimissa rajoissa emme vastaa välillisistä vahingoista tai haitoista, jotka johtuvat tulematta jääneistä, myöhästyneistä tai virheellisistä muistutuksista tai syöttämistäsi virheellisistä tiedoista. Mikään näissä ehdoissa ei rajoita vastuuta, jota sovellettavan lain mukaan ei voi rajoittaa."
+   },
+   "s8": {
+    "title": "8. Muutokset ja käytön lopettaminen",
+    "body": "Voimme päivittää sovellusta ja näitä ehtoja. Ajantasainen versio on saatavilla sovelluksessa ja osoitteessa https://ipilly.com/terms. Voit lopettaa iPillyn käytön milloin tahansa."
+   },
+   "s9": {
+    "title": "9. Sovellettava laki",
+    "body": "Näihin ehtoihin sovelletaan Suomen lakia. Kuluttajilla säilyvät asuinmaansa pakottavan lainsäädännön mukaiset oikeudet. Riita-asian voi saattaa toimivaltaisen suomalaisen tuomioistuimen käsiteltäväksi tai kuluttaja-asioissa kuluttajariitalautakunnan (kuluttajariita.fi) käsiteltäväksi."
+   },
+   "eula": "App Storesta ladattaviin sovelluksiin sovelletaan lisäksi Applen vakiomuotoista Licensed Application End User License Agreement -käyttöoikeussopimusta."
+  }
+ }
+}

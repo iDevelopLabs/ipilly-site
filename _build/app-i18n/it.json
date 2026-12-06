@@ -1,0 +1,153 @@
+{
+ "languages": {
+  "en": "English",
+  "fi": "Suomi",
+  "sv": "Svenska",
+  "nb": "Norsk bokmål",
+  "da": "Dansk",
+  "et": "Eesti",
+  "de": "Deutsch",
+  "fr": "Français",
+  "es": "Español",
+  "it": "Italiano",
+  "nl": "Nederlands",
+  "pl": "Polski",
+  "pt": "Português"
+ },
+ "tabs": {
+  "settings": "Impostazioni"
+ },
+ "account": {
+  "title": "Profilo utente",
+  "deleteAccount": "Elimina account"
+ },
+ "settings": {
+  "backup": {
+   "heading": "Backup crittografato",
+   "export": "Esegui backup su file",
+   "restore": "Ripristina da file"
+  },
+  "widget": {
+   "heading": "Elemento grafico",
+   "showNames": "Mostra i nomi dei farmaci sul widget"
+  },
+  "reliability": {
+   "heading": "Affidabilità dei promemoria"
+  }
+ },
+ "bugReport": {
+  "title": "Segnala un bug"
+ },
+ "paywall": {
+  "title": "iPilly Plus",
+  "monthly": "Mensile",
+  "annual": "Annuale",
+  "lifetime": "A vita",
+  "bestValue": "Miglior valore",
+  "fallbackMonthly": "2,99 €",
+  "fallbackAnnual": "19,99 €",
+  "fallbackLifetime": "59,99 €"
+ },
+ "legal": {
+  "translationNote": "Questa è una traduzione. In caso di conflitto, prevale la versione inglese.",
+  "privacyLink": "Informativa sulla privacy",
+  "termsLink": "Termini di utilizzo",
+  "back": "Indietro",
+  "openHint": "Leggi queste informazioni offline in iPilly.",
+  "privacy": {
+   "title": "Informativa sulla privacy di iPilly",
+   "effectiveDate": "Data di entrata in vigore: 6 dicembre 2026",
+   "intro": "iPilly è un'app di promemoria per farmaci creata da iDevelop Labs, Finlandia (\"noi\"). Siamo il titolare del trattamento dei dati personali limitati qui descritti. Contatto: ideveloplabs@gmail.com.",
+   "short": {
+    "title": "La versione breve",
+    "body": "- iPilly opera localmente. I tuoi farmaci, pianificazioni, cronologia delle dosi, profili e note sono salvati solo sul tuo dispositivo.\n- Niente pubblicità. Niente analisi. Niente tracciamento. Non vendiamo né condividiamo i tuoi dati a fini pubblicitari.\n- Un account è facoltativo. Ne serve uno solo per mantenere iPilly Plus su più dispositivi."
+   },
+   "device": {
+    "title": "Dati salvati solo sul tuo dispositivo",
+    "body": "Farmaci, pianificazioni, log delle dosi, informazioni sui rifornimenti, profili dei caregiver, note e impostazioni dell'app sono salvati nella memoria locale dell'app sul tuo dispositivo. Non vi abbiamo accesso. I promemoria sono notifiche locali pianificate dal tuo dispositivo; non sono inviati tramite i nostri server. Le esportazioni (CSV/PDF) sono create sul tuo dispositivo e condivise solo dove scegli di inviarle. Se elimini l'app, questi dati vengono eliminati dal dispositivo (fatte salve le tue copie di backup del dispositivo, come iCloud o Google)."
+   },
+   "account": {
+    "title": "Account (facoltativo) — Clerk",
+    "body": "Se crei un account, utilizziamo Clerk, Inc. (USA) come nostro provider di autenticazione. Clerk elabora il tuo indirizzo email, una password hash (se ne usi una), il nome e l'email condivisi da Google o Apple se accedi con loro, e i dati tecnici necessari per mantenerti connesso in modo sicuro (come token di sessione, indirizzo IP e informazioni sul dispositivo/browser). Finalità: creare e proteggere il tuo account e collegarvi i tuoi acquisti. Base giuridica: esecuzione di un contratto (GDPR Art. 6(1)(b)). I tuoi dati sanitari non vengono mai inviati a Clerk."
+   },
+   "purchases": {
+    "title": "Acquisti — Apple, Google e RevenueCat",
+    "body": "iPilly Plus è venduto tramite Apple App Store o Google Play, che elaborano i pagamenti secondo le proprie politiche sulla privacy. Utilizziamo RevenueCat, Inc. (USA) per verificare se hai un acquisto Plus attivo. RevenueCat riceve un ID utente anonimo (o l'ID del tuo account se sei connesso), ricevute di acquisto, prodotto, prezzo, paese e dettagli del dispositivo/sistema operativo. Non vediamo mai i dati della tua carta di pagamento. Base giuridica: esecuzione di un contratto e i nostri obblighi legali (contabilità)."
+   },
+   "notifications": {
+    "title": "Notifiche",
+    "body": "iPilly richiede l'autorizzazione a mostrare notifiche per ricordarti di assumere i farmaci. Le notifiche sono create localmente sul tuo dispositivo. Non utilizziamo server di notifica push."
+   },
+   "bugReports": {
+    "title": "Segnalazioni di bug (facoltativo)",
+    "body": "Se utilizzi \"Impostazioni > Segnala un bug\", l'app ci invia ciò che scrivi (titolo e descrizione), l'indirizzo email di risposta se scegli di fornirlo e dettagli tecnici sull'app e sul dispositivo (versione e build dell'app, piattaforma, versione del sistema operativo e lingua dell'app). Non vengono inclusi dati su farmaci, pianificazioni, dosi o profili. La segnalazione passa attraverso il nostro piccolo server di inoltro ospitato da Replit, Inc. (USA), che lo inoltra via email alla nostra casella di posta Gmail (Google LLC, USA) e non lo memorizza. Il tuo indirizzo IP viene utilizzato solo brevemente per limitare gli abusi e non viene salvato con la segnalazione. Utilizziamo le segnalazioni di bug solo per risponderti e risolvere i problemi. Base giuridica: il nostro legittimo interesse a correggere l'app e rispondere alla tua richiesta (GDPR Art. 6(1)(f)). Si prega di non includere informazioni sanitarie in una segnalazione."
+   },
+   "transfers": {
+    "title": "Trasferimenti internazionali",
+    "body": "Clerk, RevenueCat, Replit e Google (Gmail, utilizzato per le segnalazioni di bug) si trovano negli Stati Uniti. I trasferimenti si basano sul quadro sulla protezione dei dati UE-USA e/o sulle Clausole contrattuali tipo della Commissione europea."
+   },
+   "retention": {
+    "title": "Conservazione",
+    "body": "I dati dell'account vengono conservati fino alla cancellazione dell'account. Le registrazioni degli acquisti sono conservate per il tempo necessario a fini contabili e legali. I dati locali rimangono sul dispositivo fino a quando non li elimini o elimini l'app. Le email di segnalazione bug vengono eliminate una volta risolto il problema e comunque non oltre 24 mesi dalla ricezione."
+   },
+   "rights": {
+    "title": "I tuoi diritti",
+    "body": "Ai sensi del GDPR, hai il diritto di accedere, rettificare, eliminare ed esportare i tuoi dati personali, di opporti al trattamento o di limitarlo, e di presentare un reclamo a un'autorità di controllo (in Finlandia: il Garante per la protezione dei dati, tietosuoja.fi). Puoi eliminare il tuo account in qualsiasi momento nell'app: Impostazioni > Account > Elimina account. Questo elimina il tuo account Clerk; l'app offre quindi di cancellare tutti i dati su questo dispositivo. Per altre richieste, invia un'email a ideveloplabs@gmail.com."
+   },
+   "children": {
+    "title": "Minori",
+    "body": "iPilly è pensato per adulti (18+). Un caregiver può tenere promemoria per un bambino in un profilo sul proprio dispositivo; tali dati rimangono sul dispositivo."
+   },
+   "medical": {
+    "title": "Esclusione di responsabilità medica",
+    "body": "iPilly è uno strumento di promemoria, non un dispositivo medico, e non fornisce consigli medici."
+   },
+   "changes": {
+    "title": "Modifiche",
+    "body": "Possiamo aggiornare questa informativa. La versione attuale è sempre disponibile nell'app e su https://ipilly.com/privacy. Ti informeremo delle modifiche significative nell'app."
+   }
+  },
+  "terms": {
+   "title": "Termini di utilizzo di iPilly",
+   "effectiveDate": "Data di entrata in vigore: 6 dicembre 2026",
+   "intro": "Questi termini si applicano all'app iPilly, fornita da iDevelop Labs, Finlandia. Contatto: ideveloplabs@gmail.com. Utilizzando iPilly, accetti questi termini.",
+   "s1": {
+    "title": "1. Nessun consiglio medico",
+    "body": "iPilly ti aiuta a ricordarti di prendere le tue medicine. Non è un dispositivo medico e non fornisce consulenza, diagnosi o trattamenti medici. Segui sempre le istruzioni del tuo medico o farmacista e il foglietto illustrativo del medicinale. Non fare affidamento solo su iPilly per medicinali critici."
+   },
+   "s2": {
+    "title": "2. I promemoria potrebbero non funzionare",
+    "body": "I promemoria dipendono dal tuo dispositivo, dalle sue impostazioni (notifiche, Non disturbare, ottimizzazione della batteria, allarmi precisi) e dal sistema operativo. Non possiamo garantire che ogni notifica venga consegnata in tempo. Resti responsabile dell'assunzione corretta dei tuoi medicinali."
+   },
+   "s3": {
+    "title": "3. I tuoi dati",
+    "body": "I tuoi dati relativi ai farmaci sono memorizzati sul tuo dispositivo. Sei responsabile del tuo dispositivo, dei suoi backup e di qualsiasi esportazione condivisa. Consulta l'Informativa sulla privacy per i dettagli."
+   },
+   "s4": {
+    "title": "4. Profilo",
+    "body": "L'account è facoltativo. Se ne crei uno, custodisci i tuoi dati di accesso in modo sicuro. Puoi eliminare il tuo account in qualsiasi momento in Impostazioni > Account."
+   },
+   "s5": {
+    "title": "5. iPilly Plus",
+    "body": "I promemoria di base sono gratuiti. iPilly Plus sblocca funzionalità extra ed è offerto come abbonamento mensile o annuale con rinnovo automatico o come acquisto unico a vita. Non è prevista alcuna prova gratuita. Il pagamento viene addebitato sul tuo ID Apple o account Google Play. Gli abbonamenti si rinnovano automaticamente a meno che non vengano annullati almeno 24 ore prima della fine del periodo corrente; puoi gestirli o annullarli nelle impostazioni del tuo account App Store o Google Play. I rimborsi sono gestiti da Apple o Google secondo le loro politiche. I consumatori nell'UE godono dei diritti legali previsti dalla legge, che i presenti termini non limitano."
+   },
+   "s6": {
+    "title": "6. Uso consentito",
+    "body": "Non utilizzare l'app in modo improprio, non tentare di violarne la sicurezza o di eseguire attività di reverse engineering, salvo nei casi consentiti dalla legge."
+   },
+   "s7": {
+    "title": "7. Responsabilità",
+    "body": "iPilly è fornito \"così com'è\". Nella misura consentita dalla legge, non siamo responsabili per danni indiretti o per pregiudizi derivanti da promemoria mancati, tardivi o errati, o da dati errati inseriti dall'utente. Nulla nei presenti termini limita la responsabilità che non può essere limitata ai sensi della legge applicabile."
+   },
+   "s8": {
+    "title": "8. Modifiche e risoluzione",
+    "body": "Possiamo aggiornare l'app e i presenti termini. La versione corrente è disponibile nell'app e su https://ipilly.com/terms. Puoi smettere di usare iPilly in qualsiasi momento."
+   },
+   "s9": {
+    "title": "9. Legge applicabile",
+    "body": "I presenti termini sono disciplinati dalle leggi della Finlandia. I consumatori conservano la protezione delle leggi inderogabili del loro paese di residenza. Le controversie possono essere portate dinanzi al tribunale competente in Finlandia o, per i consumatori, dinanzi alla Commissione finlandese per le controversie dei consumatori (kuluttajariita.fi)."
+   },
+   "eula": "Il Contratto di licenza dell'utente finale per app in licenza standard di Apple si applica anche ai download effettuati dall'App Store."
+  }
+ }
+}

@@ -1,22 +1,21 @@
-# iPilly public site
+# ipilly.com
 
-Static legal, support and marketing pages for the iPilly medication reminder app (`com.ipilly.app`).
+Public website for iPilly, the ad-free medication reminder by iDevelop Labs, Finland.
+Served by GitHub Pages from `main` with the custom domain `ipilly.com` (HTTPS enforced).
 
-Published at: [https://ipilly.com](https://ipilly.com)
+- Languages: en (root), fi, sv, nb, da, et, de, fr, es, it, nl, pl, pt (`/<lang>/`).
+- Pages per language: home, `privacy`, `terms`, `support`.
+- Legacy Finnish URLs (`/index.fi`, `/privacy.fi`, `/terms.fi`, `/support.fi`) redirect to `/fi/...`.
+- Contact: ideveloplabs@gmail.com
+- © 2026 iDevelop Labs, Finland.
 
-This repository contains only public HTML, CSS and a favicon. It does not contain the app source, API keys or other secrets.
+## Editing
 
-- English and Finnish
-- Public contact and support: ideveloplabs@gmail.com
-- Provider: iDevelop Labs (Jami Hirvonen), Finland
-- Custom domain: `ipilly.com` (GitHub Pages)
+The HTML is generated. Do not edit pages by hand.
 
-Clean URLs (also available with a `.html` suffix):
+1. Site copy: `_build/i18n/<lang>.json`.
+2. Legal text and app labels come from the app (`artifacts/ipilly/i18n`):
+   `python3 _build/sync_app_i18n.py <path-to-app>/artifacts/ipilly/i18n`
+3. Build: `python3 _build/build.py` (writes pages, `sitemap.xml`, `robots.txt`).
 
-- https://ipilly.com/
-- https://ipilly.com/privacy
-- https://ipilly.com/terms
-- https://ipilly.com/support
-- Finnish: https://ipilly.com/index.fi, `/privacy.fi`, `/terms.fi`, `/support.fi`
-
-The privacy and terms wording matches the documents shipped in the iPilly app.
+Styles: `assets/site.css`. Images: `assets/img/`.

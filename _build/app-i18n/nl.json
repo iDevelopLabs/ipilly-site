@@ -1,0 +1,153 @@
+{
+ "languages": {
+  "en": "English",
+  "fi": "Suomi",
+  "sv": "Svenska",
+  "nb": "Norsk bokmål",
+  "da": "Dansk",
+  "et": "Eesti",
+  "de": "Deutsch",
+  "fr": "Français",
+  "es": "Español",
+  "it": "Italiano",
+  "nl": "Nederlands",
+  "pl": "Polski",
+  "pt": "Português"
+ },
+ "tabs": {
+  "settings": "Instellingen"
+ },
+ "account": {
+  "title": "Gebruikersprofiel",
+  "deleteAccount": "Account verwijderen"
+ },
+ "settings": {
+  "backup": {
+   "heading": "Versleutelde reservekopie",
+   "export": "Back-up maken naar bestand",
+   "restore": "Herstellen vanuit bestand"
+  },
+  "widget": {
+   "heading": "Mini-applicatie",
+   "showNames": "Toon medicijnnamen op widget"
+  },
+  "reliability": {
+   "heading": "Betrouwbaarheid van herinneringen"
+  }
+ },
+ "bugReport": {
+  "title": "Meld een bug"
+ },
+ "paywall": {
+  "title": "iPilly Plus",
+  "monthly": "Maandelijks",
+  "annual": "Jaarlijks",
+  "lifetime": "Levenslang",
+  "bestValue": "Beste waarde",
+  "fallbackMonthly": "€2.99",
+  "fallbackAnnual": "€19.99",
+  "fallbackLifetime": "€59.99"
+ },
+ "legal": {
+  "translationNote": "Dit is een vertaling. Bij tegenstrijdigheden is de Engelse versie leidend.",
+  "privacyLink": "Privacybeleid",
+  "termsLink": "Gebruiksvoorwaarden",
+  "back": "Terug",
+  "openHint": "Lees deze informatie offline in iPilly.",
+  "privacy": {
+   "title": "iPilly Privacybeleid",
+   "effectiveDate": "Ingangsdatum: 6 december 2026",
+   "intro": "iPilly is een medicatie-herinneringsapp gemaakt door iDevelop Labs, Finland (\"we\", \"ons\"). Wij zijn de verwerkingsverantwoordelijke voor de beperkte persoonsgegevens die hier worden beschreven. Contact: ideveloplabs@gmail.com.",
+   "short": {
+    "title": "De korte versie",
+    "body": "- iPilly is 'local-first'. Je medicijnen, schema's, innamegeschiedenis, profielen en notities worden alleen op je apparaat opgeslagen.\n- Geen advertenties. Geen analytics. Geen tracking. Wij verkopen of delen je gegevens niet voor advertentiedoeleinden.\n- Een account is optioneel. Je hebt er alleen een nodig om iPilly Plus op meerdere apparaten te gebruiken."
+   },
+   "device": {
+    "title": "Gegevens alleen op je apparaat opgeslagen",
+    "body": "Medicijnen, schema's, innamelogboeken, herhaalinformatie, zorgverlenerprofielen, notities en app-instellingen worden opgeslagen in de lokale opslag van de app op je apparaat. Wij hebben hier geen toegang toe. Herinneringen zijn lokale notificaties die door je apparaat worden gepland; ze worden niet via onze servers verzonden. Exportbestanden (CSV/PDF) worden op je apparaat aangemaakt en alleen gedeeld waar jij ze naartoe stuurt. Als je de app verwijdert, worden deze gegevens van het apparaat verwijderd (behoudens je eigen back-ups van het apparaat, zoals iCloud of Google-back-up)."
+   },
+   "account": {
+    "title": "Account (optioneel) — Clerk",
+    "body": "Als je een account aanmaakt, gebruiken we Clerk, Inc. (VS) als onze authenticatieprovider. Clerk verwerkt je e-mailadres, een gehasht wachtwoord (als je er een gebruikt), de naam en e-mail gedeeld door Google of Apple als je je via hen aanmeldt, en technische gegevens die nodig zijn om je veilig aangemeld te houden (zoals sessietokens, IP-adres en apparaat-/browserinformatie). Doel: je account aanmaken en beveiligen en je aankopen eraan koppelen. Rechtsgrond: uitvoering van een overeenkomst (GDPR Art. 6(1)(b)). Je gezondheidsgegevens worden nooit naar Clerk verzonden."
+   },
+   "purchases": {
+    "title": "Aankopen — Apple, Google en RevenueCat",
+    "body": "iPilly Plus wordt verkocht via de Apple App Store of Google Play, die betalingen verwerken onder hun eigen privacybeleid. Wij gebruiken RevenueCat, Inc. (VS) om te controleren of je een actieve Plus-aankoop hebt. RevenueCat ontvangt een anoniem app-gebruikers-ID (of je account-ID als je bent ingelogd), aankoopbewijzen, product-, prijs-, land- en apparaat-/OS-gegevens. Wij zien nooit je betaalkaartgegevens. Rechtsgrond: uitvoering van een overeenkomst en onze wettelijke verplichtingen (boekhouding)."
+   },
+   "notifications": {
+    "title": "Meldingen",
+    "body": "iPilly vraagt toestemming om meldingen te tonen zodat het je kan herinneren aan het innemen van je medicijnen. Meldingen worden lokaal op je apparaat aangemaakt. Wij maken geen gebruik van push-notificatieservers."
+   },
+   "bugReports": {
+    "title": "Foutrapporten (optioneel)",
+    "body": "Als je Instellingen > Fout rapporteren gebruikt, stuurt de app ons wat je typt (titel en beschrijving), het antwoord-e-mailadres als je ervoor kiest dit op te geven, en technische details over de app en het apparaat (app-versie en build, platform, besturingssysteemversie en app-taal). Er worden geen medicijn-, schema-, doserings- of profielgegevens toegevoegd. Het rapport gaat via onze kleine relay-server gehost door Replit, Inc. (VS), die het per e-mail doorstuurt naar onze Gmail-inbox (Google LLC, VS) en het niet opslaat. Je IP-adres wordt slechts kortstondig gebruikt om misbruik te beperken en wordt niet opgeslagen bij het rapport. Wij gebruiken foutrapporten alleen om je te antwoorden en problemen op te lossen. Rechtsgrond: ons gerechtvaardigd belang bij het verbeteren van de app en het beantwoorden van je verzoek (AVG Art. 6(1)(f)). Voeg alsjeblieft geen gezondheidsinformatie toe in een rapport."
+   },
+   "transfers": {
+    "title": "Internationale doorgiften",
+    "body": "Clerk, RevenueCat, Replit en Google (Gmail, gebruikt voor foutrapporten) zijn gevestigd in de Verenigde Staten. Doorgiften zijn gebaseerd op het EU-VS-kader voor gegevensprivacy en/of de standaardcontractbepalingen van de Europese Commissie."
+   },
+   "retention": {
+    "title": "Bewaartermijn",
+    "body": "Accountgegevens worden bewaard totdat je je account verwijdert. Aankoopgegevens worden bewaard zolang als vereist voor boekhoudkundige en wettelijke doeleinden. Lokale gegevens blijven op je apparaat totdat je ze of de app verwijdert. E-mails met foutrapporten worden verwijderd wanneer het probleem is opgelost, en uiterlijk 24 maanden nadat wij ze hebben ontvangen."
+   },
+   "rights": {
+    "title": "Je rechten",
+    "body": "Onder de AVG heb je het recht om je persoonsgegevens in te zien, te corrigeren, te verwijderen en over te dragen, bezwaar te maken tegen verwerking of deze te beperken, en een klacht in te dienen bij een toezichthoudende autoriteit (in Finland: de Data Protection Ombudsman, tietosuoja.fi). Je kunt je account op elk moment verwijderen in de app: Instellingen > Account > Account verwijderen. Hiermee wordt je Clerk-account verwijderd; de app biedt vervolgens aan om alle gegevens op dit apparaat te wissen. Voor andere verzoeken, e-mail ideveloplabs@gmail.com."
+   },
+   "children": {
+    "title": "Kinderen",
+    "body": "iPilly is bedoeld voor volwassenen (18+). Een verzorger kan herinneringen voor een kind in een profiel op het eigen apparaat bewaren; die gegevens blijven op het apparaat."
+   },
+   "medical": {
+    "title": "Medische disclaimer",
+    "body": "iPilly is een hulpmiddel voor herinneringen, geen medisch apparaat, en geeft geen medisch advies."
+   },
+   "changes": {
+    "title": "Wijzigingen",
+    "body": "Wij kunnen dit beleid bijwerken. De huidige versie is altijd beschikbaar in de app en op https://ipilly.com/privacy. Wij zullen je in de app op de hoogte stellen van belangrijke wijzigingen."
+   }
+  },
+  "terms": {
+   "title": "iPilly Gebruiksvoorwaarden",
+   "effectiveDate": "Ingangsdatum: 6 december 2026",
+   "intro": "Deze voorwaarden zijn van toepassing op de iPilly-app, geleverd door iDevelop Labs, Finland. Contact: ideveloplabs@gmail.com. Door iPilly te gebruiken, ga je akkoord met deze voorwaarden.",
+   "s1": {
+    "title": "1. Geen medisch advies",
+    "body": "iPilly helpt je herinneren je medicijnen in te nemen. Het is geen medisch apparaat en geeft geen medisch advies, diagnose of behandeling. Volg altijd de instructies van je arts of apotheker en de bijsluiter van het medicijn op. Vertrouw niet alleen op iPilly voor kritieke medicijnen."
+   },
+   "s2": {
+    "title": "2. Herinneringen kunnen falen",
+    "body": "Herinneringen zijn afhankelijk van je apparaat, de instellingen (meldingen, Niet storen, batterijoptimalisatie, exacte alarmen) en het besturingssysteem. Wij kunnen niet garanderen dat elke melding op tijd wordt afgeleverd. Je blijft zelf verantwoordelijk voor het correct innemen van je medicijnen."
+   },
+   "s3": {
+    "title": "3. Je gegevens",
+    "body": "Je medicijngegevens worden op je apparaat opgeslagen. Je bent verantwoordelijk voor je apparaat, de back-ups en eventuele exports die je deelt. Zie het Privacybeleid voor details."
+   },
+   "s4": {
+    "title": "4. Gebruikersprofiel",
+    "body": "Een account is optioneel. Als je er een aanmaakt, bewaar je inloggegevens dan veilig. Je kunt je account op elk moment verwijderen via Instellingen > Account."
+   },
+   "s5": {
+    "title": "5. iPilly Plus",
+    "body": "Basisherinneringen zijn gratis. iPilly Plus ontgrendelt extra functies en wordt aangeboden als een maandelijks of jaarlijks automatisch verlengend abonnement of een eenmalige aankoop voor het leven. Er is geen gratis proefperiode. De betaling wordt in rekening gebracht via je Apple ID of Google Play-account. Abonnementen worden automatisch verlengd tenzij ze ten minste 24 uur voor het einde van de huidige periode worden opgezegd; je kunt ze beheren of annuleren in je App Store- of Google Play-accountinstellingen. Terugbetalingen worden afgehandeld door Apple of Google volgens hun beleid. Consumenten in de EU hebben de wettelijke rechten zoals bepaald door de wet, die deze voorwaarden niet beperken."
+   },
+   "s6": {
+    "title": "6. Acceptabel gebruik",
+    "body": "Gebruik de app niet verkeerd, probeer de beveiliging niet te doorbreken en reverse-engineer de app niet, tenzij de wet dit toestaat."
+   },
+   "s7": {
+    "title": "7. Aansprakelijkheid",
+    "body": "iPilly wordt geleverd \"zoals het is\". Voor zover wettelijk toegestaan, zijn wij niet aansprakelijk voor indirecte schade of voor schade die voortvloeit uit gemiste, late of onjuiste herinneringen of uit onjuiste gegevens die je invoert. Niets in deze voorwaarden beperkt de aansprakelijkheid die niet kan worden beperkt onder het toepasselijk recht."
+   },
+   "s8": {
+    "title": "8. Wijzigingen en beëindiging",
+    "body": "Wij kunnen de app en deze voorwaarden bijwerken. De huidige versie is beschikbaar in de app en op https://ipilly.com/terms. Je kunt op elk moment stoppen met het gebruik van iPilly."
+   },
+   "s9": {
+    "title": "9. Toepasselijk recht",
+    "body": "Deze voorwaarden worden beheerst door de wetten van Finland. Consumenten behouden de bescherming van de dwingende wetten van hun woonland. Geschillen kunnen worden voorgelegd aan de bevoegde rechter in Finland of, voor consumenten, de Finse Raad voor Consumentengeschillen (kuluttajariita.fi)."
+   },
+   "eula": "De standaard Licentieovereenkomst voor Eindgebruikers van Apple voor gelicentieerde toepassingen is ook van toepassing op downloads uit de App Store."
+  }
+ }
+}

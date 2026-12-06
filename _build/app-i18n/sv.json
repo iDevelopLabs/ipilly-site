@@ -1,0 +1,153 @@
+{
+ "languages": {
+  "en": "English",
+  "fi": "Suomi",
+  "sv": "Svenska",
+  "nb": "Norsk bokmål",
+  "da": "Dansk",
+  "et": "Eesti",
+  "de": "Deutsch",
+  "fr": "Français",
+  "es": "Español",
+  "it": "Italiano",
+  "nl": "Nederlands",
+  "pl": "Polski",
+  "pt": "Português"
+ },
+ "tabs": {
+  "settings": "Inställningar"
+ },
+ "account": {
+  "title": "Konto",
+  "deleteAccount": "Ta bort konto"
+ },
+ "settings": {
+  "backup": {
+   "heading": "Krypterad säkerhetskopia",
+   "export": "Säkerhetskopiera till fil",
+   "restore": "Återställ från fil"
+  },
+  "widget": {
+   "heading": "Startskärmstillägg",
+   "showNames": "Visa läkemedelsnamn på widget"
+  },
+  "reliability": {
+   "heading": "Pålitlighet för påminnelser"
+  }
+ },
+ "bugReport": {
+  "title": "Rapportera fel"
+ },
+ "paywall": {
+  "title": "iPilly Plus",
+  "monthly": "Månadsvis",
+  "annual": "Årsvis",
+  "lifetime": "Livstid",
+  "bestValue": "Bästa pris",
+  "fallbackMonthly": "2,99 €",
+  "fallbackAnnual": "19,99 €",
+  "fallbackLifetime": "59,99 €"
+ },
+ "legal": {
+  "translationNote": "Detta är en översättning. Vid eventuella avvikelser gäller den engelska versionen.",
+  "privacyLink": "Integritetspolicy",
+  "termsLink": "Användarvillkor",
+  "back": "Tillbaka",
+  "openHint": "Läs denna information offline i iPilly.",
+  "privacy": {
+   "title": "iPilly Integritetspolicy",
+   "effectiveDate": "Ikraftträdandedatum: 6 december 2026",
+   "intro": "iPilly är en app för medicinpåminnelser skapad av iDevelop Labs, Finland (\"vi\", \"oss\"). Vi är personuppgiftsansvariga för den begränsade mängd personuppgifter som beskrivs här. Kontakt: ideveloplabs@gmail.com.",
+   "short": {
+    "title": "Den korta versionen",
+    "body": "- iPilly är lokalt prioriterad. Dina mediciner, scheman, doshistorik, profiler och anteckningar lagras endast på din enhet.\n- Inga annonser. Ingen analys. Ingen spårning. Vi säljer eller delar inte din data för marknadsföring.\n- Ett konto är valfritt. Du behöver bara ett för att behålla iPilly Plus på flera enheter."
+   },
+   "device": {
+    "title": "Data lagras endast på din enhet",
+    "body": "Mediciner, scheman, dosloggar, påfyllningsinformation, vårdgivarprofiler, anteckningar och appinställningar sparas i appens lokala lagring på din enhet. Vi har ingen tillgång till dem. Påminnelser är lokala aviseringar som schemaläggs av din enhet; de skickas inte via våra servrar. Exportfiler (CSV/PDF) skapas på din enhet och delas endast dit du väljer att skicka dem. Om du raderar appen raderas denna data från enheten (med reservation för dina egna enhetsbackupar, såsom iCloud eller Google backup)."
+   },
+   "account": {
+    "title": "Konto (valfritt) — Clerk",
+    "body": "Om du skapar ett konto använder vi Clerk, Inc. (USA) som vår autentiseringsleverantör. Clerk behandlar din e-postadress, ett hashat lösenord (om du använder ett), namnet och e-postadressen som delas av Google eller Apple om du loggar in med dem, samt teknisk data som krävs för att hålla dig säkert inloggad (såsom sessionstokens, IP-adress och enhets-/webbläsarinformation). Syfte: att skapa och säkra ditt konto och koppla dina köp till det. Rättslig grund: fullgörande av avtal (GDPR Art. 6(1)(b)). Din hälsodata skickas aldrig till Clerk."
+   },
+   "purchases": {
+    "title": "Köp — Apple, Google och RevenueCat",
+    "body": "iPilly Plus säljs via Apple App Store eller Google Play, som behandlar betalningar enligt sina egna integritetspolicyer. Vi använder RevenueCat, Inc. (USA) för att kontrollera om du har ett aktivt Plus-köp. RevenueCat tar emot ett anonymt app-användar-ID (eller ditt konto-ID om du är inloggad), köpekvitton, produkt-, pris-, land- och enhets-/OS-detaljer. Vi ser aldrig dina betalkortsuppgifter. Rättslig grund: fullgörande av avtal och våra rättsliga förpliktelser (bokföring)."
+   },
+   "notifications": {
+    "title": "Aviseringar",
+    "body": "iPilly ber om tillåtelse att visa aviseringar så att appen kan påminna dig om att ta dina mediciner. Aviseringar skapas lokalt på din enhet. Vi använder inte push-aviseringsservrar."
+   },
+   "bugReports": {
+    "title": "Felrapporter (valfritt)",
+    "body": "Om du använder Inställningar > Rapportera ett fel, skickar appen det du skriver (titel och beskrivning), svars-e-postadressen om du väljer att ange en, samt tekniska detaljer om appen och enheten (appversion och build, plattform, operativsystemversion och appens språk). Ingen medicin-, schema-, dos- eller profildata inkluderas. Rapporten går genom vår lilla reläserver som drivs av Replit, Inc. (USA), som vidarebefordrar den via e-post till vår Gmail-inkorg (Google LLC, USA) och lagrar den inte. Din IP-adress används endast kortvarigt för att begränsa missbruk och sparas inte med rapporten. Vi använder felrapporter endast för att svara dig och för att fixa problem. Rättslig grund: vårt berättigade intresse att laga appen och svara på din förfrågan (GDPR Art. 6(1)(f)). Vänligen inkludera inte hälsoinformation i en rapport."
+   },
+   "transfers": {
+    "title": "Internationella överföringar",
+    "body": "Clerk, RevenueCat, Replit och Google (Gmail, som används för felrapporter) finns i USA. Överföringar baseras på EU–US Data Privacy Framework och/eller Europeiska kommissionens standardavtalsklausuler."
+   },
+   "retention": {
+    "title": "Lagring",
+    "body": "Kontodata sparas tills du raderar ditt konto. Köpposter sparas så länge som krävs för bokföring och juridiska ändamål. Lokal data stannar på din enhet tills du raderar den eller appen. Felrapporter via e-post raderas när problemet är löst, och senast 24 månader efter att vi har tagit emot dem."
+   },
+   "rights": {
+    "title": "Dina rättigheter",
+    "body": "Enligt GDPR har du rätt att få tillgång till, korrigera, radera och exportera dina personuppgifter, att invända mot eller begränsa behandlingen, samt att lämna in ett klagomål till en tillsynsmyndighet (i Finland: Dataombudsmannen, tietosuoja.fi). Du kan radera ditt konto när som helst i appen: Inställningar > Konto > Radera konto. Detta raderar ditt Clerk-konto; appen erbjuder sedan att radera all data på denna enhet. För andra förfrågningar, mejla ideveloplabs@gmail.com."
+   },
+   "children": {
+    "title": "Barn",
+    "body": "iPilly är avsedd för vuxna (18+). En vårdgivare kan hålla påminnelser för ett barn i en profil på sin egen enhet; den datan stannar på enheten."
+   },
+   "medical": {
+    "title": "Medicinsk friskrivning",
+    "body": "iPilly är ett påminnelseverktyg, inte en medicinteknisk produkt, och ger inte medicinsk rådgivning."
+   },
+   "changes": {
+    "title": "Ändringar",
+    "body": "Vi kan uppdatera denna policy. Den nuvarande versionen finns alltid tillgänglig i appen och på https://ipilly.com/privacy. Vi meddelar dig i appen vid betydande ändringar."
+   }
+  },
+  "terms": {
+   "title": "iPilly Användarvillkor",
+   "effectiveDate": "Ikraftträdandedatum: 6 december 2026",
+   "intro": "Dessa villkor gäller för iPilly-appen, tillhandahållen av iDevelop Labs, Finland. Kontakt: ideveloplabs@gmail.com. Genom att använda iPilly godkänner du dessa villkor.",
+   "s1": {
+    "title": "1. Inte medicinsk rådgivning",
+    "body": "iPilly hjälper dig att komma ihåg att ta mediciner. Det är inte en medicinteknisk produkt och tillhandahåller inte medicinsk rådgivning, diagnos eller behandling. Följ alltid instruktionerna från din läkare eller apotekspersonal och medicinens bipacksedel. Lita inte enbart på iPilly för kritiska mediciner."
+   },
+   "s2": {
+    "title": "2. Påminnelser kan misslyckas",
+    "body": "Påminnelser beror på din enhet, dess inställningar (aviseringar, Stör ej, batterioptimering, exakta larm) och operativsystemet. Vi kan inte garantera att varje avisering levereras i tid. Du förblir ansvarig för att ta dina mediciner korrekt."
+   },
+   "s3": {
+    "title": "3. Din data",
+    "body": "Din medicindata lagras på din enhet. Du ansvarar för din enhet, dess backup och eventuella exportfiler du delar. Se integritetspolicyn för detaljer."
+   },
+   "s4": {
+    "title": "4. Konto",
+    "body": "Ett konto är valfritt. Om du skapar ett, förvara dina inloggningsuppgifter säkert. Du kan radera ditt konto när som helst under Inställningar > Konto."
+   },
+   "s5": {
+    "title": "5. iPilly Plus",
+    "body": "Grundläggande påminnelser är gratis. iPilly Plus låser upp extra funktioner och erbjuds som en månads- eller årsprenumeration som förnyas automatiskt, eller ett engångsköp för livstid. Det finns ingen gratis testperiod. Betalning debiteras ditt Apple ID eller Google Play-konto. Prenumerationer förnyas automatiskt om de inte sägs upp minst 24 timmar före slutet av den aktuella perioden; du kan hantera eller säga upp dem i dina App Store- eller Google Play-kontoinställningar. Återbetalningar hanteras av Apple eller Google enligt deras policyer. Konsumenter i EU har lagstadgade rättigheter, vilka dessa villkor inte begränsar."
+   },
+   "s6": {
+    "title": "6. Acceptabel användning",
+    "body": "Missbruka inte appen, försök inte bryta dess säkerhet eller reverse-engineera den utom där lagen tillåter."
+   },
+   "s7": {
+    "title": "7. Ansvar",
+    "body": "iPilly tillhandahålls \"i befintligt skick\". I den utsträckning lagen tillåter är vi inte ansvariga för indirekta skador eller skada till följd av missade, sena eller felaktiga påminnelser eller felaktig data du anger. Ingenting i dessa villkor begränsar ansvar som inte kan begränsas enligt tillämplig lag."
+   },
+   "s8": {
+    "title": "8. Ändringar och uppsägning",
+    "body": "Vi kan komma att uppdatera appen och dessa villkor. Den nuvarande versionen finns tillgänglig i appen och på https://ipilly.com/terms. Du kan när som helst sluta använda iPilly."
+   },
+   "s9": {
+    "title": "9. Tillämplig lag",
+    "body": "Dessa villkor styrs av Finlands lagar. Konsumenter behåller skyddet från tvingande lagstiftning i sitt bosättningsland. Tvister kan hänskjutas till behörig domstol i Finland eller, för konsumenter, till Konsumenttvistenämnden i Finland (kuluttajariita.fi)."
+   },
+   "eula": "Apples standardavtal för slutanvändare av licensierade applikationer gäller även för nedladdningar från App Store."
+  }
+ }
+}

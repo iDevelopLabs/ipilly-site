@@ -1,0 +1,48 @@
+{
+"meta": {"title": "iPilly — ad-free medication reminders that stay on your device", "description": "iPilly is an ad-free medication reminder for iPhone and Android. Medicines, schedules and history stay on your device. No ads, no analytics, no tracking. 13 languages."},
+"nav": {"home": "Home", "features": "Features", "plus": "Plus", "faq": "FAQ", "privacy": "Privacy", "terms": "Terms", "support": "Support", "language": "Language", "skip": "Skip to content", "menu": "Main"},
+"hero": {"kicker": "Ad-free medication reminder", "title": "Medication reminders that stay on your device", "lead": "iPilly reminds you when it's time for your medicines and keeps a calm record of every dose. Everything is stored only on your phone. An account is optional.", "chips": ["No ads", "No analytics", "No tracking", "Account optional"], "soon": "Coming soon to", "appstore": "App Store", "play": "Google Play", "shotAlt": "iPilly Today screen showing the day's doses"},
+"features": {"title": "Everything you need to stay on track", "lead": "Simple enough for every day, flexible enough for complicated routines.", "items": [
+ ["Gentle reminders on time", "Local notifications when a dose is due, a follow-up if it isn't marked yet, and snooze when you need a moment."],
+ ["Every kind of schedule", "Every day, every few hours, certain weekdays, every few days, on-and-off cycles, changing (taper) doses or as needed."],
+ ["Today at a glance", "Take, skip, snooze or undo each dose — or take a whole group at once."],
+ ["History and adherence", "A history calendar and adherence for the last 7 and 30 days. Correct a missed dose later."],
+ ["Refill reminders", "Track how much is left and get a reminder before a medicine runs out."],
+ ["People and pets", "Keep medicines and reminders separate for each person or pet on the same device."],
+ ["Home-screen widgets", "See today's doses on your home screen and mark them taken. You can hide medicine names on the widget."],
+ ["Encrypted backup", "Move to a new phone with a password-protected backup file. Backups are free and never uploaded by iPilly."],
+ ["13 languages, easy to read", "Big, clear buttons and text, light or dark appearance, and your choice of 13 languages."]
+]},
+"shots": {"title": "Calm, clear and made for every day", "lead": "Real screens from the iPilly app.", "captions": ["Today's doses at a glance", "Flexible schedules for any routine", "See how well you are keeping up", "People and pets, kept separate"]},
+"privacy": {"title": "Private by design", "lead": "Your health information is yours. iPilly is built so that it never needs to leave your phone.", "items": [
+ ["Stays on your device", "Medicines, schedules, dose history, profiles and notes are stored only on your phone. We have no access to them."],
+ ["No ads, no analytics, no tracking", "We do not sell or share your data for advertising, and there are no trackers in the app."],
+ ["Account is optional", "Sign in with email and password, Google or Apple only if you want iPilly Plus on another device. Medicines and logs are never uploaded."],
+ ["Reminders made on the phone", "Reminders are local notifications created by your device, not sent through our servers."]
+], "link": "Read the privacy policy"},
+"plus": {"title": "iPilly Plus", "lead": "Core reminders stay free: unlimited medicines, all schedules, reminders, history, refills, widgets and backups. Plus adds a little extra.", "includes": "Plus includes", "benefits": ["More profiles for other people or pets on the same device", "Export your medication history as CSV or PDF", "Support the development of ad-free iPilly"], "perMonth": "per month", "perYear": "per year", "once": "one-time purchase", "save": "Save 44%", "renewM": "Renews monthly", "renewY": "Renews yearly", "noRenew": "Never renews", "note": "No free trial and no advertising. Prices are shown in euros; your App Store or Google Play shows the final local price before you pay. Subscriptions renew automatically until you cancel them in your store account."},
+"faq": {"title": "Questions and answers", "items": [
+ ["Is iPilly free?", "Yes. Unlimited medicines, every schedule type, reminders, history, refills, widgets and encrypted backups are free, with no ads. iPilly Plus is an optional purchase for extra profiles and history exports."],
+ ["Where is my data stored?", "Only on your phone. Your medicines and dose history are not uploaded to us or to any account."],
+ ["Do I need an account?", "No. An account (email and password, Google or Apple) is only used to keep iPilly Plus across devices. You can delete it at any time in the app."],
+ ["How do I move iPilly to a new phone?", "Create an encrypted backup in {settings} > {backupHeading} and restore it on the new phone. You choose the password, and there is no password recovery, so keep it safe."],
+ ["Why did a reminder arrive late?", "Notification permission, Do Not Disturb, battery saving or force-stopping the app can delay reminders. Check {settings} > {reliability} in iPilly."],
+ ["Does iPilly give medical advice?", "No. iPilly is a reminder tool, not a medical device. Always follow your doctor or pharmacist and the package leaflet."]
+]},
+"contact": {"title": "Need help?", "body": "Email us and we'll get back to you. We read messages in English and Finnish.", "cta": "Visit support"},
+"footer": {"tagline": "Ad-free medication reminders that stay on your device.", "disclaimer": "iPilly is a reminder tool, not a medical device, and does not give medical advice.", "copyright": "© 2026 iDevelop Labs, Finland.", "contact": "Contact", "trademarks": "App Store is a trademark of Apple Inc. Google Play is a trademark of Google LLC."},
+"support": {"title": "iPilly support", "lead": "Need help with iPilly? Email us. We read messages in English and Finnish.", "email": "Email", "provider": "iPilly is provided by iDevelop Labs, Finland.", "sections": [
+ ["Optional account", ["You can use all core reminders without signing in. An account (email and password, Google or Apple) is only used to keep iPilly Plus across devices. Medicines and logs stay on your device.", "To delete your account, open iPilly and go to {settings} > {account} > {deleteAccount}. This deletes the account. The app then asks whether to keep or erase the data on this device."]],
+ ["Purchases", ["iPilly Plus is sold through the App Store or Google Play. There is no free trial. To manage or cancel a subscription, use your Apple ID or Google Play account settings. Refunds are handled by Apple or Google. You can also restore purchases in iPilly under {settings}."]],
+ ["Moving to a new phone", ["In iPilly, open {settings} > {backupHeading} > {backupExport}, choose a password and save the file somewhere you can reach from your new phone.", "On the new phone, install iPilly and choose {backupRestore}. This is also offered on the welcome screen. There is no password recovery: if you forget the backup password, nobody can restore the backup."]],
+ ["Widgets", ["Add the iPilly widget from your home screen's widget menu to see today's doses and mark them taken. To show dose numbers instead of medicine names, turn off {settings} > {widgetHeading} > {widgetShowNames}. Lock-screen widgets always hide medicine names."]],
+ ["If reminders arrive late or not at all", ["Reminders are created on your device. They can be delayed by notification permission, Do Not Disturb, battery saver, or force-stopping the app. In iPilly, open {settings} and check {reliability}, then allow notifications (and exact alarms on Android if your phone asks). Opening the app every few days helps keep upcoming reminders scheduled. We cannot guarantee that every notification arrives on time."]],
+ ["Report a bug", ["You can send a report straight from the app: {settings} > {bugReport}. Please do not include health information."]]
+]},
+"privacyExtra": {
+ "backup": ["Encrypted backups", "If you create a backup in {settings}, iPilly encrypts your local data on your device with a password you choose (AES-256-GCM) and saves it as a file. iPilly never uploads the file; you decide where to save or share it. We cannot open it, and there is no password recovery."],
+ "widgets": ["Widgets", "If you add an iPilly widget, today's doses are shared with the widget on your device so it can show them. This data stays on the device. You can hide medicine names on home-screen widgets in {settings}; lock-screen widgets always hide them."]
+},
+"legalOther": "Other documents",
+"notfound": {"title": "Page not found", "body": "The page you are looking for doesn't exist or has moved.", "home": "Go to the home page"}
+}

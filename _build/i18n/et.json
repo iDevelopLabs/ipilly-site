@@ -1,0 +1,48 @@
+{
+"meta": {"title": "iPilly — reklaamivaba ravimimeeldetuletus, mille andmed jäävad sinu seadmesse", "description": "iPilly on reklaamivaba ravimimeeldetuletus iPhone'ile ja Androidile. Ravimid, ajakavad ja ajalugu jäävad sinu seadmesse. Reklaamideta, analüütikata ja jälgimiseta. 13 keelt."},
+"nav": {"home": "Avaleht", "features": "Võimalused", "plus": "Plus", "faq": "KKK", "privacy": "Privaatsus", "terms": "Tingimused", "support": "Tugi", "language": "Keel", "skip": "Liigu sisu juurde", "menu": "Peamenüü"},
+"hero": {"kicker": "Reklaamivaba ravimimeeldetuletus", "title": "Ravimimeeldetuletused, mis jäävad sinu seadmesse", "lead": "iPilly tuletab meelde, kui on aeg ravimeid võtta, ja peab rahulikult arvet iga annuse üle. Kõik salvestatakse ainult sinu telefoni. Konto on vabatahtlik.", "chips": ["Reklaamideta", "Analüütikata", "Jälgimiseta", "Konto vabatahtlik"], "soon": "Varsti saadaval:", "appstore": "App Store", "play": "Google Play", "shotAlt": "iPilly Täna-vaade päeva annustega"},
+"features": {"title": "Kõik, mida vajad, et püsida graafikus", "lead": "Piisavalt lihtne igaks päevaks, piisavalt paindlik ka keerulisteks raviskeemideks.", "items": [
+ ["Õrnad meeldetuletused õigel ajal", "Kohalikud teavitused, kui annus on käes, korduv meeldetuletus, kui seda pole veel märgitud, ja edasilükkamine, kui vajad hetke."],
+ ["Igasugused ajakavad", "Iga päev, iga paari tunni järel, kindlatel nädalapäevadel, iga paari päeva järel, pausidega tsüklid, muutuvad (vähenevad) annused või vajaduse korral."],
+ ["Päev ühe pilguga", "Märgi iga annus võetuks või vahelejäetuks, lükka edasi või võta tagasi – või võta terve rühm korraga."],
+ ["Ajalugu ja ravisoostumus", "Ajaloo kalender ja ravisoostumus viimase 7 ja 30 päeva kohta. Vahele jäänud annust saab hiljem parandada."],
+ ["Varude meeldetuletused", "Jälgi, kui palju ravimit on alles, ja saa meeldetuletus enne, kui see otsa saab."],
+ ["Inimesed ja lemmikloomad", "Hoia iga inimese või lemmiklooma ravimid ja meeldetuletused samas seadmes eraldi."],
+ ["Avaekraani vidinad", "Näe tänaseid annuseid avaekraanil ja märgi need võetuks. Ravimite nimed saab vidinas peita."],
+ ["Krüpteeritud varukoopia", "Koli uude telefoni parooliga kaitstud varukoopiafaili abil. Varukoopiad on tasuta ja iPilly ei laadi neid kunagi üles."],
+ ["13 keelt, kerge lugeda", "Suured selged nupud ja tekst, hele või tume välimus ning 13 keelt, mille vahel valida."]
+]},
+"shots": {"title": "Rahulik, selge ja loodud igapäevaseks kasutuseks", "lead": "Päris vaated iPilly rakendusest.", "captions": ["Tänased annused ühe pilguga", "Paindlikud ajakavad iga rutiini jaoks", "Vaata, kuidas ravi edeneb", "Inimesed ja lemmikloomad eraldi"]},
+"privacy": {"title": "Privaatsus algusest peale", "lead": "Sinu terviseandmed kuuluvad sulle. iPilly on loodud nii, et need ei pea kunagi sinu telefonist lahkuma.", "items": [
+ ["Jääb sinu seadmesse", "Ravimid, ajakavad, annuste ajalugu, profiilid ja märkmed salvestatakse ainult sinu telefoni. Meil pole neile juurdepääsu."],
+ ["Reklaamideta, analüütikata, jälgimiseta", "Me ei müü ega jaga sinu andmeid reklaami jaoks ja rakenduses pole jälgijaid."],
+ ["Konto on vabatahtlik", "Logi sisse e-posti ja parooliga, Google'i või Apple'iga ainult siis, kui soovid iPilly Plussi kasutada ka teises seadmes. Ravimeid ja logisid ei laadita kunagi üles."],
+ ["Meeldetuletused tekivad telefonis", "Meeldetuletused on sinu seadme loodud kohalikud teavitused ja neid ei saadeta meie serverite kaudu."]
+], "link": "Loe privaatsuspoliitikat"},
+"plus": {"title": "iPilly Plus", "lead": "Põhilised meeldetuletused jäävad tasuta: piiramatult ravimeid, kõik ajakavad, meeldetuletused, ajalugu, varud, vidinad ja varukoopiad. Plus lisab natuke ekstrat.", "includes": "Plus sisaldab", "benefits": ["Rohkem profiile teistele inimestele või lemmikloomadele samas seadmes", "Ravimiajaloo eksport CSV- või PDF-vormingus", "Toetad reklaamivaba iPilly arendamist"], "perMonth": "kuus", "perYear": "aastas", "once": "ühekordne ost", "save": "Säästa 44%", "renewM": "Uueneb igakuiselt", "renewY": "Uueneb igal aastal", "noRenew": "Ei uuene", "note": "Tasuta prooviperioodi ega reklaame pole. Hinnad on eurodes; App Store või Google Play näitab enne maksmist lõplikku kohalikku hinda. Tellimused uuenevad automaatselt, kuni tühistad need oma poe kontol."},
+"faq": {"title": "Küsimused ja vastused", "items": [
+ ["Kas iPilly on tasuta?", "Jah. Piiramatult ravimeid, kõik ajakavatüübid, meeldetuletused, ajalugu, varud, vidinad ja krüpteeritud varukoopiad on tasuta ja reklaamideta. iPilly Plus on vabatahtlik ost lisaprofiilide ja ajaloo ekspordi jaoks."],
+ ["Kuhu minu andmed salvestatakse?", "Ainult sinu telefoni. Sinu ravimeid ja annuste ajalugu ei laadita üles meile ega ühelegi kontole."],
+ ["Kas mul on vaja kontot?", "Ei. Kontot (e-post ja parool, Google või Apple) kasutatakse ainult iPilly Plussi säilitamiseks eri seadmetes. Saad selle rakenduses igal ajal kustutada."],
+ ["Kuidas iPilly uude telefoni kolida?", "Loo krüpteeritud varukoopia jaotises {settings} > {backupHeading} ja taasta see uues telefonis. Parooli valid ise ja seda ei saa taastada, seega hoia see kindlas kohas."],
+ ["Miks meeldetuletus hilines?", "Teavituste luba, režiim Mitte segada, akusääst või rakenduse sundsulgemine võivad meeldetuletusi viivitada. Kontrolli iPillys jaotist {settings} > {reliability}."],
+ ["Kas iPilly annab meditsiinilist nõu?", "Ei. iPilly on meeldetuletuse tööriist, mitte meditsiiniseade. Järgi alati arsti või apteekri juhiseid ja pakendi infolehte."]
+]},
+"contact": {"title": "Vajad abi?", "body": "Saada meile e-kiri ja me vastame. Loeme sõnumeid inglise ja soome keeles.", "cta": "Ava tugi"},
+"footer": {"tagline": "Reklaamivabad ravimimeeldetuletused, mis jäävad sinu seadmesse.", "disclaimer": "iPilly on meeldetuletuse tööriist, mitte meditsiiniseade, ega anna meditsiinilist nõu.", "copyright": "© 2026 iDevelop Labs, Soome.", "contact": "Kontakt", "trademarks": "App Store on Apple Inc. kaubamärk. Google Play on Google LLC kaubamärk."},
+"support": {"title": "iPilly tugi", "lead": "Vajad iPillyga abi? Saada meile e-kiri. Loeme sõnumeid inglise ja soome keeles.", "email": "E-post", "provider": "iPillyt pakub iDevelop Labs, Soome.", "sections": [
+ ["Vabatahtlik konto", ["Kõiki põhilisi meeldetuletusi saab kasutada sisse logimata. Kontot (e-post ja parool, Google või Apple) kasutatakse ainult iPilly Plussi säilitamiseks eri seadmetes. Ravimid ja logid jäävad sinu seadmesse.", "Konto kustutamiseks ava iPilly ja vali {settings} > {account} > {deleteAccount}. See kustutab konto. Seejärel küsib rakendus, kas selle seadme andmed jätta alles või kustutada."]],
+ ["Ostud", ["iPilly Plussi müüakse App Store'is ja Google Plays. Tasuta prooviperioodi pole. Tellimust saad hallata või tühistada oma Apple ID või Google Play konto seadetes. Raha tagastamisega tegelevad Apple või Google. Oste saab iPillys taastada ka jaotises {settings}."]],
+ ["Uude telefoni kolimine", ["Ava iPillys {settings} > {backupHeading} > {backupExport}, vali parool ja salvesta fail kohta, millele pääsed ligi ka uuest telefonist.", "Paigalda iPilly uude telefoni ja vali {backupRestore}. Seda pakutakse ka tervituskuval. Parooli ei saa taastada: kui unustad varukoopia parooli, ei saa keegi varukoopiat taastada."]],
+ ["Vidinad", ["Lisa iPilly vidin avaekraani vidinamenüüst, et näha tänaseid annuseid ja märkida need võetuks. Kui soovid ravimite nimede asemel näha annuste numbreid, lülita välja {settings} > {widgetHeading} > {widgetShowNames}. Lukustuskuva vidinad peidavad ravimite nimed alati."]],
+ ["Kui meeldetuletused hilinevad või ei tule üldse", ["Meeldetuletused luuakse sinu seadmes. Neid võivad viivitada teavituste luba, režiim Mitte segada, akusääst või rakenduse sundsulgemine. Ava iPillys {settings} ja kontrolli jaotist {reliability}, seejärel luba teavitused (ja Androidis täpsed äratused, kui telefon seda küsib). Kui avad rakenduse iga paari päeva tagant, püsivad tulevased meeldetuletused ajastatuna. Me ei saa garanteerida, et iga teavitus saabub õigel ajal."]],
+ ["Teata veast", ["Saad saata teate otse rakendusest: {settings} > {bugReport}. Palun ära lisa terviseandmeid."]]
+]},
+"privacyExtra": {
+ "backup": ["Krüpteeritud varukoopiad", "Kui lood varukoopia jaotises {settings}, krüpteerib iPilly sinu kohalikud andmed seadmes sinu valitud parooliga (AES-256-GCM) ja salvestab need failina. iPilly ei laadi faili kunagi üles; sina otsustad, kuhu see salvestatakse või kellega jagatakse. Meie ei saa seda avada ja parooli ei saa taastada."],
+ "widgets": ["Vidinad", "Kui lisad iPilly vidina, jagatakse tänased annused sinu seadmes vidinaga, et see saaks neid kuvada. Andmed jäävad seadmesse. Avaekraani vidinates saab ravimite nimed peita jaotises {settings}; lukustuskuva vidinad peidavad need alati."]
+},
+"legalOther": "Muud dokumendid",
+"notfound": {"title": "Lehte ei leitud", "body": "Otsitud lehte ei ole olemas või see on teisaldatud.", "home": "Mine avalehele"}
+}

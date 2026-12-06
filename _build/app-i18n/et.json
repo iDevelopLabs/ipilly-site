@@ -1,0 +1,153 @@
+{
+ "languages": {
+  "en": "English",
+  "fi": "Suomi",
+  "sv": "Svenska",
+  "nb": "Norsk bokmål",
+  "da": "Dansk",
+  "et": "Eesti",
+  "de": "Deutsch",
+  "fr": "Français",
+  "es": "Español",
+  "it": "Italiano",
+  "nl": "Nederlands",
+  "pl": "Polski",
+  "pt": "Português"
+ },
+ "tabs": {
+  "settings": "Seaded"
+ },
+ "account": {
+  "title": "Konto",
+  "deleteAccount": "Kustuta konto"
+ },
+ "settings": {
+  "backup": {
+   "heading": "Krüpteeritud varukoopia",
+   "export": "Varunda faili",
+   "restore": "Taasta failist"
+  },
+  "widget": {
+   "heading": "Vidin",
+   "showNames": "Kuva ravimite nimed vidinal"
+  },
+  "reliability": {
+   "heading": "Meeldetuletuste töökindlus"
+  }
+ },
+ "bugReport": {
+  "title": "Teata veast"
+ },
+ "paywall": {
+  "title": "iPilly Plus",
+  "monthly": "Igakuine",
+  "annual": "Aastane",
+  "lifetime": "Eluaegne",
+  "bestValue": "Parim väärtus",
+  "fallbackMonthly": "2,99 €",
+  "fallbackAnnual": "19,99 €",
+  "fallbackLifetime": "59,99 €"
+ },
+ "legal": {
+  "translationNote": "See on tõlge. Vastuolu korral kehtib ingliskeelne versioon.",
+  "privacyLink": "Privaatsuspoliitika",
+  "termsLink": "Kasutustingimused",
+  "back": "Tagasi",
+  "openHint": "Loe seda teavet võrguühenduseta iPillys.",
+  "privacy": {
+   "title": "iPilly privaatsuspoliitika",
+   "effectiveDate": "Jõustumiskuupäev: 6. detsember 2026",
+   "intro": "iPilly on ravimite meeldetuletamise rakendus, mille on loonud iDevelop Labs, Soome (\"meie\"). Oleme siin kirjeldatud piiratud isikuandmete vastutav töötleja. Kontakt: ideveloplabs@gmail.com.",
+   "short": {
+    "title": "Lühiversioon",
+    "body": "- iPilly on kohaliku andmesalvestusega. Teie ravimid, ajakavad, annustamisajalugu, profiilid ja märkmed salvestatakse ainult teie seadmesse.\n- Reklaame pole. Analüütikat pole. Jälgimist pole. Me ei müü ega jaga teie andmeid reklaami eesmärgil.\n- Konto on vabatahtlik. Vajate seda vaid iPilly Plus-i kasutamiseks mitmes seadmes."
+   },
+   "device": {
+    "title": "Andmed salvestatakse ainult teie seadmes",
+    "body": "Ravimid, ajakavad, annustamislogid, kordusretseptide teave, hooldajate profiilid, märkmed ja rakenduse seaded salvestatakse rakenduse kohalikku mällu teie seadmes. Meil pole neile juurdepääsu. Meeldetuletused on kohalikud teavitused, mida haldab teie seade; neid ei saadeta meie serverite kaudu. Ekspordifailid (CSV/PDF) luuakse teie seadmes ja neid jagatakse ainult teie valitud kohtadesse. Rakenduse kustutamisel kustutatakse ka need andmed seadmest (sõltuvalt teie varukoopiatest, nagu iCloud või Google varukoopia)."
+   },
+   "account": {
+    "title": "Konto (vabatahtlik) — Clerk",
+    "body": "Kui loote konto, kasutame autentimisteenuse pakkujana ettevõtet Clerk, Inc. (USA). Clerk töötleb teie e-posti aadressi, räsi-parooli (kui kasutate seda), Google'i või Apple'i poolt jagatud nime ja e-posti aadressi (kui logite nendega sisse) ning tehnilisi andmeid, mis on vajalikud turvalise sisselogimise tagamiseks (nt sessioonitokenid, IP-aadress ja seadme/brauseri teave). Eesmärk: konto loomine ja turvamine ning ostude sidumine sellega. Õiguslik alus: lepingu täitmine (GDPR Art. 6(1)(b)). Teie terviseandmeid Clerkile kunagi ei saadeta."
+   },
+   "purchases": {
+    "title": "Ostud — Apple, Google ja RevenueCat",
+    "body": "iPilly Plus-i müüakse Apple App Store'i või Google Play kaudu, mis töötlevad makseid vastavalt oma privaatsuspoliitikale. Kasutame ettevõtet RevenueCat, Inc. (USA), et kontrollida, kas teil on aktiivne Plus-i ost. RevenueCat saab anonüümse rakenduse kasutaja ID (või teie konto ID, kui olete sisse logitud), ostukviitungid, toote-, hinna-, riigi- ja seadme/OS-i üksikasjad. Me ei näe kunagi teie pangakaardi andmeid. Õiguslik alus: lepingu täitmine ja meie juriidilised kohustused (raamatupidamine)."
+   },
+   "notifications": {
+    "title": "Teavitused",
+    "body": "iPilly palub luba teavituste kuvamiseks, et meelde tuletada ravimite võtmist. Teavitused luuakse lokaalselt teie seadmes. Me ei kasuta tõuketeavituste servereid."
+   },
+   "bugReports": {
+    "title": "Veateated (vabatahtlik)",
+    "body": "Kui kasutate valikut Seaded > Teata veast, saadab rakendus teie kirjutatu (pealkiri ja kirjeldus), vastuse e-posti aadressi (kui otsustate selle anda) ning tehnilised üksikasjad rakenduse ja seadme kohta (rakenduse versioon ja järk, platvorm, operatsioonisüsteemi versioon ja rakenduse keel). Ravimite, ajakava, annustamise või profiili andmeid ei kaasata. Aruanne läbib meie väikest vahendusserverit, mida haldab Replit, Inc. (USA), mis edastab selle e-posti teel meie Gmail-i postkasti (Google LLC, USA) ega salvesta seda. Teie IP-aadressi kasutatakse vaid lühiajaliselt väärkasutuse piiramiseks ja seda ei salvestata koos aruandega. Kasutame veateateid ainult teile vastamiseks ja probleemide lahendamiseks. Õiguslik alus: meie õigustatud huvi rakendust parandada ja teie päringule vastata (GDPR Art. 6(1)(f)). Palun ärge lisage aruandesse terviseandmeid."
+   },
+   "transfers": {
+    "title": "Rahvusvahelised andmeedastused",
+    "body": "Clerk, RevenueCat, Replit ja Google (Gmail, mida kasutatakse veateadete jaoks) asuvad Ameerika Ühendriikides. Andmeedastused põhinevad EL-i ja USA andmekaitseraamistikul (EU–US Data Privacy Framework) ja/või Euroopa Komisjoni standardklauslitel."
+   },
+   "retention": {
+    "title": "Säilitamine",
+    "body": "Kontodandmeid säilitatakse kuni konto kustutamiseni. Ostuandmeid säilitatakse nii kaua, kui see on raamatupidamislikel ja juriidilistel põhjustel vajalik. Kohalikud andmed säilivad seadmes kuni nende või rakenduse kustutamiseni. Veateadete e-kirjad kustutatakse pärast probleemi lahendamist, kuid hiljemalt 24 kuud pärast nende kättesaamist."
+   },
+   "rights": {
+    "title": "Teie õigused",
+    "body": "Vastavalt GDPR-ile on teil õigus oma isikuandmetele juurde pääseda, neid parandada, kustutada ja eksportida, samuti esitada vastuväiteid töötlemisele või seda piirata ning esitada kaebus järelevalveasutusele (Soomes: Andmekaitseombudsman, tietosuoja.fi). Saate oma konto igal ajal rakenduses kustutada: Seaded > Konto > Kustuta konto. See kustutab teie Clerk-i konto; seejärel pakub rakendus võimalust kõik sellel seadmel olevad andmed kustutada. Muude päringute korral saatke e-kiri aadressile ideveloplabs@gmail.com."
+   },
+   "children": {
+    "title": "Lapsed",
+    "body": "iPilly on mõeldud täiskasvanutele (18+). Hooldaja võib hoida lapse meeldetuletusi profiilil omaenda seadmes; need andmed jäävad seadmesse."
+   },
+   "medical": {
+    "title": "Meditsiiniline lahtiütlus",
+    "body": "iPilly on meeldetuletustööriist, mitte meditsiiniseade, ja ei anna meditsiinilist nõu."
+   },
+   "changes": {
+    "title": "Muudatused",
+    "body": "Võime seda poliitikat uuendada. Kehtiv versioon on alati saadaval rakenduses ja veebilehel https://ipilly.com/privacy. Teavitame teid rakenduses olulistest muudatustest."
+   }
+  },
+  "terms": {
+   "title": "iPilly Kasutustingimused",
+   "effectiveDate": "Jõustumiskuupäev: 6. detsember 2026",
+   "intro": "Need tingimused kehtivad iPilly rakendusele, mida pakub iDevelop Labs, Soome. Kontakt: ideveloplabs@gmail.com. iPilly-t kasutades nõustute nende tingimustega.",
+   "s1": {
+    "title": "1. Mitte meditsiiniline nõu",
+    "body": "iPilly aitab teil ravimite võtmist meeles pidada. See ei ole meditsiiniseade ega anna meditsiinilist nõu, diagnoosi ega ravi. Järgige alati oma arsti või apteekri juhiseid ja ravimi infolehte. Ärge lootke kriitiliste ravimite puhul ainult iPilly-le."
+   },
+   "s2": {
+    "title": "2. Meeldetuletused võivad ebaõnnestuda",
+    "body": "Meeldetuletused sõltuvad teie seadmest, selle seadetest (teavitused, Ära sega, aku optimeerimine, täpsed alarmid) ja operatsioonisüsteemist. Me ei saa garanteerida, et iga teavitus saabub õigeaegselt. Vastutate endiselt oma ravimite korrektse võtmise eest."
+   },
+   "s3": {
+    "title": "3. Teie andmed",
+    "body": "Teie ravimiandmed salvestatakse teie seadmesse. Vastutate oma seadme, varukoopiate ja jagatud ekspordifailide eest. Lisateavet leiate privaatsuspoliitikast."
+   },
+   "s4": {
+    "title": "4. Konto",
+    "body": "Konto on vabatahtlik. Kui loote konto, hoidke oma sisselogimisandmeid turvaliselt. Saate oma konto igal ajal kustutada jaotises Seaded > Konto."
+   },
+   "s5": {
+    "title": "5. iPilly Plus",
+    "body": "Põhilised meeldetuletused on tasuta. iPilly Plus avab lisafunktsioonid ja seda pakutakse igakuise või aastase automaatselt uueneva tellimusena või ühekordse eluaegse ostuna. Tasuta prooviperioodi ei ole. Tasu võetakse teie Apple ID-lt või Google Play kontolt. Tellimused uuenevad automaatselt, kui neid ei tühistata vähemalt 24 tundi enne jooksva perioodi lõppu; saate neid hallata või tühistada oma App Store'i või Google Play konto seadetes. Tagasimakseid haldavad Apple või Google vastavalt oma poliitikatele. EL-i tarbijatel on seadusjärgsed õigused, mida need tingimused ei piira."
+   },
+   "s6": {
+    "title": "6. Lubatud kasutamine",
+    "body": "Ärge väärkasutage rakendust, ärge püüdke rikkuda selle turvalisust ega teostada pöördprojekteerimist, välja arvatud juhul, kui seadus seda lubab."
+   },
+   "s7": {
+    "title": "7. Vastutus",
+    "body": "iPilly on varustatud \"nagu on\". Seadusega lubatud ulatuses ei vastuta me kaudsete kahjude või kahjude eest, mis tulenevad vahelejäänud, hilinenud või valedest meeldetuletustest või teie sisestatud valedest andmetest. Miski nendes tingimustes ei piira vastutust, mida kohaldatava seaduse kohaselt piirata ei saa."
+   },
+   "s8": {
+    "title": "8. Muudatused ja lõpetamine",
+    "body": "Võime rakendust ja käesolevaid tingimusi uuendada. Kehtiv versioon on saadaval rakenduses ja veebilehel https://ipilly.com/terms. Võite iPilly kasutamise igal ajal lõpetada."
+   },
+   "s9": {
+    "title": "9. Kohaldatav õigus",
+    "body": "Käesolevaid tingimusi reguleeritakse Soome seadustega. Tarbijad säilitavad oma elukohariigi kohustuslike õigusaktidega ette nähtud kaitse. Vaidlused võib lahendada pädevas Soome kohtus või, tarbijate puhul, Soome tarbijavaidluste komisjonis (kuluttajariita.fi)."
+   },
+   "eula": "App Store’ist allalaadimistele kehtib ka Apple'i standardne litsentsitud rakenduse lõppkasutaja litsentsileping."
+  }
+ }
+}

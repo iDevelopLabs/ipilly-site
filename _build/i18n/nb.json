@@ -1,0 +1,48 @@
+{
+"meta": {"title": "iPilly — reklamefrie medisinpåminnelser som blir på enheten din", "description": "iPilly er en reklamefri medisinpåminnelse for iPhone og Android. Medisiner, planer og historikk blir på enheten din. Ingen reklame, ingen analyse, ingen sporing. 13 språk."},
+"nav": {"home": "Hjem", "features": "Funksjoner", "plus": "Plus", "faq": "Spørsmål", "privacy": "Personvern", "terms": "Vilkår", "support": "Støtte", "language": "Språk", "skip": "Hopp til innholdet", "menu": "Hovedmeny"},
+"hero": {"kicker": "Reklamefri medisinpåminnelse", "title": "Medisinpåminnelser som blir på enheten din", "lead": "iPilly minner deg på når det er tid for medisinene dine, og fører en rolig logg over hver dose. Alt lagres bare på telefonen din. Konto er valgfritt.", "chips": ["Ingen reklame", "Ingen analyse", "Ingen sporing", "Konto valgfritt"], "soon": "Kommer snart til", "appstore": "App Store", "play": "Google Play", "shotAlt": "iPillys I dag-skjerm med dagens doser"},
+"features": {"title": "Alt du trenger for å holde oversikten", "lead": "Enkel nok til hver dag, fleksibel nok for kompliserte rutiner.", "items": [
+ ["Forsiktige påminnelser i tide", "Lokale varsler når en dose skal tas, en oppfølging hvis den ikke er markert ennå, og slumring når du trenger et øyeblikk."],
+ ["Alle typer planer", "Hver dag, med noen timers mellomrom, bestemte ukedager, med noen dagers mellomrom, sykluser med pauser, endrede (nedtrappende) doser eller ved behov."],
+ ["Dagen med ett blikk", "Ta, hopp over, slumre eller angre hver dose – eller ta en hel gruppe på én gang."],
+ ["Historikk og etterlevelse", "En historikkalender og etterlevelse for de siste 7 og 30 dagene. Rett en glemt dose i etterkant."],
+ ["Påminnelser om påfyll", "Følg med på hvor mye som er igjen, og få en påminnelse før en medisin går tom."],
+ ["Personer og kjæledyr", "Hold medisiner og påminnelser adskilt for hver person eller hvert kjæledyr på samme enhet."],
+ ["Moduler på startskjermen", "Se dagens doser på startskjermen og marker dem som tatt. Du kan skjule medisinnavnene i modulen."],
+ ["Kryptert sikkerhetskopi", "Bytt til ny telefon med en passordbeskyttet sikkerhetskopi. Sikkerhetskopier er gratis og blir aldri lastet opp av iPilly."],
+ ["13 språk, lett å lese", "Store, tydelige knapper og tekst, lyst eller mørkt utseende og 13 språk å velge mellom."]
+]},
+"shots": {"title": "Rolig, tydelig og laget for hverdagen", "lead": "Ekte skjermbilder fra iPilly-appen.", "captions": ["Dagens doser med ett blikk", "Fleksible planer for alle rutiner", "Se hvor godt det går", "Personer og kjæledyr, hver for seg"]},
+"privacy": {"title": "Personvern fra grunnen av", "lead": "Helseopplysningene dine er dine. iPilly er laget slik at de aldri trenger å forlate telefonen din.", "items": [
+ ["Blir på enheten din", "Medisiner, planer, dosehistorikk, profiler og notater lagres bare på telefonen din. Vi har ingen tilgang til dem."],
+ ["Ingen reklame, analyse eller sporing", "Vi selger eller deler ikke opplysningene dine til reklame, og appen har ingen sporere."],
+ ["Konto er valgfritt", "Logg inn med e-post og passord, Google eller Apple bare hvis du vil ha iPilly Plus på en annen enhet. Medisiner og logger lastes aldri opp."],
+ ["Påminnelser lages på telefonen", "Påminnelser er lokale varsler som enheten din lager, og de sendes ikke via serverne våre."]
+], "link": "Les personvernerklæringen"},
+"plus": {"title": "iPilly Plus", "lead": "Grunnleggende påminnelser forblir gratis: ubegrenset antall medisiner, alle planer, påminnelser, historikk, påfyll, moduler og sikkerhetskopier. Plus gir litt ekstra.", "includes": "Plus inneholder", "benefits": ["Flere profiler for andre personer eller kjæledyr på samme enhet", "Eksporter medisinhistorikken som CSV eller PDF", "Støtt utviklingen av reklamefrie iPilly"], "perMonth": "per måned", "perYear": "per år", "once": "engangskjøp", "save": "Spar 44 %", "renewM": "Fornyes hver måned", "renewY": "Fornyes hvert år", "noRenew": "Fornyes aldri", "note": "Ingen gratis prøveperiode og ingen reklame. Prisene er oppgitt i euro; App Store eller Google Play viser den endelige lokale prisen før du betaler. Abonnementer fornyes automatisk til du sier dem opp i butikkontoen din."},
+"faq": {"title": "Spørsmål og svar", "items": [
+ ["Er iPilly gratis?", "Ja. Ubegrenset antall medisiner, alle plantyper, påminnelser, historikk, påfyll, moduler og krypterte sikkerhetskopier er gratis og uten reklame. iPilly Plus er et valgfritt kjøp for flere profiler og eksport av historikk."],
+ ["Hvor lagres opplysningene mine?", "Bare på telefonen din. Medisinene og dosehistorikken din lastes ikke opp til oss eller til noen konto."],
+ ["Trenger jeg en konto?", "Nei. En konto (e-post og passord, Google eller Apple) brukes bare til å beholde iPilly Plus på tvers av enheter. Du kan slette den når som helst i appen."],
+ ["Hvordan flytter jeg iPilly til en ny telefon?", "Lag en kryptert sikkerhetskopi under {settings} > {backupHeading} og gjenopprett den på den nye telefonen. Du velger passordet selv, og det kan ikke gjenopprettes, så ta godt vare på det."],
+ ["Hvorfor kom en påminnelse for sent?", "Varseltillatelse, Ikke forstyrr, batterisparing eller tvungen avslutning av appen kan forsinke påminnelser. Sjekk {settings} > {reliability} i iPilly."],
+ ["Gir iPilly medisinske råd?", "Nei. iPilly er et påminnelsesverktøy, ikke medisinsk utstyr. Følg alltid legen eller apoteket og pakningsvedlegget."]
+]},
+"contact": {"title": "Trenger du hjelp?", "body": "Send oss en e-post, så svarer vi. Vi leser meldinger på engelsk og finsk.", "cta": "Gå til støtte"},
+"footer": {"tagline": "Reklamefrie medisinpåminnelser som blir på enheten din.", "disclaimer": "iPilly er et påminnelsesverktøy, ikke medisinsk utstyr, og gir ikke medisinske råd.", "copyright": "© 2026 iDevelop Labs, Finland.", "contact": "Kontakt", "trademarks": "App Store er et varemerke for Apple Inc. Google Play er et varemerke for Google LLC."},
+"support": {"title": "iPilly-støtte", "lead": "Trenger du hjelp med iPilly? Send oss en e-post. Vi leser meldinger på engelsk og finsk.", "email": "E-post", "provider": "iPilly leveres av iDevelop Labs, Finland.", "sections": [
+ ["Valgfri konto", ["Du kan bruke alle grunnleggende påminnelser uten å logge inn. En konto (e-post og passord, Google eller Apple) brukes bare til å beholde iPilly Plus på tvers av enheter. Medisiner og logger blir på enheten din.", "For å slette kontoen åpner du iPilly og går til {settings} > {account} > {deleteAccount}. Dette sletter kontoen. Appen spør deretter om dataene på denne enheten skal beholdes eller slettes."]],
+ ["Kjøp", ["iPilly Plus selges via App Store eller Google Play. Det finnes ingen gratis prøveperiode. Administrer eller si opp et abonnement i innstillingene for Apple-ID-en eller Google Play-kontoen din. Refusjoner håndteres av Apple eller Google. Du kan også gjenopprette kjøp i iPilly under {settings}."]],
+ ["Bytte til ny telefon", ["Åpne {settings} > {backupHeading} > {backupExport} i iPilly, velg et passord og lagre filen et sted du kommer til fra den nye telefonen.", "Installer iPilly på den nye telefonen og velg {backupRestore}. Dette tilbys også på velkomstskjermen. Passordet kan ikke gjenopprettes: Hvis du glemmer passordet til sikkerhetskopien, kan ingen gjenopprette den."]],
+ ["Moduler", ["Legg til iPilly-modulen fra modulmenyen på startskjermen for å se dagens doser og markere dem som tatt. Slå av {settings} > {widgetHeading} > {widgetShowNames} for å vise dosenumre i stedet for medisinnavn. Moduler på låseskjermen skjuler alltid medisinnavn."]],
+ ["Hvis påminnelser kommer for sent eller ikke i det hele tatt", ["Påminnelser lages på enheten din. De kan bli forsinket av varseltillatelse, Ikke forstyrr, batterisparing eller tvungen avslutning av appen. Åpne {settings} i iPilly og sjekk {reliability}, og tillat deretter varsler (og nøyaktige alarmer på Android hvis telefonen spør). Å åpne appen med noen dagers mellomrom hjelper med å holde kommende påminnelser planlagt. Vi kan ikke garantere at hvert varsel kommer frem i tide."]],
+ ["Rapporter en feil", ["Du kan sende en rapport direkte fra appen: {settings} > {bugReport}. Ikke ta med helseopplysninger."]]
+]},
+"privacyExtra": {
+ "backup": ["Krypterte sikkerhetskopier", "Hvis du lager en sikkerhetskopi under {settings}, krypterer iPilly de lokale dataene dine på enheten med et passord du velger (AES-256-GCM), og lagrer dem som en fil. iPilly laster aldri opp filen; du bestemmer hvor den lagres eller deles. Vi kan ikke åpne den, og passordet kan ikke gjenopprettes."],
+ "widgets": ["Moduler", "Hvis du legger til en iPilly-modul, deles dagens doser med modulen på enheten din slik at den kan vise dem. Dataene blir på enheten. Du kan skjule medisinnavn i moduler på startskjermen under {settings}; moduler på låseskjermen skjuler dem alltid."]
+},
+"legalOther": "Andre dokumenter",
+"notfound": {"title": "Fant ikke siden", "body": "Siden du leter etter, finnes ikke eller er flyttet.", "home": "Gå til forsiden"}
+}

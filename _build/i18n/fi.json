@@ -1,0 +1,48 @@
+{
+"meta": {"title": "iPilly — mainokseton lääkemuistutus, jonka tiedot pysyvät laitteellasi", "description": "iPilly on mainokseton lääkemuistutus iPhonelle ja Androidille. Lääkkeet, aikataulut ja historia pysyvät laitteellasi. Ei mainoksia, ei analytiikkaa, ei seurantaa. 13 kieltä."},
+"nav": {"home": "Etusivu", "features": "Ominaisuudet", "plus": "Plus", "faq": "Kysymykset", "privacy": "Tietosuoja", "terms": "Käyttöehdot", "support": "Tuki", "language": "Kieli", "skip": "Siirry sisältöön", "menu": "Päävalikko"},
+"hero": {"kicker": "Mainokseton lääkemuistutus", "title": "Lääkemuistutukset, jotka pysyvät laitteellasi", "lead": "iPilly muistuttaa, kun on lääkkeiden aika, ja pitää rauhallista kirjaa jokaisesta annoksesta. Kaikki tallennetaan vain puhelimeesi. Tili on vapaaehtoinen.", "chips": ["Ei mainoksia", "Ei analytiikkaa", "Ei seurantaa", "Tili vapaaehtoinen"], "soon": "Tulossa pian", "appstore": "App Storeen", "play": "Google Playhin", "shotAlt": "iPillyn Tänään-näkymä päivän annoksineen"},
+"features": {"title": "Kaikki, mitä tarvitset hoidon tueksi", "lead": "Tarpeeksi yksinkertainen joka päivään, tarpeeksi joustava monimutkaisiinkin hoito-ohjelmiin.", "items": [
+ ["Lempeät muistutukset ajallaan", "Paikallinen ilmoitus, kun annos on ajankohtainen, uusi muistutus, jos annosta ei ole merkitty, ja torkku, kun tarvitset hetken."],
+ ["Kaikenlaiset aikataulut", "Joka päivä, muutaman tunnin välein, tiettyinä viikonpäivinä, muutaman päivän välein, jaksoissa, muuttuvin (portaittain vähenevin) annoksin tai tarvittaessa."],
+ ["Päivä yhdellä silmäyksellä", "Merkitse annos otetuksi tai väliin jätetyksi, torkuta tai peru – tai ota kokonainen ryhmä kerralla."],
+ ["Historia ja hoitoon sitoutuminen", "Historiakalenteri sekä toteutuminen viimeisten 7 ja 30 päivän ajalta. Väliin jääneen annoksen voi korjata jälkikäteen."],
+ ["Täydennysmuistutukset", "Seuraa, paljonko lääkettä on jäljellä, ja saat muistutuksen ennen kuin se loppuu."],
+ ["Henkilöt ja lemmikit", "Pidä jokaisen henkilön tai lemmikin lääkkeet ja muistutukset erillään samalla laitteella."],
+ ["Kotinäytön widgetit", "Näe päivän annokset kotinäytöllä ja merkitse ne otetuiksi. Lääkkeiden nimet voi piilottaa widgetistä."],
+ ["Salattu varmuuskopio", "Siirry uuteen puhelimeen salasanalla suojatun varmuuskopiotiedoston avulla. Varmuuskopiointi on maksutonta, eikä iPilly lähetä tiedostoa verkkoon."],
+ ["13 kieltä, helppo lukea", "Isot, selkeät painikkeet ja tekstit, vaalea tai tumma ulkoasu ja valittavana 13 kieltä."]
+]},
+"shots": {"title": "Rauhallinen, selkeä ja tehty arkeen", "lead": "Aitoja näkymiä iPilly-sovelluksesta.", "captions": ["Päivän annokset yhdellä silmäyksellä", "Joustavat aikataulut jokaiseen arkeen", "Näe, miten hoito sujuu", "Henkilöt ja lemmikit omina profiileinaan"]},
+"privacy": {"title": "Yksityisyys suunniteltu alusta asti", "lead": "Terveystietosi ovat sinun. iPilly on rakennettu niin, ettei niiden tarvitse koskaan lähteä puhelimestasi.", "items": [
+ ["Pysyy laitteellasi", "Lääkkeet, aikataulut, annoshistoria, profiilit ja muistiinpanot tallennetaan vain puhelimeesi. Meillä ei ole niihin pääsyä."],
+ ["Ei mainoksia, analytiikkaa eikä seurantaa", "Emme myy tai jaa tietojasi mainontaan, eikä sovelluksessa ole seurantatyökaluja."],
+ ["Tili on vapaaehtoinen", "Kirjaudu sähköpostilla ja salasanalla, Googlella tai Applella vain, jos haluat iPilly Plussan käyttöön toisella laitteella. Lääkkeitä ja merkintöjä ei koskaan lähetetä verkkoon."],
+ ["Muistutukset syntyvät puhelimessa", "Muistutukset ovat laitteesi luomia paikallisia ilmoituksia, eivätkä ne kulje palvelimiemme kautta."]
+], "link": "Lue tietosuojaseloste"},
+"plus": {"title": "iPilly Plus", "lead": "Perusmuistutukset pysyvät maksuttomina: rajattomasti lääkkeitä, kaikki aikataulut, muistutukset, historia, täydennykset, widgetit ja varmuuskopiot. Plus tuo hieman lisää.", "includes": "Plus sisältää", "benefits": ["Lisää profiileja muille henkilöille tai lemmikeille samalla laitteella", "Lääkehistorian vienti CSV- tai PDF-muodossa", "Tuet mainoksettoman iPillyn kehitystä"], "perMonth": "kuukaudessa", "perYear": "vuodessa", "once": "kertaostos", "save": "Säästä 44 %", "renewM": "Uusiutuu kuukausittain", "renewY": "Uusiutuu vuosittain", "noRenew": "Ei uusiudu", "note": "Ei ilmaista kokeilujaksoa eikä mainoksia. Hinnat on ilmoitettu euroina; App Store tai Google Play näyttää lopullisen paikallisen hinnan ennen maksua. Tilaukset uusiutuvat automaattisesti, kunnes perut ne kaupan tililläsi."},
+"faq": {"title": "Kysymyksiä ja vastauksia", "items": [
+ ["Onko iPilly maksuton?", "On. Rajattomasti lääkkeitä, kaikki aikataulutyypit, muistutukset, historia, täydennykset, widgetit ja salatut varmuuskopiot ovat maksuttomia, eikä sovelluksessa ole mainoksia. iPilly Plus on vapaaehtoinen ostos, joka tuo lisäprofiilit ja historian viennin."],
+ ["Mihin tietoni tallennetaan?", "Vain puhelimeesi. Lääkkeitäsi ja annoshistoriaasi ei lähetetä meille eikä mihinkään tiliin."],
+ ["Tarvitsenko tilin?", "Et. Tiliä (sähköposti ja salasana, Google tai Apple) käytetään vain iPilly Plussan säilyttämiseen laitteiden välillä. Voit poistaa tilin milloin tahansa sovelluksessa."],
+ ["Miten siirrän iPillyn uuteen puhelimeen?", "Luo salattu varmuuskopio kohdassa {settings} > {backupHeading} ja palauta se uudessa puhelimessa. Valitset salasanan itse, eikä sitä voi palauttaa, joten säilytä se hyvin."],
+ ["Miksi muistutus tuli myöhässä?", "Ilmoitusten käyttöoikeus, Älä häiritse -tila, virransäästö tai sovelluksen pakotettu sulkeminen voivat viivästyttää muistutuksia. Tarkista iPillyssä {settings} > {reliability}."],
+ ["Antaako iPilly lääketieteellisiä neuvoja?", "Ei. iPilly on muistutustyökalu, ei lääkinnällinen laite. Noudata aina lääkärin tai apteekin ohjeita ja pakkausselostetta."]
+]},
+"contact": {"title": "Tarvitsetko apua?", "body": "Lähetä meille sähköpostia, niin vastaamme. Luemme viestejä suomeksi ja englanniksi.", "cta": "Siirry tukisivulle"},
+"footer": {"tagline": "Mainokseton lääkemuistutus, jonka tiedot pysyvät laitteellasi.", "disclaimer": "iPilly on muistutustyökalu, ei lääkinnällinen laite, eikä se anna lääketieteellisiä neuvoja.", "copyright": "© 2026 iDevelop Labs, Suomi.", "contact": "Yhteystiedot", "trademarks": "App Store on Apple Inc:n tavaramerkki. Google Play on Google LLC:n tavaramerkki."},
+"support": {"title": "iPillyn tuki", "lead": "Tarvitsetko apua iPillyn kanssa? Lähetä meille sähköpostia. Luemme viestejä suomeksi ja englanniksi.", "email": "Sähköposti", "provider": "iPillyn tarjoaa iDevelop Labs, Suomi.", "sections": [
+ ["Vapaaehtoinen tili", ["Voit käyttää kaikkia perusmuistutuksia kirjautumatta. Tiliä (sähköposti ja salasana, Google tai Apple) käytetään vain iPilly Plussan säilyttämiseen laitteiden välillä. Lääkkeet ja merkinnät pysyvät laitteellasi.", "Poista tili avaamalla iPilly ja valitsemalla {settings} > {account} > {deleteAccount}. Tämä poistaa tilin. Sovellus kysyy sen jälkeen, säilytetäänkö vai poistetaanko tämän laitteen tiedot."]],
+ ["Ostot", ["iPilly Plusta myydään App Storessa ja Google Playssa. Ilmaista kokeilujaksoa ei ole. Voit hallita tilausta tai perua sen Apple ID:n tai Google Play -tilin asetuksissa. Hyvityksistä vastaavat Apple ja Google. Voit myös palauttaa ostot iPillyssä kohdassa {settings}."]],
+ ["Siirtyminen uuteen puhelimeen", ["Avaa iPillyssä {settings} > {backupHeading} > {backupExport}, valitse salasana ja tallenna tiedosto paikkaan, johon pääset uudella puhelimella.", "Asenna iPilly uuteen puhelimeen ja valitse {backupRestore}. Vaihtoehto näkyy myös aloitusnäytöllä. Salasanaa ei voi palauttaa: jos unohdat varmuuskopion salasanan, kukaan ei voi palauttaa varmuuskopiota."]],
+ ["Widgetit", ["Lisää iPilly-widget kotinäytön widget-valikosta, niin näet päivän annokset ja voit merkitä ne otetuiksi. Jos haluat näyttää annosnumerot lääkkeiden nimien sijaan, poista käytöstä {settings} > {widgetHeading} > {widgetShowNames}. Lukitusnäytön widgetit piilottavat lääkkeiden nimet aina."]],
+ ["Jos muistutukset myöhästyvät tai eivät tule lainkaan", ["Muistutukset luodaan laitteellasi. Niitä voivat viivästyttää ilmoitusten käyttöoikeus, Älä häiritse -tila, virransäästö tai sovelluksen pakotettu sulkeminen. Avaa iPillyssä {settings} ja tarkista {reliability}, salli sitten ilmoitukset (ja Androidilla tarkat hälytykset, jos puhelin sitä pyytää). Kun avaat sovelluksen muutaman päivän välein, tulevat muistutukset pysyvät ajastettuina. Emme voi taata, että jokainen ilmoitus saapuu ajallaan."]],
+ ["Ilmoita virheestä", ["Voit lähettää ilmoituksen suoraan sovelluksesta: {settings} > {bugReport}. Älä lisää ilmoitukseen terveystietoja."]]
+]},
+"privacyExtra": {
+ "backup": ["Salatut varmuuskopiot", "Jos luot varmuuskopion kohdassa {settings}, iPilly salaa paikalliset tietosi laitteellasi valitsemallasi salasanalla (AES-256-GCM) ja tallentaa ne tiedostoksi. iPilly ei koskaan lähetä tiedostoa verkkoon; sinä päätät, mihin tallennat tai jaat sen. Emme voi avata tiedostoa, eikä salasanaa voi palauttaa."],
+ "widgets": ["Widgetit", "Jos lisäät iPilly-widgetin, päivän annokset jaetaan laitteellasi widgetille, jotta se voi näyttää ne. Tiedot pysyvät laitteella. Voit piilottaa lääkkeiden nimet kotinäytön widgeteistä kohdassa {settings}; lukitusnäytön widgetit piilottavat ne aina."]
+},
+"legalOther": "Muut asiakirjat",
+"notfound": {"title": "Sivua ei löytynyt", "body": "Etsimääsi sivua ei ole tai se on siirretty.", "home": "Siirry etusivulle"}
+}
