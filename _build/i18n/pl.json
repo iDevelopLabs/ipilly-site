@@ -1,48 +1,250 @@
 {
-"meta": {"title": "iPilly — przypomnienia o lekach bez reklam, które zostają na Twoim urządzeniu", "description": "iPilly to przypomnienia o lekach bez reklam na iPhone'a i Androida. Leki, harmonogramy i historia zostają na Twoim urządzeniu. Bez reklam, bez analityki, bez śledzenia. 13 języków."},
-"nav": {"home": "Start", "features": "Funkcje", "plus": "Plus", "faq": "Pytania", "privacy": "Prywatność", "terms": "Warunki", "support": "Pomoc", "language": "Język", "skip": "Przejdź do treści", "menu": "Menu główne"},
-"hero": {"kicker": "Przypomnienia o lekach bez reklam", "title": "Przypomnienia o lekach, które zostają na Twoim urządzeniu", "lead": "iPilly przypomina, kiedy przyjąć leki, i spokojnie zapisuje każdą dawkę. Wszystko jest przechowywane wyłącznie w Twoim telefonie. Konto jest opcjonalne.", "chips": ["Bez reklam", "Bez analityki", "Bez śledzenia", "Konto opcjonalne"], "soon": "Wkrótce w", "appstore": "App Store", "play": "Google Play", "shotAlt": "Ekran Dziś w iPilly z dawkami na dany dzień"},
-"features": {"title": "Wszystko, czego potrzebujesz, by trzymać się planu", "lead": "Wystarczająco proste na co dzień, wystarczająco elastyczne przy skomplikowanym leczeniu.", "items": [
- ["Delikatne przypomnienia na czas", "Lokalne powiadomienia, gdy nadchodzi pora dawki, ponowne przypomnienie, jeśli nie została jeszcze oznaczona, i drzemka, gdy potrzebujesz chwili."],
- ["Każdy rodzaj harmonogramu", "Codziennie, co kilka godzin, w wybrane dni tygodnia, co kilka dni, cykle z przerwami, zmienne (stopniowo zmniejszane) dawki lub w razie potrzeby."],
- ["Dzień w jednym spojrzeniu", "Przyjmij, pomiń, odłóż lub cofnij każdą dawkę – albo przyjmij całą grupę naraz."],
- ["Historia i przestrzeganie zaleceń", "Kalendarz historii i przestrzeganie zaleceń z ostatnich 7 i 30 dni. Pominiętą dawkę można później poprawić."],
- ["Przypomnienia o uzupełnieniu", "Śledź, ile leku zostało, i otrzymaj przypomnienie, zanim się skończy."],
- ["Osoby i zwierzęta", "Trzymaj leki i przypomnienia osobno dla każdej osoby lub zwierzęcia na tym samym urządzeniu."],
- ["Widżety na ekran główny", "Zobacz najbliższe dawki na dziś na ekranie głównym. Na iPhonie widżety służą tylko do podglądu, także na ekranie blokady. Na Androidzie możesz też oznaczyć najbliższą należną dawkę jako przyjętą. Nazwy leków można ukryć."],
- ["Zaszyfrowana kopia zapasowa", "Przenieś się na nowy telefon dzięki plikowi kopii zapasowej chronionemu hasłem. Kopie zapasowe są bezpłatne, a iPilly nigdy ich nie wysyła do sieci."],
- ["13 języków, łatwe w czytaniu", "Duże, wyraźne przyciski i tekst, jasny lub ciemny wygląd i 13 języków do wyboru."]
-]},
-"shots": {"title": "Spokojne, czytelne i stworzone na co dzień", "lead": "Prawdziwe ekrany z aplikacji iPilly.", "captions": ["Dzisiejsze dawki w jednym spojrzeniu", "Elastyczne harmonogramy dla każdego rytmu dnia", "Zobacz, jak Ci idzie", "Osoby i zwierzęta osobno"]},
-"privacy": {"title": "Prywatność od samego początku", "lead": "Twoje dane o zdrowiu należą do Ciebie. iPilly działa tak, że nigdy nie muszą opuszczać Twojego telefonu.", "items": [
- ["Zostaje na Twoim urządzeniu", "Leki, harmonogramy, historia dawek, profile i notatki są przechowywane wyłącznie w Twoim telefonie. Nie mamy do nich dostępu."],
- ["Bez reklam, analityki i śledzenia", "Nie sprzedajemy ani nie udostępniamy Twoich danych do celów reklamowych, a aplikacja nie zawiera trackerów."],
- ["Konto jest opcjonalne", "Zaloguj się e-mailem i hasłem, przez Google lub Apple tylko wtedy, gdy chcesz korzystać z iPilly Plus na innym urządzeniu. Leki i dzienniki nigdy nie są wysyłane do sieci."],
- ["Przypomnienia powstają w telefonie", "Przypomnienia to lokalne powiadomienia tworzone przez Twoje urządzenie – nie przechodzą przez nasze serwery."]
-], "link": "Przeczytaj politykę prywatności"},
-"plus": {"title": "iPilly Plus", "lead": "Podstawowe funkcje pozostają bezpłatne: nieograniczona liczba leków, wszystkie harmonogramy, przypomnienia, historia, uzupełnienia, widżety i kopie zapasowe. Plus daje trochę więcej.", "includes": "Plus obejmuje", "benefits": ["Więcej profili dla innych osób lub zwierząt na tym samym urządzeniu", "Eksport historii leków do pliku CSV lub PDF", "Wsparcie rozwoju iPilly bez reklam"], "perMonth": "miesięcznie", "perYear": "rocznie", "once": "jednorazowy zakup", "save": "Oszczędzasz 44%", "renewM": "Odnawia się co miesiąc", "renewY": "Odnawia się co rok", "noRenew": "Nie odnawia się", "note": "Bez bezpłatnego okresu próbnego i bez reklam. Ceny podano w euro; App Store lub Google Play pokaże ostateczną cenę lokalną przed płatnością. Subskrypcje odnawiają się automatycznie, dopóki nie anulujesz ich na swoim koncie w sklepie."},
-"faq": {"title": "Pytania i odpowiedzi", "items": [
- ["Czy iPilly jest bezpłatne?", "Tak. Nieograniczona liczba leków, wszystkie rodzaje harmonogramów, przypomnienia, historia, uzupełnienia, widżety i zaszyfrowane kopie zapasowe są bezpłatne i bez reklam. iPilly Plus to opcjonalny zakup, który daje dodatkowe profile i eksport historii."],
- ["Gdzie są przechowywane moje dane?", "Wyłącznie w Twoim telefonie. Twoje leki i historia dawek nie są wysyłane do nas ani na żadne konto."],
- ["Czy potrzebuję konta?", "Nie. Konto (e-mail i hasło, Google lub Apple) służy tylko do zachowania iPilly Plus na różnych urządzeniach. Możesz je w każdej chwili usunąć w aplikacji."],
- ["Jak przenieść iPilly na nowy telefon?", "Utwórz zaszyfrowaną kopię zapasową w sekcji {settings} > {backupHeading} i przywróć ją na nowym telefonie. Hasło wybierasz sam i nie da się go odzyskać, więc przechowuj je bezpiecznie."],
- ["Dlaczego przypomnienie przyszło z opóźnieniem?", "Uprawnienia do powiadomień, tryb Nie przeszkadzać, oszczędzanie baterii lub wymuszone zatrzymanie aplikacji mogą opóźniać przypomnienia. Sprawdź {settings} > {reliability} w iPilly."],
- ["Czy iPilly udziela porad medycznych?", "Nie. iPilly to narzędzie do przypomnień, a nie wyrób medyczny. Zawsze stosuj się do zaleceń lekarza lub farmaceuty oraz ulotki dołączonej do opakowania."]
-]},
-"contact": {"title": "Potrzebujesz pomocy?", "body": "Napisz do nas e-mail, a odpowiemy. Czytamy wiadomości po angielsku i fińsku.", "cta": "Przejdź do pomocy"},
-"footer": {"tagline": "Przypomnienia o lekach bez reklam, które zostają na Twoim urządzeniu.", "disclaimer": "iPilly to narzędzie do przypomnień, a nie wyrób medyczny, i nie udziela porad medycznych.", "copyright": "© 2026 iDevelop Labs, Finlandia.", "contact": "Kontakt", "trademarks": "App Store jest znakiem towarowym Apple Inc. Google Play jest znakiem towarowym Google LLC."},
-"support": {"title": "Pomoc iPilly", "lead": "Potrzebujesz pomocy z iPilly? Napisz do nas e-mail. Czytamy wiadomości po angielsku i fińsku.", "email": "E-mail", "provider": "Dostawcą iPilly jest iDevelop Labs, Finlandia.", "sections": [
- ["Opcjonalne konto", ["Ze wszystkich podstawowych przypomnień możesz korzystać bez logowania. Konto (e-mail i hasło, Google lub Apple) służy tylko do zachowania iPilly Plus na różnych urządzeniach. Leki i dzienniki zostają na Twoim urządzeniu.", "Aby usunąć konto, otwórz iPilly i przejdź do {settings} > {account} > {deleteAccount}. Spowoduje to usunięcie konta. Następnie aplikacja zapyta, czy zachować, czy usunąć dane na tym urządzeniu."]],
- ["Zakupy", ["iPilly Plus jest sprzedawane przez App Store lub Google Play. Nie ma bezpłatnego okresu próbnego. Subskrypcją możesz zarządzać lub ją anulować w ustawieniach Apple ID lub konta Google Play. Zwrotami zajmuje się Apple lub Google. Zakupy możesz też przywrócić w iPilly w sekcji {settings}."]],
- ["Przejście na nowy telefon", ["W iPilly otwórz {settings} > {backupHeading} > {backupExport}, wybierz hasło i zapisz plik w miejscu dostępnym z nowego telefonu.", "Na nowym telefonie zainstaluj iPilly i wybierz {backupRestore}. Ta opcja jest też dostępna na ekranie powitalnym. Hasła nie da się odzyskać: jeśli zapomnisz hasło do kopii zapasowej, nikt nie będzie mógł jej przywrócić."]],
- ["Widżety", ["Dodaj widżet iPilly z menu widżetów ekranu głównego, aby widzieć dzisiejsze dawki. Na iPhonie widżety służą tylko do podglądu, także na ekranie blokady. Na Androidzie możesz oznaczyć najbliższą należną dawkę jako przyjętą w widżecie. Aby zamiast nazw leków wyświetlać numery dawek, wyłącz {settings} > {widgetHeading} > {widgetShowNames}. Widżety na ekranie blokady zawsze ukrywają nazwy leków."]],
- ["Gdy przypomnienia przychodzą z opóźnieniem lub wcale", ["Przypomnienia są tworzone na Twoim urządzeniu. Mogą je opóźniać uprawnienia do powiadomień, tryb Nie przeszkadzać, oszczędzanie baterii lub wymuszone zatrzymanie aplikacji. W iPilly otwórz {settings}, sprawdź {reliability}, a następnie zezwól na powiadomienia (i na dokładne alarmy w Androidzie, jeśli telefon o to poprosi). Otwieranie aplikacji co kilka dni pomaga utrzymać zaplanowane przypomnienia. Nie możemy zagwarantować, że każde powiadomienie dotrze na czas."]],
- ["Zgłoś błąd", ["Zgłoszenie możesz wysłać bezpośrednio z aplikacji: {settings} > {bugReport}. Nie podawaj w nim informacji o zdrowiu."]]
-]},
-"privacyExtra": {
- "backup": ["Zaszyfrowane kopie zapasowe", "Jeśli utworzysz kopię zapasową w sekcji {settings}, iPilly zaszyfruje Twoje lokalne dane na urządzeniu wybranym przez Ciebie hasłem (AES-256-GCM) i zapisze je jako plik. iPilly nigdy nie wysyła tego pliku do sieci; to Ty decydujesz, gdzie go zapisać lub komu udostępnić. Nie możemy go otworzyć, a hasła nie da się odzyskać."],
- "widgets": ["Widżety", "Jeśli dodasz widżet iPilly, dzisiejsze dawki są udostępniane widżetowi na Twoim urządzeniu, aby mógł je wyświetlać. Dane te pozostają na urządzeniu. Nazwy leków w widżetach na ekranie głównym możesz ukryć w sekcji {settings}; widżety na ekranie blokady zawsze je ukrywają."]
-},
-"legalOther": "Inne dokumenty",
-"notfound": {"title": "Nie znaleziono strony", "body": "Strona, której szukasz, nie istnieje lub została przeniesiona.", "home": "Przejdź na stronę główną"}
+ "meta": {
+  "title": "iPilly — przypomnienia o lekach bez reklam, które zostają na Twoim urządzeniu",
+  "description": "iPilly to przypomnienia o lekach bez reklam na iPhone'a i Androida. Leki, harmonogramy i historia zostają na Twoim urządzeniu. Bez reklam, bez analityki, bez śledzenia. 13 języków."
+ },
+ "nav": {
+  "home": "Start",
+  "features": "Funkcje",
+  "plus": "Plus",
+  "faq": "Pytania",
+  "privacy": "Prywatność",
+  "terms": "Warunki",
+  "support": "Pomoc",
+  "language": "Język",
+  "skip": "Przejdź do treści",
+  "menu": "Menu główne"
+ },
+ "hero": {
+  "kicker": "Przypomnienia o lekach bez reklam",
+  "title": "Przypomnienia o lekach, które zostają na Twoim urządzeniu",
+  "lead": "iPilly przypomina, kiedy przyjąć leki, i spokojnie zapisuje każdą dawkę. Wszystko jest przechowywane wyłącznie w Twoim telefonie. Konto jest opcjonalne.",
+  "chips": [
+   "Bez reklam",
+   "Bez analityki",
+   "Bez śledzenia",
+   "Konto opcjonalne"
+  ],
+  "soon": "Wkrótce w",
+  "appstore": "App Store",
+  "play": "Google Play",
+  "shotAlt": "Ekran Dziś w iPilly z dawkami na dany dzień"
+ },
+ "features": {
+  "title": "Wszystko, czego potrzebujesz, by trzymać się planu",
+  "lead": "Wystarczająco proste na co dzień, wystarczająco elastyczne przy skomplikowanym leczeniu.",
+  "items": [
+   [
+    "Delikatne przypomnienia na czas",
+    "Lokalne powiadomienia, gdy nadchodzi pora dawki, ponowne przypomnienie, jeśli nie została jeszcze oznaczona, i drzemka, gdy potrzebujesz chwili."
+   ],
+   [
+    "Każdy rodzaj harmonogramu",
+    "Codziennie, co kilka godzin, w wybrane dni tygodnia, co kilka dni, cykle z przerwami, zmienne (stopniowo zmniejszane) dawki lub w razie potrzeby."
+   ],
+   [
+    "Dzień w jednym spojrzeniu",
+    "Przyjmij, pomiń, odłóż lub cofnij każdą dawkę – albo przyjmij całą grupę naraz."
+   ],
+   [
+    "Historia i przestrzeganie zaleceń",
+    "Kalendarz historii i przestrzeganie zaleceń z ostatnich 7 i 30 dni. Pominiętą dawkę można później poprawić."
+   ],
+   [
+    "Przypomnienia o uzupełnieniu",
+    "Śledź, ile leku zostało, i otrzymaj przypomnienie, zanim się skończy."
+   ],
+   [
+    "Osoby i zwierzęta",
+    "Trzymaj leki i przypomnienia osobno dla każdej osoby lub zwierzęcia na tym samym urządzeniu."
+   ],
+   [
+    "Widżety na ekran główny",
+    "Zobacz najbliższe dawki na dziś na ekranie głównym. Na iPhonie widżety służą tylko do podglądu, także na ekranie blokady. Na Androidzie możesz też oznaczyć najbliższą należną dawkę jako przyjętą. Nazwy leków można ukryć."
+   ],
+   [
+    "Zaszyfrowana kopia zapasowa",
+    "Przenieś się na nowy telefon dzięki plikowi kopii zapasowej chronionemu hasłem. Kopie zapasowe są bezpłatne, a iPilly nigdy ich nie wysyła do sieci."
+   ],
+   [
+    "13 języków, łatwe w czytaniu",
+    "Duże, wyraźne przyciski i tekst, jasny lub ciemny wygląd i 13 języków do wyboru."
+   ]
+  ]
+ },
+ "shots": {
+  "title": "Spokojne, czytelne i stworzone na co dzień",
+  "lead": "Prawdziwe ekrany z aplikacji iPilly.",
+  "captions": [
+   "Dzisiejsze dawki w jednym spojrzeniu",
+   "Elastyczne harmonogramy dla każdego rytmu dnia",
+   "Zobacz, jak Ci idzie",
+   "Osoby i zwierzęta osobno"
+  ]
+ },
+ "privacy": {
+  "title": "Prywatność od samego początku",
+  "lead": "Twoje dane o zdrowiu należą do Ciebie. iPilly działa tak, że nigdy nie muszą opuszczać Twojego telefonu.",
+  "items": [
+   [
+    "Zostaje na Twoim urządzeniu",
+    "Leki, harmonogramy, historia dawek, profile i notatki są przechowywane wyłącznie w Twoim telefonie. Nie mamy do nich dostępu."
+   ],
+   [
+    "Bez reklam, analityki i śledzenia",
+    "Nie sprzedajemy ani nie udostępniamy Twoich danych do celów reklamowych, a aplikacja nie zawiera trackerów."
+   ],
+   [
+    "Konto jest opcjonalne",
+    "Zaloguj się e-mailem i hasłem, przez Google lub Apple tylko wtedy, gdy chcesz korzystać z iPilly Plus na innym urządzeniu. Leki i dzienniki nigdy nie są wysyłane do sieci."
+   ],
+   [
+    "Przypomnienia powstają w telefonie",
+    "Przypomnienia to lokalne powiadomienia tworzone przez Twoje urządzenie – nie przechodzą przez nasze serwery."
+   ]
+  ],
+  "link": "Przeczytaj politykę prywatności"
+ },
+ "plus": {
+  "title": "iPilly Plus",
+  "lead": "Podstawowe funkcje pozostają bezpłatne: nieograniczona liczba leków, wszystkie harmonogramy, przypomnienia, historia, uzupełnienia, widżety i kopie zapasowe. Plus daje trochę więcej.",
+  "includes": "Plus obejmuje",
+  "benefits": [
+   "Więcej profili dla innych osób lub zwierząt na tym samym urządzeniu",
+   "Eksport historii leków do pliku CSV lub PDF",
+   "Wsparcie rozwoju iPilly bez reklam"
+  ],
+  "perMonth": "miesięcznie",
+  "perYear": "rocznie",
+  "once": "jednorazowy zakup",
+  "save": "Oszczędzasz 44%",
+  "renewM": "Odnawia się co miesiąc",
+  "renewY": "Odnawia się co rok",
+  "noRenew": "Nie odnawia się",
+  "note": "Bez bezpłatnego okresu próbnego i bez reklam. Ceny podano w euro; App Store lub Google Play pokaże ostateczną cenę lokalną przed płatnością. Subskrypcje odnawiają się automatycznie, dopóki nie anulujesz ich na swoim koncie w sklepie."
+ },
+ "faq": {
+  "title": "Pytania i odpowiedzi",
+  "items": [
+   [
+    "Czy iPilly jest bezpłatne?",
+    "Tak. Nieograniczona liczba leków, wszystkie rodzaje harmonogramów, przypomnienia, historia, uzupełnienia, widżety i zaszyfrowane kopie zapasowe są bezpłatne i bez reklam. iPilly Plus to opcjonalny zakup, który daje dodatkowe profile i eksport historii."
+   ],
+   [
+    "Gdzie są przechowywane moje dane?",
+    "Wyłącznie w Twoim telefonie. Twoje leki i historia dawek nie są wysyłane do nas ani na żadne konto."
+   ],
+   [
+    "Czy potrzebuję konta?",
+    "Nie. Konto (e-mail i hasło, Google lub Apple) służy tylko do zachowania iPilly Plus na różnych urządzeniach. Możesz je w każdej chwili usunąć w aplikacji."
+   ],
+   [
+    "Jak przenieść iPilly na nowy telefon?",
+    "Utwórz zaszyfrowaną kopię zapasową w sekcji {settings} > {backupHeading} i przywróć ją na nowym telefonie. Hasło wybierasz sam i nie da się go odzyskać, więc przechowuj je bezpiecznie."
+   ],
+   [
+    "Dlaczego przypomnienie przyszło z opóźnieniem?",
+    "Uprawnienia do powiadomień, tryb Nie przeszkadzać, oszczędzanie baterii lub wymuszone zatrzymanie aplikacji mogą opóźniać przypomnienia. Sprawdź {settings} > {reliability} w iPilly."
+   ],
+   [
+    "Czy iPilly udziela porad medycznych?",
+    "Nie. iPilly to narzędzie do przypomnień, a nie wyrób medyczny. Zawsze stosuj się do zaleceń lekarza lub farmaceuty oraz ulotki dołączonej do opakowania."
+   ]
+  ]
+ },
+ "contact": {
+  "title": "Potrzebujesz pomocy?",
+  "body": "Napisz do nas e-mail, a odpowiemy. Czytamy wiadomości po angielsku i fińsku.",
+  "cta": "Przejdź do pomocy"
+ },
+ "footer": {
+  "tagline": "Przypomnienia o lekach bez reklam, które zostają na Twoim urządzeniu.",
+  "disclaimer": "iPilly to narzędzie do przypomnień, a nie wyrób medyczny, i nie udziela porad medycznych.",
+  "copyright": "© 2026 iDevelop Labs, Finlandia.",
+  "contact": "Kontakt",
+  "trademarks": "App Store jest znakiem towarowym Apple Inc. Google Play jest znakiem towarowym Google LLC."
+ },
+ "support": {
+  "title": "Pomoc iPilly",
+  "lead": "Potrzebujesz pomocy z iPilly? Napisz do nas e-mail. Czytamy wiadomości po angielsku i fińsku.",
+  "email": "E-mail",
+  "provider": "Dostawcą iPilly jest iDevelop Labs, Finlandia.",
+  "sections": [
+   [
+    "Opcjonalne konto",
+    [
+     "Ze wszystkich podstawowych przypomnień możesz korzystać bez logowania. Konto (e-mail i hasło, Google lub Apple) służy tylko do zachowania iPilly Plus na różnych urządzeniach. Leki i dzienniki zostają na Twoim urządzeniu.",
+     "Aby usunąć konto, otwórz iPilly i przejdź do {settings} > {account} > {deleteAccount}. Spowoduje to usunięcie konta. Następnie aplikacja zapyta, czy zachować, czy usunąć dane na tym urządzeniu."
+    ]
+   ],
+   [
+    "Zakupy",
+    [
+     "iPilly Plus jest sprzedawane przez App Store lub Google Play. Nie ma bezpłatnego okresu próbnego. Subskrypcją możesz zarządzać lub ją anulować w ustawieniach Apple ID lub konta Google Play. Zwrotami zajmuje się Apple lub Google. Zakupy możesz też przywrócić w iPilly w sekcji {settings}."
+    ]
+   ],
+   [
+    "Przejście na nowy telefon",
+    [
+     "W iPilly otwórz {settings} > {backupHeading} > {backupExport}, wybierz hasło i zapisz plik w miejscu dostępnym z nowego telefonu.",
+     "Na nowym telefonie zainstaluj iPilly i wybierz {backupRestore}. Ta opcja jest też dostępna na ekranie powitalnym. Hasła nie da się odzyskać: jeśli zapomnisz hasło do kopii zapasowej, nikt nie będzie mógł jej przywrócić."
+    ]
+   ],
+   [
+    "Widżety",
+    [
+     "Dodaj widżet iPilly z menu widżetów ekranu głównego, aby widzieć dzisiejsze dawki. Na iPhonie widżety służą tylko do podglądu, także na ekranie blokady. Na Androidzie możesz oznaczyć najbliższą należną dawkę jako przyjętą w widżecie. Aby zamiast nazw leków wyświetlać numery dawek, wyłącz {settings} > {widgetHeading} > {widgetShowNames}. Widżety na ekranie blokady zawsze ukrywają nazwy leków."
+    ]
+   ],
+   [
+    "Gdy przypomnienia przychodzą z opóźnieniem lub wcale",
+    [
+     "Przypomnienia są tworzone na Twoim urządzeniu. Mogą je opóźniać uprawnienia do powiadomień, tryb Nie przeszkadzać, oszczędzanie baterii lub wymuszone zatrzymanie aplikacji. W iPilly otwórz {settings}, sprawdź {reliability}, a następnie zezwól na powiadomienia (i na dokładne alarmy w Androidzie, jeśli telefon o to poprosi). Otwieranie aplikacji co kilka dni pomaga utrzymać zaplanowane przypomnienia. Nie możemy zagwarantować, że każde powiadomienie dotrze na czas."
+    ]
+   ],
+   [
+    "Zgłoś błąd",
+    [
+     "Zgłoszenie możesz wysłać bezpośrednio z aplikacji: {settings} > {bugReport}. Nie podawaj w nim informacji o zdrowiu."
+    ]
+   ]
+  ]
+ },
+ "privacyExtra": {
+  "backup": [
+   "Zaszyfrowane kopie zapasowe",
+   "Jeśli utworzysz kopię zapasową w sekcji {settings}, iPilly zaszyfruje Twoje lokalne dane na urządzeniu wybranym przez Ciebie hasłem (AES-256-GCM) i zapisze je jako plik. iPilly nigdy nie wysyła tego pliku do sieci; to Ty decydujesz, gdzie go zapisać lub komu udostępnić. Nie możemy go otworzyć, a hasła nie da się odzyskać."
+  ],
+  "widgets": [
+   "Widżety",
+   "Jeśli dodasz widżet iPilly, dzisiejsze dawki są udostępniane widżetowi na Twoim urządzeniu, aby mógł je wyświetlać. Dane te pozostają na urządzeniu. Nazwy leków w widżetach na ekranie głównym możesz ukryć w sekcji {settings}; widżety na ekranie blokady zawsze je ukrywają."
+  ],
+  "google": [
+   "Dane użytkownika Google (Zaloguj się przez Google)",
+   "Jeśli zalogujesz się przez Google, nasz dostawca uwierzytelniania Clerk otrzymuje od Google podstawowe informacje z Twojego profilu: imię i nazwisko, adres e-mail i zdjęcie profilowe. Używamy ich wyłącznie do utworzenia i zidentyfikowania Twojego konta iPilly, bezpiecznego logowania oraz powiązania zakupu iPilly Plus z kontem. Nie prosimy o dostęp do Gmaila, Dysku, Kalendarza, Kontaktów ani żadnej innej usługi Google i nie używamy interfejsów API Google do niczego innego.\nNie sprzedajemy danych użytkowników Google, nie używamy ich do reklam, nie przekazujemy ich nikomu poza naszym dostawcą usług Clerk w zakresie potrzebnym do logowania i nie używamy ich do trenowania modeli AI ani uczenia maszynowego. iPilly nie ma funkcji AI i nie używa interfejsów API Google do generowanych przez AI intymnych obrazów bez zgody (NCII). Ludzie nie czytają danych użytkowników Google, chyba że jest to potrzebne ze względów bezpieczeństwa, do przestrzegania prawa lub za Twoją zgodą.\nWykorzystanie i przekazywanie dowolnej innej aplikacji informacji otrzymanych z interfejsów API Google jest zgodne z Google API Services User Data Policy (https://developers.google.com/terms/api-services-user-data-policy), w tym z wymaganiami dotyczącymi ograniczonego użycia (Limited Use). Możesz zakończyć udostępnianie, usuwając konto ({settings} > {account} > {deleteAccount}) lub usuwając iPilly w ustawieniach konta Google w sekcji dostępu osób trzecich."
+  ],
+  "sharing": [
+   "Komu udostępniamy dane",
+   "Nie sprzedajemy Twoich danych i nie udostępniamy ich w celach reklamowych. Dane trafiają tylko do dostawców, dzięki którym działają funkcje opcjonalne: Clerk (logowanie do konta), RevenueCat (status zakupów), Apple i Google (płatności oraz, jeśli wybierzesz ich logowanie, uwierzytelnianie), a także Replit i Google (Gmail) w przypadku zgłoszeń błędów, które wysyłasz. Przetwarzają one dane w naszym imieniu lub zgodnie z własnymi politykami prywatności. Możemy ujawnić dane, jeśli wymaga tego prawo. Twoje leki, harmonogramy i historia dawek nie są nikomu udostępniane, chyba że sam je wyeksportujesz, zarchiwizujesz lub udostępnisz, ponieważ pozostają na Twoim urządzeniu."
+  ],
+  "security": [
+   "Bezpieczeństwo",
+   "Dane o lekach pozostają na Twoim urządzeniu. Dane wysyłane przez sieć (logowanie, sprawdzanie zakupów i zgłoszenia błędów) są szyfrowane podczas przesyłania za pomocą HTTPS/TLS. Nigdy nie widzimy Twojego hasła; nasz dostawca logowania przechowuje tylko jego skrót. Tworzone przez Ciebie kopie zapasowe są szyfrowane na Twoim urządzeniu hasłem, które wybierzesz (AES-256-GCM). Żaden system nie jest w pełni bezpieczny, dlatego zabezpiecz telefon blokadą ekranu."
+  ]
+ },
+ "legalOther": "Inne dokumenty",
+ "notfound": {
+  "title": "Nie znaleziono strony",
+  "body": "Strona, której szukasz, nie istnieje lub została przeniesiona.",
+  "home": "Przejdź na stronę główną"
+ },
+ "googleSignIn": {
+  "title": "Logowanie przez Google",
+  "lead": "Co iPilly robi, a czego nie robi z Twoim kontem Google.",
+  "items": [
+   "Logowanie jest opcjonalne. iPilly oferuje „Zaloguj się przez Google” (za pośrednictwem naszego dostawcy logowania Clerk), e-mail i hasło oraz „Zaloguj się przez Apple” wyłącznie po to, abyś mógł korzystać z iPilly Plus na więcej niż jednym urządzeniu.",
+   "Jeśli wybierzesz Google, iPilly wykorzystuje tylko podstawowe informacje z Twojego profilu Google (imię i nazwisko, adres e-mail i zdjęcie profilowe), aby utworzyć i zidentyfikować Twoje konto. iPilly nie używa interfejsów API Google do niczego innego i nie ma dostępu do Twojego Gmaila, Dysku, kontaktów, kalendarza ani innych danych Google.",
+   "iPilly nie ma funkcji AI. Aplikacja nie używa interfejsów API Google ani danych użytkowników Google do AI, do trenowania modeli AI ani do tworzenia treści generowanych przez AI i nie używa interfejsów API Google do generowanych przez AI intymnych obrazów bez zgody (NCII). Wykorzystanie informacji otrzymanych z interfejsów API Google jest zgodne z Google API Services User Data Policy, w tym z wymaganiami dotyczącymi ograniczonego użycia (Limited Use)."
+  ]
+ }
 }

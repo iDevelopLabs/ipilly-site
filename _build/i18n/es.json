@@ -1,48 +1,250 @@
 {
-"meta": {"title": "iPilly — recordatorios de medicamentos sin anuncios que se quedan en tu dispositivo", "description": "iPilly es un recordatorio de medicamentos sin anuncios para iPhone y Android. Medicamentos, horarios e historial se quedan en tu dispositivo. Sin anuncios, sin analíticas, sin rastreo. 13 idiomas."},
-"nav": {"home": "Inicio", "features": "Funciones", "plus": "Plus", "faq": "Preguntas", "privacy": "Privacidad", "terms": "Condiciones", "support": "Soporte", "language": "Idioma", "skip": "Saltar al contenido", "menu": "Menú principal"},
-"hero": {"kicker": "Recordatorio de medicamentos sin anuncios", "title": "Recordatorios de medicamentos que se quedan en tu dispositivo", "lead": "iPilly te avisa cuando toca tomar tus medicamentos y lleva un registro tranquilo de cada dosis. Todo se guarda solo en tu teléfono. La cuenta es opcional.", "chips": ["Sin anuncios", "Sin analíticas", "Sin rastreo", "Cuenta opcional"], "soon": "Próximamente en", "appstore": "App Store", "play": "Google Play", "shotAlt": "Pantalla Hoy de iPilly con las dosis del día"},
-"features": {"title": "Todo lo que necesitas para seguir tu tratamiento", "lead": "Lo bastante sencillo para cada día y lo bastante flexible para rutinas complicadas.", "items": [
- ["Recordatorios suaves y a tiempo", "Notificaciones locales cuando toca una dosis, un aviso de seguimiento si aún no está marcada y la opción de posponer cuando necesitas un momento."],
- ["Todo tipo de horarios", "Cada día, cada pocas horas, ciertos días de la semana, cada pocos días, ciclos con descansos, dosis cambiantes (pauta descendente) o según necesidad."],
- ["Tu día de un vistazo", "Toma, omite, pospón o deshaz cada dosis, o toma un grupo entero de una vez."],
- ["Historial y adherencia", "Un calendario de historial y la adherencia de los últimos 7 y 30 días. Corrige más tarde una dosis olvidada."],
- ["Recordatorios de reposición", "Controla cuánto te queda y recibe un aviso antes de quedarte sin un medicamento."],
- ["Personas y mascotas", "Mantén separados los medicamentos y recordatorios de cada persona o mascota en el mismo dispositivo."],
- ["Widgets para la pantalla de inicio", "Consulta las próximas dosis de hoy en la pantalla de inicio. En iPhone, los widgets son solo de consulta, también en la pantalla de bloqueo. En Android también puedes marcar la próxima dosis pendiente como tomada. Puedes ocultar los nombres de los medicamentos."],
- ["Copia de seguridad cifrada", "Pasa a un teléfono nuevo con un archivo de copia de seguridad protegido con contraseña. Las copias son gratuitas e iPilly nunca las sube a internet."],
- ["13 idiomas, fácil de leer", "Botones y textos grandes y claros, aspecto claro u oscuro y 13 idiomas para elegir."]
-]},
-"shots": {"title": "Tranquilo, claro y pensado para el día a día", "lead": "Pantallas reales de la app iPilly.", "captions": ["Las dosis de hoy de un vistazo", "Horarios flexibles para cualquier rutina", "Mira cómo vas", "Personas y mascotas, por separado"]},
-"privacy": {"title": "Privacidad desde el diseño", "lead": "Tu información de salud es tuya. iPilly está hecho para que nunca tenga que salir de tu teléfono.", "items": [
- ["Se queda en tu dispositivo", "Medicamentos, horarios, historial de dosis, perfiles y notas se guardan solo en tu teléfono. No tenemos acceso a ellos."],
- ["Sin anuncios, analíticas ni rastreo", "No vendemos ni compartimos tus datos con fines publicitarios, y la app no contiene rastreadores."],
- ["La cuenta es opcional", "Inicia sesión con correo y contraseña, Google o Apple solo si quieres usar iPilly Plus en otro dispositivo. Los medicamentos y registros nunca se suben a internet."],
- ["Recordatorios creados en el teléfono", "Los recordatorios son notificaciones locales que crea tu dispositivo; no pasan por nuestros servidores."]
-], "link": "Leer la política de privacidad"},
-"plus": {"title": "iPilly Plus", "lead": "Lo esencial sigue siendo gratis: medicamentos ilimitados, todos los horarios, recordatorios, historial, reposiciones, widgets y copias de seguridad. Plus añade un pequeño extra.", "includes": "Plus incluye", "benefits": ["Más perfiles para otras personas o mascotas en el mismo dispositivo", "Exportar tu historial de medicamentos en CSV o PDF", "Apoyar el desarrollo de iPilly sin anuncios"], "perMonth": "al mes", "perYear": "al año", "once": "pago único", "save": "Ahorra un 44 %", "renewM": "Se renueva cada mes", "renewY": "Se renueva cada año", "noRenew": "No se renueva", "note": "Sin prueba gratuita y sin anuncios. Los precios se muestran en euros; App Store o Google Play te muestran el precio local final antes de pagar. Las suscripciones se renuevan automáticamente hasta que las canceles en tu cuenta de la tienda."},
-"faq": {"title": "Preguntas frecuentes", "items": [
- ["¿iPilly es gratis?", "Sí. Medicamentos ilimitados, todos los tipos de horario, recordatorios, historial, reposiciones, widgets y copias de seguridad cifradas son gratis y sin anuncios. iPilly Plus es una compra opcional para tener más perfiles y exportar el historial."],
- ["¿Dónde se guardan mis datos?", "Solo en tu teléfono. Tus medicamentos y tu historial de dosis no se suben a nuestros servidores ni a ninguna cuenta."],
- ["¿Necesito una cuenta?", "No. La cuenta (correo y contraseña, Google o Apple) solo sirve para conservar iPilly Plus entre dispositivos. Puedes eliminarla cuando quieras desde la app."],
- ["¿Cómo paso iPilly a un teléfono nuevo?", "Crea una copia de seguridad cifrada en {settings} > {backupHeading} y restáurala en el teléfono nuevo. Tú eliges la contraseña y no se puede recuperar, así que guárdala bien."],
- ["¿Por qué un recordatorio llegó tarde?", "El permiso de notificaciones, el modo No molestar, el ahorro de batería o forzar el cierre de la app pueden retrasar los recordatorios. Revisa {settings} > {reliability} en iPilly."],
- ["¿iPilly da consejos médicos?", "No. iPilly es una herramienta de recordatorio, no un producto sanitario. Sigue siempre las indicaciones de tu médico o farmacéutico y el prospecto."]
-]},
-"contact": {"title": "¿Necesitas ayuda?", "body": "Escríbenos por correo y te responderemos. Leemos mensajes en inglés y finés.", "cta": "Ir a soporte"},
-"footer": {"tagline": "Recordatorios de medicamentos sin anuncios que se quedan en tu dispositivo.", "disclaimer": "iPilly es una herramienta de recordatorio, no un producto sanitario, y no ofrece consejo médico.", "copyright": "© 2026 iDevelop Labs, Finlandia.", "contact": "Contacto", "trademarks": "App Store es una marca de Apple Inc. Google Play es una marca de Google LLC."},
-"support": {"title": "Soporte de iPilly", "lead": "¿Necesitas ayuda con iPilly? Escríbenos por correo. Leemos mensajes en inglés y finés.", "email": "Correo", "provider": "iPilly lo ofrece iDevelop Labs, Finlandia.", "sections": [
- ["Cuenta opcional", ["Puedes usar todos los recordatorios esenciales sin iniciar sesión. La cuenta (correo y contraseña, Google o Apple) solo sirve para conservar iPilly Plus entre dispositivos. Los medicamentos y registros se quedan en tu dispositivo.", "Para eliminar tu cuenta, abre iPilly y ve a {settings} > {account} > {deleteAccount}. Así se elimina la cuenta. Después, la app te pregunta si quieres conservar o borrar los datos de este dispositivo."]],
- ["Compras", ["iPilly Plus se vende a través de App Store o Google Play. No hay prueba gratuita. Para gestionar o cancelar una suscripción, usa los ajustes de tu ID de Apple o de tu cuenta de Google Play. Los reembolsos los gestionan Apple o Google. También puedes restaurar compras en iPilly, en {settings}."]],
- ["Pasar a un teléfono nuevo", ["En iPilly, abre {settings} > {backupHeading} > {backupExport}, elige una contraseña y guarda el archivo en un lugar al que puedas acceder desde el teléfono nuevo.", "En el teléfono nuevo, instala iPilly y elige {backupRestore}. También se ofrece en la pantalla de bienvenida. La contraseña no se puede recuperar: si la olvidas, nadie podrá restaurar la copia."]],
- ["Widgets", ["Añade el widget de iPilly desde el menú de widgets de la pantalla de inicio para ver las dosis de hoy. En iPhone, los widgets son solo de consulta, también en la pantalla de bloqueo. En Android puedes marcar la próxima dosis pendiente como tomada desde el widget. Para mostrar números de dosis en lugar de los nombres de los medicamentos, desactiva {settings} > {widgetHeading} > {widgetShowNames}. Los widgets de la pantalla de bloqueo siempre ocultan los nombres de los medicamentos."]],
- ["Si los recordatorios llegan tarde o no llegan", ["Los recordatorios se crean en tu dispositivo. Pueden retrasarse por el permiso de notificaciones, el modo No molestar, el ahorro de batería o por forzar el cierre de la app. En iPilly, abre {settings}, revisa {reliability} y permite las notificaciones (y las alarmas exactas en Android si el teléfono lo pide). Abrir la app cada pocos días ayuda a mantener programados los próximos recordatorios. No podemos garantizar que todas las notificaciones lleguen a tiempo."]],
- ["Informar de un error", ["Puedes enviar un informe directamente desde la app: {settings} > {bugReport}. No incluyas información de salud."]]
-]},
-"privacyExtra": {
- "backup": ["Copias de seguridad cifradas", "Si creas una copia de seguridad en {settings}, iPilly cifra tus datos locales en tu dispositivo con la contraseña que elijas (AES-256-GCM) y los guarda en un archivo. iPilly nunca sube el archivo; tú decides dónde guardarlo o compartirlo. Nosotros no podemos abrirlo y la contraseña no se puede recuperar."],
- "widgets": ["Widgets", "Si añades un widget de iPilly, las dosis de hoy se comparten con el widget en tu dispositivo para que pueda mostrarlas. Estos datos se quedan en el dispositivo. Puedes ocultar los nombres de los medicamentos en los widgets de la pantalla de inicio en {settings}; los widgets de la pantalla de bloqueo siempre los ocultan."]
-},
-"legalOther": "Otros documentos",
-"notfound": {"title": "Página no encontrada", "body": "La página que buscas no existe o se ha movido.", "home": "Ir a la página de inicio"}
+ "meta": {
+  "title": "iPilly — recordatorios de medicamentos sin anuncios que se quedan en tu dispositivo",
+  "description": "iPilly es un recordatorio de medicamentos sin anuncios para iPhone y Android. Medicamentos, horarios e historial se quedan en tu dispositivo. Sin anuncios, sin analíticas, sin rastreo. 13 idiomas."
+ },
+ "nav": {
+  "home": "Inicio",
+  "features": "Funciones",
+  "plus": "Plus",
+  "faq": "Preguntas",
+  "privacy": "Privacidad",
+  "terms": "Condiciones",
+  "support": "Soporte",
+  "language": "Idioma",
+  "skip": "Saltar al contenido",
+  "menu": "Menú principal"
+ },
+ "hero": {
+  "kicker": "Recordatorio de medicamentos sin anuncios",
+  "title": "Recordatorios de medicamentos que se quedan en tu dispositivo",
+  "lead": "iPilly te avisa cuando toca tomar tus medicamentos y lleva un registro tranquilo de cada dosis. Todo se guarda solo en tu teléfono. La cuenta es opcional.",
+  "chips": [
+   "Sin anuncios",
+   "Sin analíticas",
+   "Sin rastreo",
+   "Cuenta opcional"
+  ],
+  "soon": "Próximamente en",
+  "appstore": "App Store",
+  "play": "Google Play",
+  "shotAlt": "Pantalla Hoy de iPilly con las dosis del día"
+ },
+ "features": {
+  "title": "Todo lo que necesitas para seguir tu tratamiento",
+  "lead": "Lo bastante sencillo para cada día y lo bastante flexible para rutinas complicadas.",
+  "items": [
+   [
+    "Recordatorios suaves y a tiempo",
+    "Notificaciones locales cuando toca una dosis, un aviso de seguimiento si aún no está marcada y la opción de posponer cuando necesitas un momento."
+   ],
+   [
+    "Todo tipo de horarios",
+    "Cada día, cada pocas horas, ciertos días de la semana, cada pocos días, ciclos con descansos, dosis cambiantes (pauta descendente) o según necesidad."
+   ],
+   [
+    "Tu día de un vistazo",
+    "Toma, omite, pospón o deshaz cada dosis, o toma un grupo entero de una vez."
+   ],
+   [
+    "Historial y adherencia",
+    "Un calendario de historial y la adherencia de los últimos 7 y 30 días. Corrige más tarde una dosis olvidada."
+   ],
+   [
+    "Recordatorios de reposición",
+    "Controla cuánto te queda y recibe un aviso antes de quedarte sin un medicamento."
+   ],
+   [
+    "Personas y mascotas",
+    "Mantén separados los medicamentos y recordatorios de cada persona o mascota en el mismo dispositivo."
+   ],
+   [
+    "Widgets para la pantalla de inicio",
+    "Consulta las próximas dosis de hoy en la pantalla de inicio. En iPhone, los widgets son solo de consulta, también en la pantalla de bloqueo. En Android también puedes marcar la próxima dosis pendiente como tomada. Puedes ocultar los nombres de los medicamentos."
+   ],
+   [
+    "Copia de seguridad cifrada",
+    "Pasa a un teléfono nuevo con un archivo de copia de seguridad protegido con contraseña. Las copias son gratuitas e iPilly nunca las sube a internet."
+   ],
+   [
+    "13 idiomas, fácil de leer",
+    "Botones y textos grandes y claros, aspecto claro u oscuro y 13 idiomas para elegir."
+   ]
+  ]
+ },
+ "shots": {
+  "title": "Tranquilo, claro y pensado para el día a día",
+  "lead": "Pantallas reales de la app iPilly.",
+  "captions": [
+   "Las dosis de hoy de un vistazo",
+   "Horarios flexibles para cualquier rutina",
+   "Mira cómo vas",
+   "Personas y mascotas, por separado"
+  ]
+ },
+ "privacy": {
+  "title": "Privacidad desde el diseño",
+  "lead": "Tu información de salud es tuya. iPilly está hecho para que nunca tenga que salir de tu teléfono.",
+  "items": [
+   [
+    "Se queda en tu dispositivo",
+    "Medicamentos, horarios, historial de dosis, perfiles y notas se guardan solo en tu teléfono. No tenemos acceso a ellos."
+   ],
+   [
+    "Sin anuncios, analíticas ni rastreo",
+    "No vendemos ni compartimos tus datos con fines publicitarios, y la app no contiene rastreadores."
+   ],
+   [
+    "La cuenta es opcional",
+    "Inicia sesión con correo y contraseña, Google o Apple solo si quieres usar iPilly Plus en otro dispositivo. Los medicamentos y registros nunca se suben a internet."
+   ],
+   [
+    "Recordatorios creados en el teléfono",
+    "Los recordatorios son notificaciones locales que crea tu dispositivo; no pasan por nuestros servidores."
+   ]
+  ],
+  "link": "Leer la política de privacidad"
+ },
+ "plus": {
+  "title": "iPilly Plus",
+  "lead": "Lo esencial sigue siendo gratis: medicamentos ilimitados, todos los horarios, recordatorios, historial, reposiciones, widgets y copias de seguridad. Plus añade un pequeño extra.",
+  "includes": "Plus incluye",
+  "benefits": [
+   "Más perfiles para otras personas o mascotas en el mismo dispositivo",
+   "Exportar tu historial de medicamentos en CSV o PDF",
+   "Apoyar el desarrollo de iPilly sin anuncios"
+  ],
+  "perMonth": "al mes",
+  "perYear": "al año",
+  "once": "pago único",
+  "save": "Ahorra un 44 %",
+  "renewM": "Se renueva cada mes",
+  "renewY": "Se renueva cada año",
+  "noRenew": "No se renueva",
+  "note": "Sin prueba gratuita y sin anuncios. Los precios se muestran en euros; App Store o Google Play te muestran el precio local final antes de pagar. Las suscripciones se renuevan automáticamente hasta que las canceles en tu cuenta de la tienda."
+ },
+ "faq": {
+  "title": "Preguntas frecuentes",
+  "items": [
+   [
+    "¿iPilly es gratis?",
+    "Sí. Medicamentos ilimitados, todos los tipos de horario, recordatorios, historial, reposiciones, widgets y copias de seguridad cifradas son gratis y sin anuncios. iPilly Plus es una compra opcional para tener más perfiles y exportar el historial."
+   ],
+   [
+    "¿Dónde se guardan mis datos?",
+    "Solo en tu teléfono. Tus medicamentos y tu historial de dosis no se suben a nuestros servidores ni a ninguna cuenta."
+   ],
+   [
+    "¿Necesito una cuenta?",
+    "No. La cuenta (correo y contraseña, Google o Apple) solo sirve para conservar iPilly Plus entre dispositivos. Puedes eliminarla cuando quieras desde la app."
+   ],
+   [
+    "¿Cómo paso iPilly a un teléfono nuevo?",
+    "Crea una copia de seguridad cifrada en {settings} > {backupHeading} y restáurala en el teléfono nuevo. Tú eliges la contraseña y no se puede recuperar, así que guárdala bien."
+   ],
+   [
+    "¿Por qué un recordatorio llegó tarde?",
+    "El permiso de notificaciones, el modo No molestar, el ahorro de batería o forzar el cierre de la app pueden retrasar los recordatorios. Revisa {settings} > {reliability} en iPilly."
+   ],
+   [
+    "¿iPilly da consejos médicos?",
+    "No. iPilly es una herramienta de recordatorio, no un producto sanitario. Sigue siempre las indicaciones de tu médico o farmacéutico y el prospecto."
+   ]
+  ]
+ },
+ "contact": {
+  "title": "¿Necesitas ayuda?",
+  "body": "Escríbenos por correo y te responderemos. Leemos mensajes en inglés y finés.",
+  "cta": "Ir a soporte"
+ },
+ "footer": {
+  "tagline": "Recordatorios de medicamentos sin anuncios que se quedan en tu dispositivo.",
+  "disclaimer": "iPilly es una herramienta de recordatorio, no un producto sanitario, y no ofrece consejo médico.",
+  "copyright": "© 2026 iDevelop Labs, Finlandia.",
+  "contact": "Contacto",
+  "trademarks": "App Store es una marca de Apple Inc. Google Play es una marca de Google LLC."
+ },
+ "support": {
+  "title": "Soporte de iPilly",
+  "lead": "¿Necesitas ayuda con iPilly? Escríbenos por correo. Leemos mensajes en inglés y finés.",
+  "email": "Correo",
+  "provider": "iPilly lo ofrece iDevelop Labs, Finlandia.",
+  "sections": [
+   [
+    "Cuenta opcional",
+    [
+     "Puedes usar todos los recordatorios esenciales sin iniciar sesión. La cuenta (correo y contraseña, Google o Apple) solo sirve para conservar iPilly Plus entre dispositivos. Los medicamentos y registros se quedan en tu dispositivo.",
+     "Para eliminar tu cuenta, abre iPilly y ve a {settings} > {account} > {deleteAccount}. Así se elimina la cuenta. Después, la app te pregunta si quieres conservar o borrar los datos de este dispositivo."
+    ]
+   ],
+   [
+    "Compras",
+    [
+     "iPilly Plus se vende a través de App Store o Google Play. No hay prueba gratuita. Para gestionar o cancelar una suscripción, usa los ajustes de tu ID de Apple o de tu cuenta de Google Play. Los reembolsos los gestionan Apple o Google. También puedes restaurar compras en iPilly, en {settings}."
+    ]
+   ],
+   [
+    "Pasar a un teléfono nuevo",
+    [
+     "En iPilly, abre {settings} > {backupHeading} > {backupExport}, elige una contraseña y guarda el archivo en un lugar al que puedas acceder desde el teléfono nuevo.",
+     "En el teléfono nuevo, instala iPilly y elige {backupRestore}. También se ofrece en la pantalla de bienvenida. La contraseña no se puede recuperar: si la olvidas, nadie podrá restaurar la copia."
+    ]
+   ],
+   [
+    "Widgets",
+    [
+     "Añade el widget de iPilly desde el menú de widgets de la pantalla de inicio para ver las dosis de hoy. En iPhone, los widgets son solo de consulta, también en la pantalla de bloqueo. En Android puedes marcar la próxima dosis pendiente como tomada desde el widget. Para mostrar números de dosis en lugar de los nombres de los medicamentos, desactiva {settings} > {widgetHeading} > {widgetShowNames}. Los widgets de la pantalla de bloqueo siempre ocultan los nombres de los medicamentos."
+    ]
+   ],
+   [
+    "Si los recordatorios llegan tarde o no llegan",
+    [
+     "Los recordatorios se crean en tu dispositivo. Pueden retrasarse por el permiso de notificaciones, el modo No molestar, el ahorro de batería o por forzar el cierre de la app. En iPilly, abre {settings}, revisa {reliability} y permite las notificaciones (y las alarmas exactas en Android si el teléfono lo pide). Abrir la app cada pocos días ayuda a mantener programados los próximos recordatorios. No podemos garantizar que todas las notificaciones lleguen a tiempo."
+    ]
+   ],
+   [
+    "Informar de un error",
+    [
+     "Puedes enviar un informe directamente desde la app: {settings} > {bugReport}. No incluyas información de salud."
+    ]
+   ]
+  ]
+ },
+ "privacyExtra": {
+  "backup": [
+   "Copias de seguridad cifradas",
+   "Si creas una copia de seguridad en {settings}, iPilly cifra tus datos locales en tu dispositivo con la contraseña que elijas (AES-256-GCM) y los guarda en un archivo. iPilly nunca sube el archivo; tú decides dónde guardarlo o compartirlo. Nosotros no podemos abrirlo y la contraseña no se puede recuperar."
+  ],
+  "widgets": [
+   "Widgets",
+   "Si añades un widget de iPilly, las dosis de hoy se comparten con el widget en tu dispositivo para que pueda mostrarlas. Estos datos se quedan en el dispositivo. Puedes ocultar los nombres de los medicamentos en los widgets de la pantalla de inicio en {settings}; los widgets de la pantalla de bloqueo siempre los ocultan."
+  ],
+  "google": [
+   "Datos de usuario de Google (Iniciar sesión con Google)",
+   "Si eliges iniciar sesión con Google, nuestro proveedor de autenticación Clerk recibe la información básica de tu perfil de Google: nombre, correo electrónico y foto de perfil. La usamos solo para crear e identificar tu cuenta de iPilly, iniciar sesión de forma segura y vincular tu compra de iPilly Plus a la cuenta. No solicitamos acceso a Gmail, Drive, Calendar, Contactos ni a ningún otro servicio de Google, y no usamos las API de Google para nada más.\nNo vendemos los datos de usuario de Google, no los usamos para publicidad, no los transferimos a nadie salvo a nuestro proveedor Clerk en la medida necesaria para el inicio de sesión, y no los usamos para entrenar modelos de IA ni de aprendizaje automático. iPilly no tiene funciones de IA y no usa las API de Google para imágenes íntimas no consentidas generadas por IA (NCII). Las personas no leen los datos de usuario de Google, salvo cuando sea necesario por seguridad, para cumplir la ley o con tu consentimiento.\nEl uso y la transferencia a cualquier otra app de la información recibida de las API de Google cumplirán la Google API Services User Data Policy (https://developers.google.com/terms/api-services-user-data-policy), incluidos los requisitos de uso limitado (Limited Use). Puedes dejar de compartir eliminando tu cuenta ({settings} > {account} > {deleteAccount}) o quitando iPilly en los ajustes de tu cuenta de Google, en el acceso de terceros."
+  ],
+  "sharing": [
+   "Con quién compartimos datos",
+   "No vendemos tus datos ni los compartimos con fines publicitarios. Los datos solo van a los proveedores que hacen funcionar las funciones opcionales: Clerk (inicio de sesión), RevenueCat (estado de compra), Apple y Google (pagos y, si eliges su inicio de sesión, autenticación), y Replit y Google (Gmail) para los informes de errores que envíes. Tratan los datos por encargo nuestro o según sus propias políticas de privacidad. Podemos revelar datos si la ley lo exige. Tus medicamentos, horarios e historial de tomas no se comparten con nadie salvo que los exportes, copies o compartas tú mismo, porque permanecen en tu dispositivo."
+  ],
+  "security": [
+   "Seguridad",
+   "Los datos de medicación permanecen en tu dispositivo. Los datos enviados por la red (inicio de sesión, comprobaciones de compra e informes de errores) se cifran en tránsito con HTTPS/TLS. Nunca vemos tu contraseña; nuestro proveedor de inicio de sesión solo guarda un hash. Las copias de seguridad que crees se cifran en tu dispositivo con una contraseña que elijas (AES-256-GCM). Ningún sistema es perfectamente seguro, así que protege tu teléfono con un bloqueo de pantalla."
+  ]
+ },
+ "legalOther": "Otros documentos",
+ "notfound": {
+  "title": "Página no encontrada",
+  "body": "La página que buscas no existe o se ha movido.",
+  "home": "Ir a la página de inicio"
+ },
+ "googleSignIn": {
+  "title": "Iniciar sesión con Google",
+  "lead": "Lo que iPilly hace, y lo que no hace, con tu cuenta de Google.",
+  "items": [
+   "Iniciar sesión es opcional. iPilly ofrece «Iniciar sesión con Google» (a través de nuestro proveedor de inicio de sesión Clerk), correo y contraseña, e «Iniciar sesión con Apple», solo para que puedas mantener iPilly Plus en más de un dispositivo.",
+   "Si eliges Google, iPilly usa únicamente la información básica de tu perfil de Google (nombre, correo electrónico y foto de perfil) para crear e identificar tu cuenta. iPilly no usa las API de Google para nada más y no puede acceder a tu Gmail, Drive, contactos, calendario ni a otros datos de Google.",
+   "iPilly no tiene funciones de IA. No usa las API de Google ni los datos de usuario de Google para IA, para entrenar modelos de IA ni para crear contenido generado por IA, y no usa las API de Google para imágenes íntimas no consentidas generadas por IA (NCII). El uso de la información recibida de las API de Google cumple la Google API Services User Data Policy, incluidos los requisitos de uso limitado (Limited Use)."
+  ]
+ }
 }

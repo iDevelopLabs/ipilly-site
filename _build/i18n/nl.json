@@ -1,48 +1,250 @@
 {
-"meta": {"title": "iPilly — advertentievrije medicijnherinneringen die op je apparaat blijven", "description": "iPilly is een advertentievrije medicijnherinnering voor iPhone en Android. Medicijnen, schema's en geschiedenis blijven op je apparaat. Geen advertenties, geen analyse, geen tracking. 13 talen."},
-"nav": {"home": "Home", "features": "Functies", "plus": "Plus", "faq": "Vragen", "privacy": "Privacy", "terms": "Voorwaarden", "support": "Support", "language": "Taal", "skip": "Naar de inhoud", "menu": "Hoofdmenu"},
-"hero": {"kicker": "Advertentievrije medicijnherinnering", "title": "Medicijnherinneringen die op je apparaat blijven", "lead": "iPilly herinnert je eraan wanneer het tijd is voor je medicijnen en houdt rustig bij welke doses je hebt genomen. Alles wordt alleen op je telefoon opgeslagen. Een account is optioneel.", "chips": ["Geen advertenties", "Geen analyse", "Geen tracking", "Account optioneel"], "soon": "Binnenkort in", "appstore": "de App Store", "play": "Google Play", "shotAlt": "Vandaag-scherm van iPilly met de doses van de dag"},
-"features": {"title": "Alles wat je nodig hebt om bij te blijven", "lead": "Eenvoudig genoeg voor elke dag, flexibel genoeg voor ingewikkelde routines.", "items": [
- ["Vriendelijke herinneringen op tijd", "Lokale meldingen wanneer een dosis gepland staat, een extra herinnering als die nog niet is afgevinkt en sluimeren als je even nodig hebt."],
- ["Elk soort schema", "Elke dag, om de paar uur, op bepaalde weekdagen, om de paar dagen, cycli met pauzes, wisselende (afbouwende) doses of indien nodig."],
- ["Je dag in één oogopslag", "Neem, sla over, sluimer of maak elke dosis ongedaan – of neem een hele groep tegelijk."],
- ["Geschiedenis en therapietrouw", "Een geschiedeniskalender en therapietrouw over de laatste 7 en 30 dagen. Corrigeer een gemiste dosis achteraf."],
- ["Herinneringen om bij te vullen", "Houd bij hoeveel er nog over is en krijg een herinnering voordat een medicijn op is."],
- ["Personen en huisdieren", "Houd medicijnen en herinneringen gescheiden voor elke persoon of elk huisdier op hetzelfde apparaat."],
- ["Widgets voor je beginscherm", "Bekijk de eerstvolgende doses van vandaag op je beginscherm. Op iPhone zijn widgets alleen ter weergave, ook op het toegangsscherm. Op Android kun je de eerstvolgende dosis ook als ingenomen afvinken. Je kunt medicijnnamen verbergen."],
- ["Versleutelde back-up", "Stap over op een nieuwe telefoon met een met wachtwoord beveiligd back-upbestand. Back-ups zijn gratis en worden nooit door iPilly geüpload."],
- ["13 talen, goed leesbaar", "Grote, duidelijke knoppen en tekst, een licht of donker uiterlijk en 13 talen om uit te kiezen."]
-]},
-"shots": {"title": "Rustig, duidelijk en gemaakt voor elke dag", "lead": "Echte schermen uit de iPilly-app.", "captions": ["De doses van vandaag in één oogopslag", "Flexibele schema's voor elke routine", "Zie hoe goed het gaat", "Personen en huisdieren, apart gehouden"]},
-"privacy": {"title": "Privacy vanaf het ontwerp", "lead": "Je gezondheidsgegevens zijn van jou. iPilly is zo gebouwd dat ze je telefoon nooit hoeven te verlaten.", "items": [
- ["Blijft op je apparaat", "Medicijnen, schema's, innamegeschiedenis, profielen en notities worden alleen op je telefoon opgeslagen. Wij hebben er geen toegang toe."],
- ["Geen advertenties, analyse of tracking", "We verkopen of delen je gegevens niet voor advertenties en de app bevat geen trackers."],
- ["Account is optioneel", "Log alleen in met e-mail en wachtwoord, Google of Apple als je iPilly Plus op een ander apparaat wilt gebruiken. Medicijnen en logboeken worden nooit geüpload."],
- ["Herinneringen ontstaan op de telefoon", "Herinneringen zijn lokale meldingen die je apparaat zelf aanmaakt; ze worden niet via onze servers verstuurd."]
-], "link": "Lees het privacybeleid"},
-"plus": {"title": "iPilly Plus", "lead": "De basis blijft gratis: onbeperkt medicijnen, alle schema's, herinneringen, geschiedenis, bijvullen, widgets en back-ups. Plus voegt iets extra's toe.", "includes": "Plus bevat", "benefits": ["Meer profielen voor andere personen of huisdieren op hetzelfde apparaat", "Je medicatiegeschiedenis exporteren als CSV of PDF", "Steun voor de ontwikkeling van het advertentievrije iPilly"], "perMonth": "per maand", "perYear": "per jaar", "once": "eenmalige aankoop", "save": "Bespaar 44%", "renewM": "Wordt maandelijks verlengd", "renewY": "Wordt jaarlijks verlengd", "noRenew": "Wordt nooit verlengd", "note": "Geen gratis proefperiode en geen advertenties. Prijzen staan in euro's; de App Store of Google Play toont de definitieve lokale prijs voordat je betaalt. Abonnementen worden automatisch verlengd totdat je ze opzegt in je winkelaccount."},
-"faq": {"title": "Vragen en antwoorden", "items": [
- ["Is iPilly gratis?", "Ja. Onbeperkt medicijnen, alle soorten schema's, herinneringen, geschiedenis, bijvullen, widgets en versleutelde back-ups zijn gratis en zonder advertenties. iPilly Plus is een optionele aankoop voor extra profielen en het exporteren van de geschiedenis."],
- ["Waar worden mijn gegevens opgeslagen?", "Alleen op je telefoon. Je medicijnen en innamegeschiedenis worden niet naar ons of naar een account geüpload."],
- ["Heb ik een account nodig?", "Nee. Een account (e-mail en wachtwoord, Google of Apple) wordt alleen gebruikt om iPilly Plus op meerdere apparaten te behouden. Je kunt het op elk moment in de app verwijderen."],
- ["Hoe zet ik iPilly over naar een nieuwe telefoon?", "Maak een versleutelde back-up via {settings} > {backupHeading} en zet die terug op de nieuwe telefoon. Je kiest zelf het wachtwoord en het kan niet worden hersteld, dus bewaar het goed."],
- ["Waarom kwam een herinnering te laat?", "Meldingstoestemming, Niet storen, batterijbesparing of het geforceerd stoppen van de app kunnen herinneringen vertragen. Controleer {settings} > {reliability} in iPilly."],
- ["Geeft iPilly medisch advies?", "Nee. iPilly is een herinneringshulpmiddel, geen medisch hulpmiddel. Volg altijd je arts of apotheker en de bijsluiter."]
-]},
-"contact": {"title": "Hulp nodig?", "body": "Stuur ons een e-mail, dan nemen we contact met je op. We lezen berichten in het Engels en Fins.", "cta": "Naar support"},
-"footer": {"tagline": "Advertentievrije medicijnherinneringen die op je apparaat blijven.", "disclaimer": "iPilly is een herinneringshulpmiddel, geen medisch hulpmiddel, en geeft geen medisch advies.", "copyright": "© 2026 iDevelop Labs, Finland.", "contact": "Contact", "trademarks": "App Store is een handelsmerk van Apple Inc. Google Play is een handelsmerk van Google LLC."},
-"support": {"title": "iPilly-support", "lead": "Hulp nodig met iPilly? Stuur ons een e-mail. We lezen berichten in het Engels en Fins.", "email": "E-mail", "provider": "iPilly wordt aangeboden door iDevelop Labs, Finland.", "sections": [
- ["Optioneel account", ["Je kunt alle basisherinneringen gebruiken zonder in te loggen. Een account (e-mail en wachtwoord, Google of Apple) wordt alleen gebruikt om iPilly Plus op meerdere apparaten te behouden. Medicijnen en logboeken blijven op je apparaat.", "Om je account te verwijderen open je iPilly en ga je naar {settings} > {account} > {deleteAccount}. Hiermee wordt het account verwijderd. De app vraagt daarna of je de gegevens op dit apparaat wilt bewaren of wissen."]],
- ["Aankopen", ["iPilly Plus wordt verkocht via de App Store of Google Play. Er is geen gratis proefperiode. Beheer of zeg een abonnement op via de instellingen van je Apple ID of Google Play-account. Terugbetalingen worden afgehandeld door Apple of Google. Je kunt aankopen ook herstellen in iPilly onder {settings}."]],
- ["Overstappen op een nieuwe telefoon", ["Open in iPilly {settings} > {backupHeading} > {backupExport}, kies een wachtwoord en sla het bestand op een plek op die je vanaf je nieuwe telefoon kunt bereiken.", "Installeer iPilly op de nieuwe telefoon en kies {backupRestore}. Dit wordt ook aangeboden op het welkomstscherm. Het wachtwoord kan niet worden hersteld: als je het back-upwachtwoord vergeet, kan niemand de back-up terugzetten."]],
- ["Widgets", ["Voeg de iPilly-widget toe via het widgetmenu van je beginscherm om de doses van vandaag te zien. Op iPhone zijn widgets alleen ter weergave, ook op het toegangsscherm. Op Android kun je de eerstvolgende dosis vanuit de widget als ingenomen afvinken. Wil je dosisnummers zien in plaats van medicijnnamen, zet dan {settings} > {widgetHeading} > {widgetShowNames} uit. Widgets op het toegangsscherm verbergen medicijnnamen altijd."]],
- ["Als herinneringen te laat of helemaal niet komen", ["Herinneringen worden op je apparaat aangemaakt. Ze kunnen vertraagd worden door meldingstoestemming, Niet storen, batterijbesparing of het geforceerd stoppen van de app. Open {settings} in iPilly, controleer {reliability} en sta daarna meldingen toe (en exacte alarmen op Android als je telefoon daarom vraagt). Als je de app om de paar dagen opent, blijven komende herinneringen ingepland. We kunnen niet garanderen dat elke melding op tijd aankomt."]],
- ["Een bug melden", ["Je kunt rechtstreeks vanuit de app een melding sturen: {settings} > {bugReport}. Vermeld geen gezondheidsgegevens."]]
-]},
-"privacyExtra": {
- "backup": ["Versleutelde back-ups", "Als je via {settings} een back-up maakt, versleutelt iPilly je lokale gegevens op je apparaat met een wachtwoord dat je zelf kiest (AES-256-GCM) en slaat ze op als bestand. iPilly uploadt het bestand nooit; jij bepaalt waar je het opslaat of deelt. Wij kunnen het niet openen en het wachtwoord kan niet worden hersteld."],
- "widgets": ["Widgets", "Als je een iPilly-widget toevoegt, worden de doses van vandaag op je apparaat met de widget gedeeld zodat die ze kan tonen. Deze gegevens blijven op het apparaat. Je kunt medicijnnamen in widgets op het beginscherm verbergen via {settings}; widgets op het toegangsscherm verbergen ze altijd."]
-},
-"legalOther": "Andere documenten",
-"notfound": {"title": "Pagina niet gevonden", "body": "De pagina die je zoekt bestaat niet of is verplaatst.", "home": "Naar de homepage"}
+ "meta": {
+  "title": "iPilly — advertentievrije medicijnherinneringen die op je apparaat blijven",
+  "description": "iPilly is een advertentievrije medicijnherinnering voor iPhone en Android. Medicijnen, schema's en geschiedenis blijven op je apparaat. Geen advertenties, geen analyse, geen tracking. 13 talen."
+ },
+ "nav": {
+  "home": "Home",
+  "features": "Functies",
+  "plus": "Plus",
+  "faq": "Vragen",
+  "privacy": "Privacy",
+  "terms": "Voorwaarden",
+  "support": "Support",
+  "language": "Taal",
+  "skip": "Naar de inhoud",
+  "menu": "Hoofdmenu"
+ },
+ "hero": {
+  "kicker": "Advertentievrije medicijnherinnering",
+  "title": "Medicijnherinneringen die op je apparaat blijven",
+  "lead": "iPilly herinnert je eraan wanneer het tijd is voor je medicijnen en houdt rustig bij welke doses je hebt genomen. Alles wordt alleen op je telefoon opgeslagen. Een account is optioneel.",
+  "chips": [
+   "Geen advertenties",
+   "Geen analyse",
+   "Geen tracking",
+   "Account optioneel"
+  ],
+  "soon": "Binnenkort in",
+  "appstore": "de App Store",
+  "play": "Google Play",
+  "shotAlt": "Vandaag-scherm van iPilly met de doses van de dag"
+ },
+ "features": {
+  "title": "Alles wat je nodig hebt om bij te blijven",
+  "lead": "Eenvoudig genoeg voor elke dag, flexibel genoeg voor ingewikkelde routines.",
+  "items": [
+   [
+    "Vriendelijke herinneringen op tijd",
+    "Lokale meldingen wanneer een dosis gepland staat, een extra herinnering als die nog niet is afgevinkt en sluimeren als je even nodig hebt."
+   ],
+   [
+    "Elk soort schema",
+    "Elke dag, om de paar uur, op bepaalde weekdagen, om de paar dagen, cycli met pauzes, wisselende (afbouwende) doses of indien nodig."
+   ],
+   [
+    "Je dag in één oogopslag",
+    "Neem, sla over, sluimer of maak elke dosis ongedaan – of neem een hele groep tegelijk."
+   ],
+   [
+    "Geschiedenis en therapietrouw",
+    "Een geschiedeniskalender en therapietrouw over de laatste 7 en 30 dagen. Corrigeer een gemiste dosis achteraf."
+   ],
+   [
+    "Herinneringen om bij te vullen",
+    "Houd bij hoeveel er nog over is en krijg een herinnering voordat een medicijn op is."
+   ],
+   [
+    "Personen en huisdieren",
+    "Houd medicijnen en herinneringen gescheiden voor elke persoon of elk huisdier op hetzelfde apparaat."
+   ],
+   [
+    "Widgets voor je beginscherm",
+    "Bekijk de eerstvolgende doses van vandaag op je beginscherm. Op iPhone zijn widgets alleen ter weergave, ook op het toegangsscherm. Op Android kun je de eerstvolgende dosis ook als ingenomen afvinken. Je kunt medicijnnamen verbergen."
+   ],
+   [
+    "Versleutelde back-up",
+    "Stap over op een nieuwe telefoon met een met wachtwoord beveiligd back-upbestand. Back-ups zijn gratis en worden nooit door iPilly geüpload."
+   ],
+   [
+    "13 talen, goed leesbaar",
+    "Grote, duidelijke knoppen en tekst, een licht of donker uiterlijk en 13 talen om uit te kiezen."
+   ]
+  ]
+ },
+ "shots": {
+  "title": "Rustig, duidelijk en gemaakt voor elke dag",
+  "lead": "Echte schermen uit de iPilly-app.",
+  "captions": [
+   "De doses van vandaag in één oogopslag",
+   "Flexibele schema's voor elke routine",
+   "Zie hoe goed het gaat",
+   "Personen en huisdieren, apart gehouden"
+  ]
+ },
+ "privacy": {
+  "title": "Privacy vanaf het ontwerp",
+  "lead": "Je gezondheidsgegevens zijn van jou. iPilly is zo gebouwd dat ze je telefoon nooit hoeven te verlaten.",
+  "items": [
+   [
+    "Blijft op je apparaat",
+    "Medicijnen, schema's, innamegeschiedenis, profielen en notities worden alleen op je telefoon opgeslagen. Wij hebben er geen toegang toe."
+   ],
+   [
+    "Geen advertenties, analyse of tracking",
+    "We verkopen of delen je gegevens niet voor advertenties en de app bevat geen trackers."
+   ],
+   [
+    "Account is optioneel",
+    "Log alleen in met e-mail en wachtwoord, Google of Apple als je iPilly Plus op een ander apparaat wilt gebruiken. Medicijnen en logboeken worden nooit geüpload."
+   ],
+   [
+    "Herinneringen ontstaan op de telefoon",
+    "Herinneringen zijn lokale meldingen die je apparaat zelf aanmaakt; ze worden niet via onze servers verstuurd."
+   ]
+  ],
+  "link": "Lees het privacybeleid"
+ },
+ "plus": {
+  "title": "iPilly Plus",
+  "lead": "De basis blijft gratis: onbeperkt medicijnen, alle schema's, herinneringen, geschiedenis, bijvullen, widgets en back-ups. Plus voegt iets extra's toe.",
+  "includes": "Plus bevat",
+  "benefits": [
+   "Meer profielen voor andere personen of huisdieren op hetzelfde apparaat",
+   "Je medicatiegeschiedenis exporteren als CSV of PDF",
+   "Steun voor de ontwikkeling van het advertentievrije iPilly"
+  ],
+  "perMonth": "per maand",
+  "perYear": "per jaar",
+  "once": "eenmalige aankoop",
+  "save": "Bespaar 44%",
+  "renewM": "Wordt maandelijks verlengd",
+  "renewY": "Wordt jaarlijks verlengd",
+  "noRenew": "Wordt nooit verlengd",
+  "note": "Geen gratis proefperiode en geen advertenties. Prijzen staan in euro's; de App Store of Google Play toont de definitieve lokale prijs voordat je betaalt. Abonnementen worden automatisch verlengd totdat je ze opzegt in je winkelaccount."
+ },
+ "faq": {
+  "title": "Vragen en antwoorden",
+  "items": [
+   [
+    "Is iPilly gratis?",
+    "Ja. Onbeperkt medicijnen, alle soorten schema's, herinneringen, geschiedenis, bijvullen, widgets en versleutelde back-ups zijn gratis en zonder advertenties. iPilly Plus is een optionele aankoop voor extra profielen en het exporteren van de geschiedenis."
+   ],
+   [
+    "Waar worden mijn gegevens opgeslagen?",
+    "Alleen op je telefoon. Je medicijnen en innamegeschiedenis worden niet naar ons of naar een account geüpload."
+   ],
+   [
+    "Heb ik een account nodig?",
+    "Nee. Een account (e-mail en wachtwoord, Google of Apple) wordt alleen gebruikt om iPilly Plus op meerdere apparaten te behouden. Je kunt het op elk moment in de app verwijderen."
+   ],
+   [
+    "Hoe zet ik iPilly over naar een nieuwe telefoon?",
+    "Maak een versleutelde back-up via {settings} > {backupHeading} en zet die terug op de nieuwe telefoon. Je kiest zelf het wachtwoord en het kan niet worden hersteld, dus bewaar het goed."
+   ],
+   [
+    "Waarom kwam een herinnering te laat?",
+    "Meldingstoestemming, Niet storen, batterijbesparing of het geforceerd stoppen van de app kunnen herinneringen vertragen. Controleer {settings} > {reliability} in iPilly."
+   ],
+   [
+    "Geeft iPilly medisch advies?",
+    "Nee. iPilly is een herinneringshulpmiddel, geen medisch hulpmiddel. Volg altijd je arts of apotheker en de bijsluiter."
+   ]
+  ]
+ },
+ "contact": {
+  "title": "Hulp nodig?",
+  "body": "Stuur ons een e-mail, dan nemen we contact met je op. We lezen berichten in het Engels en Fins.",
+  "cta": "Naar support"
+ },
+ "footer": {
+  "tagline": "Advertentievrije medicijnherinneringen die op je apparaat blijven.",
+  "disclaimer": "iPilly is een herinneringshulpmiddel, geen medisch hulpmiddel, en geeft geen medisch advies.",
+  "copyright": "© 2026 iDevelop Labs, Finland.",
+  "contact": "Contact",
+  "trademarks": "App Store is een handelsmerk van Apple Inc. Google Play is een handelsmerk van Google LLC."
+ },
+ "support": {
+  "title": "iPilly-support",
+  "lead": "Hulp nodig met iPilly? Stuur ons een e-mail. We lezen berichten in het Engels en Fins.",
+  "email": "E-mail",
+  "provider": "iPilly wordt aangeboden door iDevelop Labs, Finland.",
+  "sections": [
+   [
+    "Optioneel account",
+    [
+     "Je kunt alle basisherinneringen gebruiken zonder in te loggen. Een account (e-mail en wachtwoord, Google of Apple) wordt alleen gebruikt om iPilly Plus op meerdere apparaten te behouden. Medicijnen en logboeken blijven op je apparaat.",
+     "Om je account te verwijderen open je iPilly en ga je naar {settings} > {account} > {deleteAccount}. Hiermee wordt het account verwijderd. De app vraagt daarna of je de gegevens op dit apparaat wilt bewaren of wissen."
+    ]
+   ],
+   [
+    "Aankopen",
+    [
+     "iPilly Plus wordt verkocht via de App Store of Google Play. Er is geen gratis proefperiode. Beheer of zeg een abonnement op via de instellingen van je Apple ID of Google Play-account. Terugbetalingen worden afgehandeld door Apple of Google. Je kunt aankopen ook herstellen in iPilly onder {settings}."
+    ]
+   ],
+   [
+    "Overstappen op een nieuwe telefoon",
+    [
+     "Open in iPilly {settings} > {backupHeading} > {backupExport}, kies een wachtwoord en sla het bestand op een plek op die je vanaf je nieuwe telefoon kunt bereiken.",
+     "Installeer iPilly op de nieuwe telefoon en kies {backupRestore}. Dit wordt ook aangeboden op het welkomstscherm. Het wachtwoord kan niet worden hersteld: als je het back-upwachtwoord vergeet, kan niemand de back-up terugzetten."
+    ]
+   ],
+   [
+    "Widgets",
+    [
+     "Voeg de iPilly-widget toe via het widgetmenu van je beginscherm om de doses van vandaag te zien. Op iPhone zijn widgets alleen ter weergave, ook op het toegangsscherm. Op Android kun je de eerstvolgende dosis vanuit de widget als ingenomen afvinken. Wil je dosisnummers zien in plaats van medicijnnamen, zet dan {settings} > {widgetHeading} > {widgetShowNames} uit. Widgets op het toegangsscherm verbergen medicijnnamen altijd."
+    ]
+   ],
+   [
+    "Als herinneringen te laat of helemaal niet komen",
+    [
+     "Herinneringen worden op je apparaat aangemaakt. Ze kunnen vertraagd worden door meldingstoestemming, Niet storen, batterijbesparing of het geforceerd stoppen van de app. Open {settings} in iPilly, controleer {reliability} en sta daarna meldingen toe (en exacte alarmen op Android als je telefoon daarom vraagt). Als je de app om de paar dagen opent, blijven komende herinneringen ingepland. We kunnen niet garanderen dat elke melding op tijd aankomt."
+    ]
+   ],
+   [
+    "Een bug melden",
+    [
+     "Je kunt rechtstreeks vanuit de app een melding sturen: {settings} > {bugReport}. Vermeld geen gezondheidsgegevens."
+    ]
+   ]
+  ]
+ },
+ "privacyExtra": {
+  "backup": [
+   "Versleutelde back-ups",
+   "Als je via {settings} een back-up maakt, versleutelt iPilly je lokale gegevens op je apparaat met een wachtwoord dat je zelf kiest (AES-256-GCM) en slaat ze op als bestand. iPilly uploadt het bestand nooit; jij bepaalt waar je het opslaat of deelt. Wij kunnen het niet openen en het wachtwoord kan niet worden hersteld."
+  ],
+  "widgets": [
+   "Widgets",
+   "Als je een iPilly-widget toevoegt, worden de doses van vandaag op je apparaat met de widget gedeeld zodat die ze kan tonen. Deze gegevens blijven op het apparaat. Je kunt medicijnnamen in widgets op het beginscherm verbergen via {settings}; widgets op het toegangsscherm verbergen ze altijd."
+  ],
+  "google": [
+   "Google-gebruikersgegevens (Inloggen met Google)",
+   "Als je kiest voor inloggen met Google, ontvangt onze authenticatieprovider Clerk je basisprofielgegevens van Google: naam, e-mailadres en profielfoto. We gebruiken ze alleen om je iPilly-account aan te maken en te identificeren, je veilig in te laten loggen en je iPilly Plus-aankoop aan het account te koppelen. We vragen geen toegang tot Gmail, Drive, Agenda, Contacten of andere Google-diensten en gebruiken Google-API’s voor niets anders.\nWe verkopen Google-gebruikersgegevens niet, gebruiken ze niet voor reclame, geven ze aan niemand door behalve aan onze dienstverlener Clerk voor zover nodig voor het inloggen, en gebruiken ze niet om AI- of machine-learningmodellen te trainen. iPilly heeft geen AI-functies en gebruikt Google-API’s niet voor door AI gegenereerde intieme beelden zonder toestemming (NCII). Mensen lezen Google-gebruikersgegevens niet, behalve wanneer dat nodig is voor beveiliging, om aan de wet te voldoen of met jouw toestemming.\nHet gebruik en de overdracht aan een andere app van informatie die via Google-API’s is ontvangen, voldoet aan het Google API Services User Data Policy (https://developers.google.com/terms/api-services-user-data-policy), inclusief de eisen voor beperkt gebruik (Limited Use). Je kunt het delen stoppen door je account te verwijderen ({settings} > {account} > {deleteAccount}) of door iPilly te verwijderen onder toegang voor derden in je Google-accountinstellingen."
+  ],
+  "sharing": [
+   "Met wie we gegevens delen",
+   "We verkopen je gegevens niet en delen ze niet voor reclame. Gegevens gaan alleen naar de dienstverleners die optionele functies mogelijk maken: Clerk (accountinlog), RevenueCat (aankoopstatus), Apple en Google (betalingen en, als je hun inlog kiest, authenticatie) en Replit en Google (Gmail) voor foutmeldingen die je verstuurt. Zij verwerken gegevens namens ons of volgens hun eigen privacybeleid. We kunnen gegevens verstrekken als de wet dat eist. Je medicijnen, schema’s en doseringsgeschiedenis worden met niemand gedeeld, tenzij je ze zelf exporteert, back-upt of deelt, omdat ze op je apparaat blijven."
+  ],
+  "security": [
+   "Beveiliging",
+   "Medicatiegegevens blijven op je apparaat. Gegevens die over het netwerk worden verzonden (inloggen, aankoopcontroles en foutmeldingen) worden tijdens het transport versleuteld met HTTPS/TLS. We zien je wachtwoord nooit; onze inlogprovider slaat er alleen een hash van op. Back-ups die je maakt, worden op je apparaat versleuteld met een wachtwoord dat je zelf kiest (AES-256-GCM). Geen enkel systeem is helemaal veilig, dus bescherm je telefoon met een schermvergrendeling."
+  ]
+ },
+ "legalOther": "Andere documenten",
+ "notfound": {
+  "title": "Pagina niet gevonden",
+  "body": "De pagina die je zoekt bestaat niet of is verplaatst.",
+  "home": "Naar de homepage"
+ },
+ "googleSignIn": {
+  "title": "Inloggen met Google",
+  "lead": "Wat iPilly wel en niet doet met je Google-account.",
+  "items": [
+   "Inloggen is optioneel. iPilly biedt ‘Inloggen met Google’ (via onze inlogprovider Clerk), e-mail en wachtwoord en ‘Inloggen met Apple’ alleen zodat je iPilly Plus op meer dan één apparaat kunt houden.",
+   "Als je Google kiest, gebruikt iPilly alleen je basisprofielgegevens van Google (naam, e-mailadres en profielfoto) om je account aan te maken en te identificeren. iPilly gebruikt Google-API’s voor niets anders en heeft geen toegang tot je Gmail, Drive, contacten, agenda of andere Google-gegevens.",
+   "iPilly heeft geen AI-functies. De app gebruikt Google-API’s of Google-gebruikersgegevens niet voor AI, niet om AI-modellen te trainen en niet om door AI gegenereerde inhoud te maken, en gebruikt Google-API’s niet voor door AI gegenereerde intieme beelden zonder toestemming (NCII). Het gebruik van informatie die via Google-API’s is ontvangen, voldoet aan het Google API Services User Data Policy, inclusief de eisen voor beperkt gebruik (Limited Use)."
+  ]
+ }
 }

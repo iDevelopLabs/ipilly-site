@@ -8,6 +8,10 @@ ROOT = os.path.dirname(HERE)
 BASE = 'https://ipilly.com'
 LANGS = ['en','fi','sv','nb','da','et','de','fr','es','it','nl','pl','pt']
 SHOT_LANGS = {'en','fi'}
+# Flip to True when the apps are live in the stores: the badges then become real links.
+STORES_LIVE = False
+APPSTORE_URL = 'https://apps.apple.com/app/id6843292539'
+PLAY_URL = 'https://play.google.com/store/apps/details?id=com.ipilly.app'
 E = html.escape
 
 def load(lang):
@@ -44,6 +48,7 @@ def linkify(t):
     t = E(t)
     t = re.sub(r'ideveloplabs@gmail\.com', '<a href="mailto:ideveloplabs@gmail.com">ideveloplabs@gmail.com</a>', t)
     t = re.sub(r'https://ipilly\.com/(privacy|terms)', lambda m: f'<a href="/{m.group(1)}">ipilly.com/{m.group(1)}</a>', t)
+    t = re.sub(r'https://developers\.google\.com/terms/api-services-user-data-policy', lambda m: '<a href="'+m.group(0)+'" rel="noopener">'+m.group(0)+'</a>', t)
     t = re.sub(r'\b(tietosuoja\.fi|kuluttajariita\.fi)\b', r'<a href="https://\1" rel="noopener">\1</a>', t)
     return t
 
@@ -74,6 +79,10 @@ def head(lang, s, page, title, desc, alt_pages=True):
     alts = ''.join(f'<link rel="alternate" hreflang="{l}" href="{BASE}{url(l, page)}">' for l in LANGS)
     alts += f'<link rel="alternate" hreflang="x-default" href="{BASE}{url("en", page)}">'
     canon = BASE + url(lang, page)
+    ldjson = ''
+    if page == '':
+        ld = {"@context": "https://schema.org", "@type": "MobileApplication", "name": "iPilly", "applicationCategory": "HealthApplication", "operatingSystem": "iOS, Android", "description": desc, "url": canon, "inLanguage": lang, "publisher": {"@type": "Organization", "name": "iDevelop Labs", "url": BASE + "/"}}
+        ldjson = '\n<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>'
     og_locale = {'en':'en_US','fi':'fi_FI','sv':'sv_SE','nb':'nb_NO','da':'da_DK','et':'et_EE','de':'de_DE','fr':'fr_FR','es':'es_ES','it':'it_IT','nl':'nl_NL','pl':'pl_PL','pt':'pt_PT'}[lang]
     return f'''<!DOCTYPE html>
 <html lang="{lang}">
@@ -97,7 +106,7 @@ def head(lang, s, page, title, desc, alt_pages=True):
 <meta property="og:image" content="{BASE}/assets/img/icon-512.png">
 <meta property="og:locale" content="{og_locale}">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css">{ldjson}
 </head>
 '''
 
@@ -162,6 +171,11 @@ def shot(name, lang, alt, cls='phone', eager=False):
 
 def badges(s):
     h = s['hero']
+    if STORES_LIVE:
+        return f'''<div class="badges">
+ <a class="badge" href="{APPSTORE_URL}" rel="noopener">{APPLE}<span><small>{E(h['getit'])}</small><b>{E(h['appstore'])}</b></span></a>
+ <a class="badge" href="{PLAY_URL}" rel="noopener">{PLAY}<span><small>{E(h['getit'])}</small><b>{E(h['play'])}</b></span></a>
+</div>'''
     return f'''<div class="badges">
  <span class="badge" aria-disabled="true">{APPLE}<span><small>{E(h['soon'])}</small><b>{E(h['appstore'])}</b></span></span>
  <span class="badge" aria-disabled="true">{PLAY}<span><small>{E(h['soon'])}</small><b>{E(h['play'])}</b></span></span>
@@ -173,6 +187,8 @@ PRIV_ICONS = ['phone','eyeoff','user','bell']
 def home(lang, s, a):
     h = s['hero']; ft = s['features']; sh = s['shots']; pv = s['privacy']; pl = s['plus']; fq = s['faq']; ct = s['contact']
     pw = a['paywall']
+    gs = s['googleSignIn']
+    gsbody = ''.join(f'<p>{E(x)}</p>' for x in gs['items'])
     chips = ''.join(f'<li>{icon("tick","ico xs")}{E(c)}</li>' for c in h['chips'])
     feats = ''.join(f'<li class="feature">{icon(FEATURE_ICONS[i])}<h3>{E(t)}</h3><p>{E(b)}</p></li>' for i, (t, b) in enumerate(ft['items']))
     shots = ''.join(f'<figure>{shot(n, lang, c)}<figcaption>{E(c)}</figcaption></figure>'
@@ -192,7 +208,7 @@ def home(lang, s, a):
  <div class="wrap hero-grid">
   <div class="hero-text">
    <p class="kicker"><img src="/assets/img/icon-256.webp" width="56" height="56" alt="" class="hero-icon">{E(h['kicker'])}</p>
-   <h1>{E(h['title'])}</h1>
+   <h1><span class="h1-name">iPilly</span> <span class="h1-sub">{E(h['title'])}</span></h1>
    <p class="lead">{E(h['lead'])}</p>
    {badges(s)}
    <ul class="chips">{chips}</ul>
@@ -220,6 +236,14 @@ def home(lang, s, a):
   <p class="section-lead">{E(pv['lead'])}</p>
   <ul class="privs">{privs}</ul>
   <p class="band-cta"><a class="btn light" href="{url(lang, 'privacy')}">{E(pv['link'])}</a></p>
+ </div>
+</section>
+<section id="google-signin" class="section alt">
+ <div class="wrap narrow">
+  <h2>{E(gs['title'])}</h2>
+  <p class="section-lead">{E(gs['lead'])}</p>
+  <div class="card-text">{gsbody}</div>
+  <p class="band-cta"><a class="btn" href="{url(lang, 'privacy')}#google-user-data">{E(pv['link'])}</a></p>
  </div>
 </section>
 <section id="plus" class="section">
@@ -277,13 +301,17 @@ def doc_page(lang, s, a, page, title, inner):
 
 def privacy(lang, s, a):
     p = a['legal']['privacy']; x = s['privacyExtra']
-    order = ['short','device','backupX','widgetsX','account','purchases','notifications','bugReports','transfers','retention','rights','children','medical','changes']
+    order = ['short','device','backupX','widgetsX','account','googleX','purchases','notifications','bugReports','sharingX','transfers','retention','securityX','rights','children','medical','changes']
     secs = ''
     for k in order:
         if k == 'backupX': t, b = x['backup']
         elif k == 'widgetsX': t, b = x['widgets']
+        elif k == 'googleX': t, b = x['google']
+        elif k == 'sharingX': t, b = x['sharing']
+        elif k == 'securityX': t, b = x['security']
         else: t, b = p[k]['title'], p[k]['body']
-        secs += f'<section><h2>{E(t)}</h2>{para_or_list(b)}</section>'
+        sid = ' id="google-user-data"' if k == 'googleX' else ''
+        secs += f'<section{sid}><h2>{E(t)}</h2>{para_or_list(b)}</section>'
     inner = f'<h1>{E(p["title"])}</h1><p class="eff">{E(p["effectiveDate"])}</p><p class="intro">{linkify(p["intro"])}</p>{secs}'
     return doc_page(lang, s, a, 'privacy', p['title'], inner)
 
@@ -308,6 +336,7 @@ def notfound(s, a):
 <p class="langs404">''' + ' · '.join(f'<a href="{url(l, "")}" lang="{l}">{E(LANGNAMES[l])}</a>' for l in LANGS) + '</p></article></div></main>\n'
     h = head('en', s, '', nf['title'] + ' — iPilly', s['meta']['description']).replace('<link rel="canonical" href="https://ipilly.com/">', '<meta name="robots" content="noindex">')
     h = re.sub(r'<link rel="alternate"[^>]+>', '', h)
+    h = re.sub(r'\n<script type="application/ld\+json">.*?</script>', '', h)
     return h + header('en', s, a, '') + body + footer('en', s, a)
 
 def redirect(target, lang):
